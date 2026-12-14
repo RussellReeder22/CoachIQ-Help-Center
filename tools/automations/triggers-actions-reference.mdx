@@ -409,6 +409,8 @@ Sends an email to a user.
 | Message | Rich text | Supports dynamic fields and formatting |
 | CC / BCC | Text | Optional extra recipients, added with **Add CC** and **Add BCC** |
 
+When a guest fills in a form without logging in, a **Form Submitted** automation sends this email to the email address they typed on the form. Addresses that unsubscribed or bounced are skipped.
+
 <Note>
 Each email uses 0.1 credit per address, including CC and BCC. If your balance can't cover it, the action fails with "Not enough credits to send this email", nothing is sent, and the automation log shows the failure. See [How credits work](/inbox/sms-credits).
 </Note>
@@ -690,7 +692,7 @@ Sends data to an external URL for integrations.
 
 | Field | Type | Description |
 |-------|------|-------------|
-| Webhook URL | Text | Use an HTTPS URL you control or have verified |
+| Webhook URL | Text | A public address that starts with `https://`, on a service you control or have verified |
 | Method | Dropdown | GET, POST (default), PUT, PATCH, or DELETE |
 | Headers | Key-value pairs | Optional custom headers |
 | Body | JSON editor | Must be valid JSON. Supports dynamic fields |
@@ -698,6 +700,8 @@ Sends data to an external URL for integrations.
 <Note>
 The webhook payload automatically includes full trigger context (user data, event details, etc.).
 </Note>
+
+When you add this step or change its address, the address must start with `https://`. Otherwise saving stops with "Use a webhook address that starts with https:// so the webhook is sent encrypted." An address on a private or local network (for example a computer in your office) is refused too. Older steps that already send to an `http://` address keep working until you change the address.
 
 </Accordion>
 

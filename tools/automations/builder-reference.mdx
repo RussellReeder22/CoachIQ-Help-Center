@@ -135,7 +135,7 @@ Check the result in **Activity** and on the test profile before you turn the aut
 
 ## Activity
 
-**Activity** lists every run, newest first, with what started it and how long ago it ran. It shows once the automation is saved. Expand a run to see each step, numbered in the order it ran (each run starts at #1). Steps that send something say what happened:
+**Activity** (headed **Recent runs**) lists every run, newest first, with what started it and how long ago it ran. It shows once the automation is saved. Expand a run to see each step, numbered in the order it ran (each run starts at #1). The run says in plain words whether its conditions passed and why; the technical details stay behind their own control for when support asks. Steps that send something say what happened:
 
 | Result | Meaning |
 | --- | --- |
@@ -163,7 +163,10 @@ An automation with a Wait shows the run in two parts: the steps before the wait,
     Open **Activity** and expand the run. **Suppressed** means sending was off; **No match** means the person didn't match the conditions; **Failed** on a step gives the reason, such as no phone number for a text.
   </Accordion>
   <Accordion title="Save shows an error">
-    The builder names the problem: a name with emoji or symbols, a **Scheduled Check** with no condition, an empty condition group, an empty email, or a step that still needs a tag, session, product or form picked. A failed save doesn't leave a copy behind. If the automation was deleted in another tab, the save says "Automation not found. Reload the page and try again." and creates nothing.
+    The builder names the problem: a name with emoji or symbols, a **Scheduled Check** with no condition, an empty condition group, an empty email, or a step that still needs a tag, session, product or form picked. A failed save doesn't leave a copy behind. If the automation was deleted in another tab, the save says "Automation not found. Reload the page and try again." and creates nothing. If a data source isn't finished, the message names it, for example **Data source 2**.
+  </Accordion>
+  <Accordion title="The Automations list or Activity won't load">
+    If the list can't be read, the page says "Automations could not be loaded." with **Try again**. It doesn't mean your automations are gone. If a long Activity log is slow, it says "This log is taking too long to load." with **Try again**.
   </Accordion>
   <Accordion title="My follow-up went out even though the person already booked">
     Put the follow-up after a **Wait/Delay** with a "continue only if" condition, such as a lead tag that another automation removes when they book. The condition is checked when the wait ends.
