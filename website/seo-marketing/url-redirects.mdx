@@ -7,7 +7,7 @@ keywords: ["URL redirect", "301 redirect", "broken links", "page rename", "SEO r
 ---
 
 <Info>
-**Where to find this**: **Website & App** → **Website** → **Edit website** → **Settings** (gear icon) → URL Redirects → View/Edit
+**Where to find this**: **Website & App** → **Website** → **Edit website** → **Domain** (under **Site**) → **Advanced** → **Redirects**
 </Info>
 
 ## Why redirects matter
@@ -29,33 +29,41 @@ A redirect automatically sends visitors from the old URL to the new one - no bro
 ## Setting up redirects
 
 <Steps>
-  <Step title="Open Website Settings">
-    In the Website Builder, click the **Settings** gear icon in the left sidebar.
-  </Step>
-
-  <Step title="Open URL Redirects">
-    Scroll to **URL Redirects** and click **View/Edit**. The redirect manager opens.
+  <Step title="Open Domain">
+    In the website builder, click **Domain** under **Site** on the left. Scroll to **Advanced** → **Redirects** ("Send visitors from an old URL to a new destination.").
 
     <Frame>
-      ![URL redirects modal](/images/website-url-redirects-modal.png)
+      ![Redirects under Domain › Advanced in the website builder, with one draft redirect](/images/website-redirects-2026-12.png)
     </Frame>
   </Step>
 
-  <Step title="Add a Redirect">
+  <Step title="Add a redirect">
     Fill in both fields:
 
     | Field | What to Enter | Example |
     |-------|--------------|---------|
-    | **Redirect From** | The old URL path (without domain) | `/summer-camp` |
-    | **Redirect To** | The new URL path or full external URL | `/summer-camp-2026` |
+    | **From** (`/old-page`) | The old path on your site (without the domain) | `/summer-camp` |
+    | **To** (`/new-page or https://`) | A path on your site or a full `https://` address | `/summer-camp-2026` |
 
-    Click the **+** button to add the redirect. If an entry can't be saved, a message tells you why and nothing is saved. See [If a redirect won't save](#if-a-redirect-wont-save).
+    Click **Add redirect**. The builder confirms it, for example "Redirect from /summer-camp to /summer-camp-2026 added. Publish to make it live." If an entry can't be saved, a message tells you why. See [If a redirect won't save](#if-a-redirect-wont-save).
   </Step>
 
-  <Step title="Save and Publish">
-    Close the modal and click **Publish** to activate your redirects.
+  <Step title="Edit, delete or reorder">
+    Each redirect has a pencil to edit it and a bin to delete it. Drag the handle on the left to set the order.
+  </Step>
+
+  <Step title="Publish">
+    Click **Publish** (top right). Redirects are saved with Publish, like every other change in the builder.
   </Step>
 </Steps>
+
+<Note>
+  **Redirects wait for Publish.** Adding, editing, deleting and reordering redirects stay a draft until you click **Publish**. Until then the live site keeps your old redirects. If you leave the builder and choose **Discard changes**, your redirect changes are dropped. If Publish fails, your redirect changes stay in the draft with the reason, so you can fix them and publish again.
+</Note>
+
+### Moving from another site
+
+**Match old URLs** (under **Add redirect**) helps when you move to CoachIQ from another website: paste your old page addresses and we suggest the new page for each. Check each suggestion, then publish.
 
 ## Redirect examples
 
@@ -63,7 +71,7 @@ A redirect automatically sends visitors from the old URL to the new one - no bro
 
 You renamed "Summer Camp" to "Summer Camp 2026":
 
-| Redirect From | Redirect To |
+| From | To |
 |--------------|-------------|
 | `/summer-camp` | `/summer-camp-2026` |
 
@@ -71,7 +79,7 @@ You renamed "Summer Camp" to "Summer Camp 2026":
 
 You removed your "Evaluations" page and want visitors to see "Programs" instead:
 
-| Redirect From | Redirect To |
+| From | To |
 |--------------|-------------|
 | `/evaluations` | `/programs` |
 
@@ -79,7 +87,7 @@ You removed your "Evaluations" page and want visitors to see "Programs" instead:
 
 You want an old page to go to your booking calendar:
 
-| Redirect From | Redirect To |
+| From | To |
 |--------------|-------------|
 | `/book-now` | `https://cal.com/your-calendar` |
 
@@ -91,7 +99,7 @@ You want an old page to go to your booking calendar:
 
 If your old site used addresses that end in a file name, like `/about.html` or `/index.php`, you can redirect those too:
 
-| Redirect From | Redirect To |
+| From | To |
 |--------------|-------------|
 | `/about-us.html` | `/about` |
 | `/index.php` | `/` |
@@ -104,7 +112,7 @@ Wildcards let you redirect multiple pages at once using `*` as a placeholder.
 
 **Example**: You restructured your site and moved all camp pages under a new path:
 
-| Redirect From | Redirect To |
+| From | To |
 |--------------|-------------|
 | `/camps/*` | `/programs/camps/*` |
 
@@ -156,11 +164,11 @@ This redirects:
 
 ## If a redirect won't save
 
-Each of these is refused with a message on screen, and nothing is saved until you fix it:
+Each of these is refused with a message on screen, and the redirect isn't published until you fix it:
 
 | What you entered | What to do |
 |------------------|------------|
-| A blank row, or only one of the two fields | Fill in both **Redirect From** and **Redirect To** |
+| A blank row, or only one of the two fields | Fill in both **From** and **To** |
 | A destination that isn't a page path or a web address (for example `ftp://...`) | Use a page path like `/about` or a web address like `https://example.com` |
 | The same old address twice | Keep one redirect per old address and edit that one |
 | A redirect to itself (`/camp` → `/camp`) | Point it at a different page |
@@ -195,7 +203,7 @@ After publishing, test your redirects:
   </Accordion>
 
   <Accordion title="How do I remove a redirect?">
-    In the URL Redirects modal, click the **X** button next to the redirect you want to remove, then publish your changes.
+    Under **Domain** → **Advanced** → **Redirects**, click the bin next to the redirect you want to remove, then click **Publish**. The redirect keeps working on your live site until you publish.
   </Accordion>
 
   <Accordion title="Will Google update its search results?">

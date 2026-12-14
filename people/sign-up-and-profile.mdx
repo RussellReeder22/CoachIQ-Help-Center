@@ -38,7 +38,7 @@ The page has three parts:
 
 **Ask for account type at sign-up** decides whether new people say who they are before they finish: "Parents and athletes each see only their own fields."
 
-- **On**: the sign-up form asks "I'm signing up as" **Athlete** or **Parent / Guardian**. The answer sets their role and decides which fields they see next. A parent then adds their athletes, and each athlete's last name is optional.
+- **On**: the sign-up form asks "I'm signing up as" **Athlete** ("I'm the player") or **Parent / Guardian** ("I'm registering my child"). Public sign-up on your website and app starts on **Parent / Guardian**, with **Your athletes** ("just a name, no login · add more anytime") already showing, because most accounts are made by parents. An athlete signing up themselves taps **Athlete** and the athlete rows go away. The answer sets their role and decides which fields they see. Each athlete's last name is optional.
 - **Off**: everyone signs up as an athlete with the same fields.
 
 People whose account was created by filling in one of your forms get the same choice the first time they sign in to your app, along with any sign-up fields you've made required for the type they pick.
@@ -99,7 +99,13 @@ The right-hand preview updates as you change fields. Toggle between:
 - **Public sign-up** — what a new person sees when they register through your website or app
 - **Coach adds user** — what you see under **People › Clients › New client**. It marks only what you really have to enter when you add someone, for example **Email** and **First name** before your group has saved its own settings. A phone number is required when people sign up themselves, not when you add them. The preview follows changes you haven't saved yet and your default account type.
 
-The public preview is titled **Create your account** with the line "A few details to get set up." and ends in a **Create account** button. Use it to check the wording, the order, and that required markers land where you expect before you share a sign-up link.
+The public preview is titled **Create your account** with the line "A few details to get set up." and ends in a **Create account** button. With **Ask for account type at sign-up** on, it starts on **Parent / Guardian** with **Your athletes** showing, the same as your website. (**Coach adds user** starts on **Athlete**.) Use it to check the wording, the order, and that required markers land where you expect before you share a sign-up link.
+
+How fields are marked on the public form and in **New client**:
+
+- **Required** custom fields show an asterisk (*) after the label.
+- **Optional** custom fields say **(optional)** after the label.
+- A field that's **REQUIRED** but not **AT SIGN-UP** (asked on the profile only) shows "required later on their profile". It doesn't block sign-up or **Create client**; the person fills it in on their profile later.
 
 When a new person's sign-up can't go through, the form says why and keeps everything they typed: the terms box isn't ticked, the password is too weak, the phone number is already on another account, or the email already has an account (they're taken to the password step instead). A successful sign-up signs them in and runs your **New User** automation.
 

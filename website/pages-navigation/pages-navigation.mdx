@@ -7,41 +7,42 @@ keywords: ["website navigation", "coaching website pages", "sports website struc
 ---
 
 <Info>
-  **Where to find this**: **Website & App** → **Website** → **Edit website**, then the page name at the top of the builder
+  **Where to find this**: **Website & App** → **Website** → **Edit website**, then the **Pages** list on the left of the builder
 </Info>
 
 ## How your pages are organized
 
 Every page has a title, an address (its slug), and an optional parent. A page with a parent is a sub-page: its address sits under the parent's, and menus can show it in a dropdown under the parent.
 
-You can see every page at a glance on the [Website page](/website/overview#sitemap-and-hidden-pages), split into **Sitemap** and **Hidden** pages. Click any page there to open it in the builder.
+You can see every page at a glance on the [Website page](/website/overview#sitemap-and-hidden-pages): the **Sitemap** lays them out in your header menu order, with **Footer only**, **Not in a menu** and **Hidden** folders at the bottom. Click any page there to open it in the builder.
 
 ## Switch between pages
 
-1. In the builder, click the down arrow next to the page name at the top.
-2. The **Pages** list opens. Click a page to edit it. Your home page shows as **Home Page**.
+The **Pages** list on the left of the builder shows **Header**, your pages (starting with **Home** and **Blog**), **Add page** and **Footer**. Click a page to edit it.
 
-**Reorder** at the top of the list lets you drag pages into a new order.
+- **Reorder pages:** drag a page to a new place in the list ("Drag to reorder pages.").
+- **Make room for the preview:** click **Collapse pages list** (the button next to **Back to Website**) to shrink the list to icons. Hover an icon to see the page's name. Hidden pages show a crossed-out eye. Click **Expand pages list** to bring the full list back. The builder remembers your choice.
+
+<Frame>
+  ![The website builder with the Pages list collapsed to a narrow column of icons](/images/website-pages-rail-2026-12.png)
+</Frame>
 
 ## Add a page
 
 <Frame>
-  ![The New Page window with Page Title, Page Slug, Parent Page, Template/Type and SEO Settings](/images/website-new-page-2026-11.png)
+  ![Add page: How would you like to start? with Start from scratch and Use a page template](/images/website-add-page-2026-12.png)
 </Frame>
 
 <Steps>
-  <Step title="Open New Page">
-    Click the down arrow next to the page name, then **Add New Page**.
+  <Step title="Click Add page">
+    In the **Pages** list, click **Add page**. The panel on the right asks **How would you like to start?**
   </Step>
-  <Step title="Fill in the page">
-    - **Page Title**: what visitors see, for example "Basketball Skills Training".
-    - **Page Slug**: the end of the page's address, filled in from the title. Spaces, capitals and slashes are turned into a valid address as you type, and the full **URL** shows underneath. If the address still isn't valid, for example it ends in a hyphen, the rule shows right away and **Create Page** stays off until you fix it.
-    - **Parent Page** (optional): pick a page to make this a sub-page, or leave **None (top-level)**.
-    - **Template/Type**: **Default** for a blank page, or a ready-made page. See [Page Templates](/website/pages-navigation/page-templates).
-    - **SEO Settings**: the title and description Google shows. See [Page metadata](/website/seo-marketing/meta-titles-descriptions#set-metadata-when-creating-a-page).
+  <Step title="Choose how to start">
+    - **Start from scratch**: "Open a new page with starter sections you can edit, replace or delete." The page is live as soon as it's created and is added to your sitemap.
+    - **Use a page template**: a ready-made page such as a free evaluation or camp registration page. You can preview each template first. Template pages copy the template's sample wording for you to replace and start hidden. See [Page Templates](/website/pages-navigation/page-templates).
   </Step>
-  <Step title="Create it">
-    Click **Create Page**. The page opens in the builder, ready for sections. It's added to your sitemap, but it isn't in your menus until you add it to the [header or footer](/website/sections/header-footer-navigation).
+  <Step title="Finish the page">
+    The new page opens in the builder, ready for sections. Give it a **Page title** and **Page slug** in its settings on the right. It isn't in your menus until you add it to the [header or footer](/website/sections/header-footer-navigation). Click **Publish** when it's ready.
   </Step>
 </Steps>
 
@@ -49,18 +50,42 @@ You can see every page at a glance on the [Website page](/website/overview#sitem
 A few characters can't be saved in a page title or description yet, such as the ʻokina in Hawaiʻi. If you use one, a message names the character and asks you to remove or replace it. Nothing is saved until you do.
 </Note>
 
-## Page Settings
+## Page settings
 
-Click **⋯** next to the page name to open **Page Settings** for the page you're on:
+Click a page in the **Pages** list. Its settings sit in the panel on the right, under the page's sections:
 
-- **Title**, **Slug**, **Keywords**, **Featured Image** and **Description**
-- **Hide site header on this page** and **Hide site footer on this page**, for focused landing pages
+- **Page title** (up to 255 characters): "Also the title shown in Google."
+- **Page URL**: **Parent page** ("Can't be a blog post, this page or one of its sub-pages. Up to 10 levels.") and **Page slug**, the last part of the page's address. Every page except Home needs one. The full address shows under the field.
+- **Search & sharing**: **Search description** (up to 255 characters), **Keywords** and **Share image** (**Upload** or **Choose from media library**).
+- **Header & footer**: **Hide header on this page** and **Hide footer on this page**, for focused landing pages.
+- **Visible on the site**: on every page except Home. See [Hide a page](#hide-a-page).
+- **Delete this page**.
 
-Publish to save changes. See [URL Slugs & Page Management](/website/pages-navigation/url-slugs-page-management) before you change a live page's slug.
+Changes are saved with **Publish**. See [URL Slugs & Page Management](/website/pages-navigation/url-slugs-page-management) before you change a live page's slug.
+
+### Rename a page
+
+Changing the **Page title** of a published page keeps its address, so links, bookmarks and Google results still work. The address only changes if you edit the **Page slug** yourself. If you do, add a [URL redirect](/website/seo-marketing/url-redirects) from the old address.
+
+### Warnings before you publish
+
+The builder checks page addresses before it publishes and keeps your draft if something's wrong:
+
+- **Empty address:** a top-level page with no **Page slug** can't be published. The builder says a page slug is required (Enter a page slug, such as "about-us").
+- **Address already used:** if another page at the same level already has that address, the builder names that page and its address before you publish, so you can pick a free one.
 
 ## Hide a page
 
-To keep a page live but out of your sitemap and Google, so only people with the link reach it, use the [Sitemap Builder](/website/seo-marketing/sitemap-builder). It then shows under **Hidden (link only)** on the Website page.
+To keep a page live but out of your menus, sitemap and Google, so only people with the link reach it, turn off **Visible on the site** in the page's settings and click **Publish**. The builder explains: "Hidden pages stay off your site's menus, sitemap and search. Anyone with the link can still open it." Use **Copy link** to share the page's address.
+
+When a page is hidden:
+
+- It drops out of your header menu, phone menu and footer menu, including custom headers and footers. Your home page always stays in the menus.
+- Dropdown links under a hidden page move up into its place, so the visible pages under it stay reachable.
+- The direct link still opens the page.
+- It shows in the **Hidden** folder of the Sitemap on the Website page, and with a crossed-out eye in the collapsed Pages list.
+
+Turn **Visible on the site** back on and publish to show it in your menus and sitemap again. You can also check every page at once in the [Sitemap Builder](/website/seo-marketing/sitemap-builder).
 
 ## Delete a page
 
@@ -116,7 +141,7 @@ Many coaches benefit from organizing services into logical groups. Here's how to
     Yes. See [Delete a page](#delete-a-page). Menu items and header buttons that point at the page are removed with it; add a redirect for the old address.
   </Accordion>
   <Accordion title="What's the difference between page templates?">
-    **Default** starts a blank page. A ready-made template starts the page with sections already in place, such as a booking page or a camp registration page. You can add, change or remove sections afterwards. See [Page Templates](/website/pages-navigation/page-templates).
+    **Start from scratch** opens a page with starter sections. A page template starts the page with a ready-made layout and sample wording, such as a free evaluation or camp registration page, and starts hidden. You can add, change or remove sections afterwards. See [Page Templates](/website/pages-navigation/page-templates).
   </Accordion>
 </AccordionGroup>
 

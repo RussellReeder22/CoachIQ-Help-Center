@@ -7,7 +7,7 @@ keywords: ["CoachIQ URL slugs", "customize page URLs", "website page management"
 ---
 
 <Info>
-  **Where to find this**: **Website & App** → **Website** → **Edit website** → pick a page → **⋯** next to the page name (**Page Settings**)
+  **Where to find this**: **Website & App** → **Website** → **Edit website** → pick a page in the **Pages** list → **Page URL** in the page settings on the right
 </Info>
 
 ## What you'll accomplish
@@ -33,23 +33,11 @@ The **slug** is the part of your website URL that comes after your domain:
 ## How to update your URL slugs
 
 <Steps>
-  <Step title="Access Page Settings">
-    In Website Builder, select the page you want to edit and click **Page Settings** in the left panel.
-
-    <Frame>
-      <img
-        src="/images/pagesettingslocation.png"
-        alt="Page Settings panel location in CoachIQ Website Builder interface"
-        className="rounded-xl"
-      />
-    </Frame>
+  <Step title="Open the page's settings">
+    In the builder, click the page in the **Pages** list on the left. Its settings sit in the panel on the right, under the page's sections.
   </Step>
-  <Step title="Edit the Slug field">
-    In the Page Settings panel, find the **Slug** field. You'll see the current URL (which may have numbers like `about-1755106901008`).
-
-    <Frame caption="The URL slug field where you can replace auto-generated numbers with clean, professional URLs">
-      ![CoachIQ Page Settings panel showing the editable URL slug field](/images/slug-url.png)
-    </Frame>
+  <Step title="Edit the Page slug field">
+    Under **Page URL**, find **Page slug**. You'll see the current slug (which may have numbers like `about-1755106901008`) and the page's full address under it. Only edit the last part of the URL; parent paths are added automatically from **Parent page**.
     <Note>
       CoachIQ automatically adds numbers to prevent duplicate URLs, but you can customize these for better branding.
     </Note>
@@ -68,7 +56,7 @@ The **slug** is the part of your website URL that comes after your domain:
     </Tip>
   </Step>
   <Step title="Publish your changes">
-    Click **Publish** to make your new URL live.
+    Click **Publish** to make your new URL live. Before it publishes, the builder warns you if the slug is empty or already used by another page at the same level, and keeps your draft so you can fix it.
 
     <Check>
       Your page now has a clean, professional URL that's easy to share and remember.
@@ -95,7 +83,7 @@ The **slug** is the part of your website URL that comes after your domain:
 
 ## Removing auto-generated numbers
 
-**Why numbers appear**: When you create pages with similar names, CoachIQ adds numbers to prevent URL conflicts.
+**Why numbers appear**: When two pages at the same level would share an address, CoachIQ adds numbers to keep them apart. The builder now warns you before you publish, names the other page and its address, and shows the saved address in **Page slug** afterwards.
 
 **How to clean them up**:
 
@@ -104,7 +92,7 @@ The **slug** is the part of your website URL that comes after your domain:
 3. Update `contact-3` to `contact`
 
 <Warning>
-  **Important**: Don't use a slug that's already taken by another page. CoachIQ will show an error if there's a conflict.
+  **Important**: Don't use a slug that's already taken by another page at the same level. The builder names the page that has it before you publish. The same slug is fine under a different parent page.
 </Warning>
 
 ## Best practices
@@ -125,10 +113,13 @@ The **slug** is the part of your website URL that comes after your domain:
 
 <AccordionGroup>
   <Accordion title="What happens to the old URL when I change the slug?">
-    The old URL will no longer work. If you've shared links or have the page bookmarked, you'll need to update those with the new URL.
+    The old URL will no longer work. Add a [URL redirect](/website/seo-marketing/url-redirects) from the old address to the new one so shared links, bookmarks and Google results still land on the page.
   </Accordion>
   <Accordion title="Can I use the same slug on different pages?">
-    No, each page must have a unique slug. CoachIQ will show an error if you try to use a duplicate slug.
+    Not at the same level: the builder warns you and names the page that already has it. Pages under different parents can share a slug, because their full addresses differ.
+  </Accordion>
+  <Accordion title="Does renaming a page change its URL?">
+    No. Changing the **Page title** of a published page keeps its address. The URL only changes if you edit **Page slug** yourself.
   </Accordion>
   <Accordion title="Do clean URLs help with sharing on social media?">
     Yes! Clean URLs like `yoursite.com/basketball-camps` look more professional when shared on Facebook, Instagram, or in text messages. They're also easier for parents to type and remember.

@@ -7,7 +7,7 @@ keywords: ["sitemap", "XML sitemap", "search engine indexing", "hide page from G
 ---
 
 <Info>
-**Where to find this**: **Website & App** → **Website** → **Edit website** → **Settings** (gear icon) → Sitemap Builder → View/Edit
+**Where to find this**: **Website & App** → **Website** → **Edit website** → **Domain** (under **Site**) → **Advanced** → **Sitemap** → **View sitemap**. For one page, use **Visible on the site** in that page's settings.
 </Info>
 
 ## What is a sitemap?
@@ -18,11 +18,11 @@ Think of it as a table of contents for search engines - if a page isn't in your 
 
 ## New pages are included by default
 
-Your home page and every page you add are included in your sitemap and your site's `llms.txt` from the start. You don't need to turn anything on. The Sitemap Builder help says: "New pages are included in your sitemap by default. Hide a page to keep it out of search engines and AI tools."
+Your home page and every page you add are included in your sitemap and your site's `llms.txt` from the start. You don't need to turn anything on. The **Sitemap** help on the **Domain** screen says: "New pages are included in your sitemap by default. Hide a page to keep it out of search engines and AI tools."
 
 You can hide any page later, including the home page.
 
-To see which pages are hidden, open **Website & App** → **Website**. Hidden pages are listed under **Hidden (link only)**, each with a **Copy link** button. See [Sitemap and Hidden pages](/website/overview#sitemap-and-hidden-pages).
+To see which pages are hidden, open **Website & App** → **Website**. The **Sitemap** there lists hidden pages in the **Hidden** folder at the bottom. See [Sitemap and hidden pages](/website/overview#sitemap-and-hidden-pages).
 
 ## Why control your sitemap?
 
@@ -36,7 +36,7 @@ Not every page should appear in Google search results. You might want to hide:
 
 ## What hiding a page does
 
-When you hide a page and publish, CoachIQ does four things:
+When you hide a page and publish, CoachIQ does five things:
 
 | Change | What it means |
 |--------|---------------|
@@ -44,28 +44,33 @@ When you hide a page and publish, CoachIQ does four things:
 | Adds a `Disallow` line for it to `robots.txt` | Search engines are asked not to crawl it |
 | Adds a `noindex, nofollow` robots tag to the page | Search engines are asked not to list it |
 | Leaves it out of your site's `llms.txt` | AI tools reading that file don't see it |
+| Takes it out of your header, phone and footer menus | Visitors don't see a menu link to it. Your home page always stays in the menus, and dropdown links under a hidden page move up into its place |
 
 <Warning>
-**Hidden doesn't mean private.** The page still loads for anyone who has the link. Don't put information on a website page that only certain people should see.
+**Hidden doesn't mean private.** The page still loads for anyone who has the link, even though it's gone from your menus. Don't put information on a website page that only certain people should see.
 </Warning>
 
 <Note>
 **If Google already listed the page**, it can stay in results for a while. Because the page is blocked in `robots.txt`, Google can't recrawl it to read the `noindex` tag, so an old result can linger, often with "No information is available for this page" under it. To remove it quickly, use the **Removals** tool in [Google Search Console](/website/seo-marketing/seo-google-search-console).
 </Note>
 
+## Hide or show one page
+
+The quickest way is in the page itself:
+
+1. In the builder, click the page in the **Pages** list.
+2. In the page settings on the right, turn off **Visible on the site**. The builder explains: "Hidden pages stay off your site's menus, sitemap and search. Anyone with the link can still open it." **Copy link** copies the page's address so you can still share it.
+3. Click **Publish**.
+
+Turn **Visible on the site** back on and publish to show the page again.
+
 ## Using the Sitemap Builder
 
+The Sitemap Builder lists every page so you can check them all at once.
+
 <Steps>
-  <Step title="Open Website Settings">
-    In the Website Builder, click the **Settings** gear icon in the left sidebar.
-
-    <Frame>
-      ![Website settings panel](/images/website-settings-favicon-upload.png)
-    </Frame>
-  </Step>
-
   <Step title="Open Sitemap Builder">
-    Scroll to **Sitemap Builder** and click **View/Edit**. A modal opens showing all your pages.
+    In the builder, click **Domain** under **Site**. Under **Advanced** → **Sitemap**, click **View sitemap**. The Sitemap Builder opens with all your pages.
 
     <Frame>
       ![Sitemap builder modal](/images/website-sitemap-builder-modal.png)
@@ -80,7 +85,7 @@ When you hide a page and publish, CoachIQ does four things:
 
     Click the **eye icon** to toggle visibility:
     - **Eye visible** = The page is in your sitemap and open to search engines
-    - **Eye crossed out** = The page is hidden: left out of your sitemap, blocked in `robots.txt` and tagged `noindex`. It still loads for anyone with the link
+    - **Eye crossed out** = The page is hidden: left out of your sitemap and menus, blocked in `robots.txt` and tagged `noindex`. It still loads for anyone with the link
 
     <Frame>
       ![Page hidden from sitemap](/images/website-sitemap-page-hidden.png)
@@ -88,7 +93,7 @@ When you hide a page and publish, CoachIQ does four things:
   </Step>
 
   <Step title="Close and Publish">
-    Close the modal and click **Publish** to update your sitemap.
+    Close the Sitemap Builder and click **Publish** to update your sitemap.
   </Step>
 </Steps>
 
@@ -107,7 +112,7 @@ When you hide a page and publish, CoachIQ does four things:
 
 <AccordionGroup>
   <Accordion title="Does hiding a page make it private?">
-    No. Anyone with the direct link can still visit the page. Hiding only affects search engines and AI tools that follow your sitemap, `robots.txt` and robots tags. Don't put private information on a website page.
+    No. Anyone with the direct link can still visit the page. Hiding takes it off your menus and out of search engines and AI tools that follow your sitemap, `robots.txt` and robots tags. Don't put private information on a website page.
   </Accordion>
 
   <Accordion title="How long until Google notices the change?">
@@ -119,7 +124,7 @@ When you hide a page and publish, CoachIQ does four things:
   </Accordion>
 
   <Accordion title="Why is my home page called Home Page?">
-    If your home page has no **Title** in its page settings, the Sitemap Builder and your `llms.txt` name it **Home Page**. Give the page a title in its page settings to use your own name. It still opens at your site's main address.
+    If your home page has no **Page title** in its page settings, the Sitemap Builder and your `llms.txt` name it **Home Page**. Give the page a title in its page settings to use your own name. It still opens at your site's main address.
   </Accordion>
 
   <Accordion title="Should I hide my blog posts?">
