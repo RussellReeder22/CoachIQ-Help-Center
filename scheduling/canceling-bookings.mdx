@@ -13,15 +13,15 @@ Cancel from **Scheduling → Calendar**. First decide whether you are removing *
 | Remove one athlete from a session | Open that athlete's booking and cancel it |
 | Cancel a class for everyone on one date | Open the session and use **Cancel Session** |
 | Skip one date in an athlete's recurring series | Open the recurring booking's **Occurrences** and use **Skip** |
-| Stop a recurring booking | Remove the recurring pattern; review the scope before confirming |
+| Stop a recurring booking | Open the booking's **Edit booking** and use **Delete series** |
 | Keep the booking but change its time | [Move or reschedule it](/scheduling/editing-rescheduling-bookings) |
 
 ## Cancel one athlete's booking
 
 1. Open the session on the calendar and find the athlete in the participant list. You can also open the booking from the client's profile.
-2. Open the three-dot menu next to that athlete and choose **Cancel Booking**.
-3. Confirm the cancellation. The confirmation names the client by full name (so two clients who share a first name can be told apart), with the date and time; a booking that runs past midnight shows both dates. **No** keeps the booking. The same confirmation appears when you cancel from a bookings list.
-4. If the booking used credits, choose **Cancel Without Refund** or **Cancel and Refund Credits**.
+2. Open the three-dot menu next to that athlete and choose **Cancel booking**.
+3. Confirm the cancellation. The confirmation asks, for example, "Cancel Jaden Whitfield's booking?", naming the client in full (so two clients who share a first name can be told apart) with the date and time; a booking that runs past midnight shows both dates. Turn on **Notify participants** to email the athlete and their family that the booking was canceled. **Keep booking** leaves it as it is. The same confirmation appears when you cancel from a bookings list.
+4. If the booking used credits, choose whether to return them. Nothing is picked for you, and closing the question leaves the booking as it was.
 5. Check that the athlete was removed and the other participants remain.
 
 <Frame>
@@ -38,7 +38,10 @@ Cancel from **Scheduling → Calendar**. First decide whether you are removing *
 2. Choose **Cancel Session** in the session's details.
 3. Review the date and affected participants.
 4. Review **Notify participants**, the recipient count, and the selected channels. The dialog offers **Announcement**, **SMS**, and **In-app message**. Edit the prefilled message if you need to explain the change.
-5. Click **Cancel Session** to confirm, or **Keep Session** to leave it as it is.
+5. If anyone booked with credits, choose **Cancel and refund N credits** or **Cancel without refund**. Nothing is chosen ahead of time.
+6. Click **Cancel Session** to confirm, or **Keep Session** to leave it as it is.
+
+With many people booked, the cancel can take a little while. If it isn't finished within about 15 seconds, the window says the session is still being canceled and shows **Check again**. The cancel keeps going; **Check again** doesn't cancel anyone twice or send the notice twice.
 
 This cancels that occurrence and closes that time. It does not delete the scheduler or close all future availability.
 
@@ -69,12 +72,12 @@ When staff cancel a credit booking, review the refund choice rather than assumin
 
 Use **Skip** for one occurrence, or end the series with **Set an end date**. Skipping a credit-paid date asks how many credits to return; for a series charged per lesson, that lesson's credits are offered. Shortening a per-lesson series can return credits for the lessons removed that haven't happened yet.
 
-Removing a whole series made before per-lesson credits gives no credits back. To return credits for future lessons on an older series, skip those dates with a refund, or [adjust the athlete's credits](/payments/credits/managing-athlete-credits). Check the scope before confirming: canceling an entire calendar session may affect other athletes as well. See [Recurring bookings](/scheduling/recurring-bookings) for occurrence changes and payment considerations.
+To stop a series from a date onward, use **Delete series** in **Edit booking**. It removes upcoming sessions only, keeps the earlier ones, offers the removed sessions' credits back and keeps a record. On an older series that took its credits once, the amount to return starts at 0 and you enter it. See [Delete a series](/scheduling/recurring-bookings#delete-a-series). Check the scope before confirming: canceling an entire calendar session may affect other athletes as well. See [Recurring bookings](/scheduling/recurring-bookings) for occurrence changes and payment considerations.
 
 ## After canceling
 
 Canceling a booking also removes its Google Calendar event, stops any scheduled booking automations for it, and runs your cancellation automations.
 
-Check the calendar, the athlete's credit or payment record, and any notification choices you made. If you promised a replacement session, [book it](/scheduling/manually-booking-athletes) and verify whether a credit should be redeemed; do not deduct twice for the same service.
+Check the calendar, the athlete's credit or payment record, and any notification choices you made. The participant line on the calendar and the client's **All activity** show who made a booking or cancellation: the staff member's name, and the connected app (such as ChatGPT or Claude) when the change came through one. If you promised a replacement session, [book it](/scheduling/manually-booking-athletes) and verify whether a credit should be redeemed; do not deduct twice for the same service.
 
 For athletes who did not attend, use [attendance tracking](/scheduling/checking-in-athletes). A no-show does not by itself tell CoachIQ to refund a payment or credit.

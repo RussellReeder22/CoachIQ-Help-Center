@@ -2,7 +2,7 @@
 title: "Set Booking Payments"
 sidebarTitle: "Booking Payments"
 description: "Choose free booking, payment by price, credits, or either, and verify the client checkout."
-keywords: ["booking payment", "paid booking", "free booking", "credit booking", "price", "pay to book", "guest booking", "checkout"]
+keywords: ["booking payment", "paid booking", "free booking", "credit booking", "price", "pay to book", "guest booking", "checkout", "needs a price", "not ready to book"]
 icon: "credit-card"
 ---
 
@@ -35,6 +35,18 @@ The switch only appears on Free schedulers. Paid schedulers follow the guest che
 <Frame>
   ![Payment section set to Paywalled with How they pay set to Price and a Product to select](/images/scheduler-payment-price-2026-11.png)
 </Frame>
+
+### When a paid scheduler has no price
+
+A **Paywalled** scheduler needs something to pay with: a product, a credit cost, or both. Until it has one, the builder shows a warning under **How they pay**, for example "Needs a price. Select a product or set a credit requirement, or choose Free." With several session lengths, it names the lengths missing a price: "Needs a price for 30 and 60 minute bookings."
+
+<Frame>
+  ![Payment set to Paywalled and Price with no product, Price by session length with 30 mins and 60 mins on Same as above, and the warning Needs a price for 30 and 60 minute bookings](/images/scheduler-needs-price-2026-12.png)
+</Frame>
+
+Families can't book a length with nothing to pay with. Instead of the Book button they see "This session isn't ready to book yet. Please contact your coach.", and **Not ready to book** where the price would be. Nothing is charged or saved. Lengths that do have a price, or a credit cost, still book as usual. The Schedulers list also marks these schedulers **Needs a price**.
+
+A product can't be deleted while a scheduler uses it as its price; the message says how many schedulers to update first. You can still archive it.
 
 Review fees and payment records in the Payments guides: [Processing fees](/payments/processing-fee) and [Transactions](/payments/transactions).
 

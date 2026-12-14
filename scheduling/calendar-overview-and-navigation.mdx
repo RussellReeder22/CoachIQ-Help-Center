@@ -3,7 +3,7 @@ title: "Use the Calendar"
 sidebarTitle: "Use the Calendar"
 description: "Read your schedule by day, week, month or space, find open times, and open a session to manage it."
 icon: "calendar"
-keywords: ["calendar", "day view", "week view", "month view", "list view", "resources view", "spaces", "session details", "busy", "open availability"]
+keywords: ["calendar", "day view", "week view", "month view", "list view", "resources view", "spaces", "session details", "busy", "open availability", "linked groups", "N more", "show more sessions"]
 ---
 
 Open **Scheduling → Calendar** to see bookings, find open times and manage a session. Use **Schedulers** to change what families can book, and **Setup** for availability, locations, resources, coaches and defaults.
@@ -33,9 +33,13 @@ If a booking seems to be missing, go back to **All sessions**, check the dates a
 | View | What you see |
 | --- | --- |
 | **Day** | One day, by coach or by space |
-| **Week** | Seven days side by side. Sessions longer than 30 minutes show the scheduler name on up to two lines. |
-| **Month** | Each session as one line: a dot in the scheduler's color, the start time and the name. When a day has more than fits, the last line says **+N more**; click it to open that day. |
+| **Week** | Seven days side by side. Sessions longer than 30 minutes show the scheduler name on up to two lines. When overlapping sessions don't all fit, a **+N more** button shows the hidden ones; keep clicking to move through them and back to the start. Day view works the same way. |
+| **Month** | The whole month fits the screen, with a count of sessions next to each date. Each session is one line: a dot in the scheduler's color, the start time and the name. When a day has more than fits, the last line says **N more**; click it to open that whole week in place, so you see every session that week without leaving the month. **Show less** closes it again, and opening another week closes the first. A saved view can show Month as **Cards with photos** instead of lines; see [Edit a view](/scheduling/saved-calendar-views#edit-a-view). |
 | **List** | Bookings in order, with **Upcoming**, **Canceled** and **Past** tabs. Loading more shows every date of a weekly booking. |
+
+<Frame>
+  ![Month view with the week of November 2 opened in place: every session that week shows, with Show less under Monday, and the next week still showing 1 more](/images/calendar-month-week-open-2026-12.png)
+</Frame>
 
 A booking that runs past midnight shows on both days: until midnight on the first day and from midnight on the next. Opening either part shows the same session with its full start and end. The count next to each day still counts only bookings that start that day.
 
@@ -61,8 +65,11 @@ Set up spaces under [Resources](/scheduling/resources).
 If your group shares a calendar with another group (see [Shared calendar across groups](/scheduling/shared-calendar-across-groups)), the other group's bookings can show on your calendar as **Busy** blocks:
 
 - **All sessions** shows them, with the space in use. They never show the other group's athletes, coaches or session titles.
+- Each linked group's Busy blocks have their own color, the same color as that group's dot in the filters, so you can tell which group holds the space. This works in Day, Week, Month, List and the spaces view.
+- In Day, Week and the spaces view, a Busy block names only the space the other group's booking actually holds. If their lesson takes one of two cages, you see that cage as busy and the other as open.
+- In Week view, back-to-back bookings from the other group on the same space show as one Busy block (1:00 to 1:30 and 1:30 to 2:00 show as 1:00 to 2:00). Day view still shows each one.
 - **My schedule** and a coach filter hide them, so your own sessions use the full width. Turn them back on under **Linked groups** in the filters. Hiding them never frees the time for booking.
-- Click a Busy block to see a small box with the group's name, the space and the time. It has no booking buttons.
+- Click a Busy block to see a small box with the group's name (in its color), the space and the time. It has no booking buttons.
 - If you coach in both groups, your own sessions in the other group show as sessions (title, time, space, number of athletes and a chip in that group's color), not as Busy blocks.
 
 ## Find open times
@@ -73,7 +80,7 @@ Open **Show** and pick **Open availability only** to see times that can still be
   ![Show menu with Everything and Open availability only](/images/calendar-show-menu-2026-11.png)
 </Frame>
 
-Openings have a dashed outline and no athlete pictures. Click one to add a participant. Each day shows the same openings count on a computer and on a phone; point at the number to see what it counts. In Month view a busy day shows as many whole openings as fit, then **+N more**.
+Openings have a dashed outline and no athlete pictures. Click one to add a participant. Each day shows the same openings count on a computer and on a phone; point at the number to see what it counts. In Month view a busy day shows as many whole openings as fit, then **N more**.
 
 Openings load in batches. If the calendar asks for a shorter range or fewer schedulers, narrow the view and try again. An empty or failed view doesn't mean you're fully booked.
 

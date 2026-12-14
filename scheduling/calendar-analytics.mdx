@@ -6,10 +6,12 @@ keywords: ["calendar analytics", "booking trends", "cancellations", "demand", "c
 icon: "chart-line"
 ---
 
-Open **Scheduling → Calendar** and click the chart icon next to the time zone. **Calendar analytics** opens with the range picker (for example **Last 30 days**) and **Export CSV** at the top right. Pick the range before you read the numbers.
+Open **Scheduling → Calendar** and click the chart icon next to the time zone. **Calendar analytics** opens with the range picker (**Last 7 days**, **Last 30 days** or **Last 90 days**) and **Export CSV** at the top right. Pick the range before you read the numbers.
+
+The report follows the **All schedulers** and **All coaches** filters you have on the calendar. With a filter on, the report names it under the title, for example "Coaches: Marcus Delgado", and the CSV uses the same filter. Clear the filters for the whole business.
 
 <Frame>
-  ![Calendar analytics with Last 30 days, Export CSV, Booking insights and the Scheduler breakdown table](/images/calendar-analytics-2026-11.png)
+  ![Calendar analytics with Last 30 days, Export CSV, Booking insights, and the Scheduler breakdown with a fully canceled scheduler at 0 bookings and 100.0% cancel rate](/images/calendar-analytics-2026-12.png)
 </Frame>
 
 Each part of the report is its own card. Fill rate shows as a colored label. A card with nothing in the range says so, for example "Nothing in this range yet."
@@ -25,6 +27,22 @@ Each part of the report is its own card. Fill rate shows as a colored label. A c
 | **Cancellation insights** | Which athletes or schedulers account for cancellations worth reviewing |
 
 Bookings and sessions are different: a group session can contain several athlete bookings. Read the metric labels before comparing a count with the number of blocks on your calendar.
+
+## How each number is counted
+
+Each card says **Bookings by session date**: a booking counts on the date of the session, not the day it was made.
+
+| Number | How it's counted |
+| --- | --- |
+| **Last 7, 30 or 90 days** | Exactly that many dates, ending today. Last 7 days is today and the 6 days before it. Bookings, cancellations and capacity all use the same dates. |
+| **Bookings** | Athlete bookings on sessions in the range. Each date of a repeating series counts on its own date. |
+| **Capacity** | How many athletes the sessions in the range could hold. |
+| **Fill rate** | Bookings out of capacity. |
+| **Cancel rate** | Cancellations out of all bookings made, kept plus canceled. One kept booking and one canceled reads 50%. A scheduler whose bookings were all canceled stays in the list with 0 bookings and 100% cancel rate. |
+| **Coach breakdown** | A scheduler with chosen coaches counts only for those coaches. A scheduler with no coach chosen (open to all coaches) counts for every Admin and Coach. |
+| **Slowest times** | The quietest time ranges, listed separately from **Most booked hours**. |
+
+These numbers won't match **Booked** on [Home](/home/overview#activity), which counts bookings by the day they were made.
 
 ## Make a useful comparison
 

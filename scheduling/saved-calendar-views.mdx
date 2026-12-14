@@ -2,7 +2,7 @@
 title: "Save Calendar Views and Find Open Availability"
 sidebarTitle: "Saved Views & Openings"
 description: "Find unbooked times, filter the openings you need, and save a calendar view for yourself or your team."
-keywords: ["saved views", "calendar views", "open availability", "unbooked times", "find openings", "default view", "calendar filters"]
+keywords: ["saved views", "calendar views", "open availability", "unbooked times", "find openings", "default view", "calendar filters", "month layout", "cards with photos", "edit view"]
 icon: "bookmark"
 ---
 
@@ -29,18 +29,19 @@ Booked sessions and rented resources stay hidden while open availability is on. 
 
 ## Save your view
 
-After changing the filters, choose **+ Save view**.
+After changing the filters, choose **+ Save view** next to your view chips. The **Save view** window starts with the calendar as you have it now.
 
 <Frame>
-
-![Save view window with View name, This view shows, the Share with team switch and Create view](/images/calendar-save-view-2026-11.png)
-
+  ![Save view window with View name, Opens in, Show, Time zone, Schedulers and coaches, By athlete, Month layout, Share with team, Open this view first and Create view](/images/calendar-save-view-2026-12.png)
 </Frame>
 
-1. Give the view a name you will recognize, such as **Open Availability**.
-2. Review **This view shows**, including the opening types, calendar view, coach and scheduler filters, and timezone.
+1. Give the view a **View name** you will recognize, such as "Front desk".
+2. Check the settings: which view it **Opens in**, what to **Show**, the **Time zone**, the scheduler and coach filters, and the **Month layout** (see [Edit a view](#edit-a-view) for what each one does).
 3. If you want the team to use it, turn on **Share with team**. The team can open a shared view; Admins can edit it.
-4. Choose **Create view**. Use its chip above the calendar to return to it.
+4. To have the calendar open on it, turn on **Open this view first**.
+5. Choose **Create view**. Use its chip above the calendar to return to it.
+
+**New view** in **Manage views** opens the same window.
 
 ## Manage views and set your default
 
@@ -50,7 +51,25 @@ Click the list icon next to your view chips to open **Manage views**. It has two
   ![Manage views with My views listing the Built in views, Shared with team showing No shared views yet, and New view](/images/calendar-manage-views-2026-11.png)
 </Frame>
 
-Star a view to make it the one that opens first when you come back to the calendar; it gets a green **Opens first** label. The default is personal, even when the view is shared with the team. Remove the star to clear it.
+- **Star** a view to make it the one Calendar opens on. Only one view has the star; starring another moves it. The star is personal, even when the view is shared with the team.
+- On a view you made, click the pencil to **Edit view**, or the bin to delete it.
+
+### Edit a view
+
+**Edit view** has the same settings as **Save view**. The built-in views can't be edited, so to change how one of them looks, for example to show Month as **Cards with photos**, make a new view with the settings you want and star it.
+
+| Setting | What it does |
+| --- | --- |
+| **View name** | The name on the chip |
+| **Opens in** | **Day**, **Week**, **Month** or **List** |
+| **Show** | **Everything** or **Open availability** |
+| **Time zone** | The zone the view shows times in |
+| **Schedulers and coaches** | The scheduler and coach filters, and **By athlete** |
+| **Month layout** | **Lines** (one line per session) or **Cards with photos** (a card per session with the athletes' photos). Used when the view is in Month |
+| **Share with team** | Your team can open the view; Admins can edit it |
+| **Open this view first** | Calendar opens on this view. It takes the star from the view that has it |
+
+Click **Save**, or **Delete view** to remove the view.
 
 Your view chips also show in the CoachIQ app's calendar, where you can swipe through them.
 
@@ -60,6 +79,6 @@ Deleting a saved view removes that saved configuration; it does not delete booki
 
 Check the selected period, schedulers, coaches, and opening types first. **No openings this month** means the schedulers in view are booked up or have no availability in that period; it does not mean the entire business has no openings.
 
-Openings load progressively: a thin line across the top of the calendar shows progress, and the grid is usable as soon as the first results appear. Open times show a dashed outline, with the time first, the scheduler name, and what the opening is for (coach, resource, location). In Month view a day shows as many whole openings as fit, then **+N more**; click it to open that day. If the calendar still asks for a shorter range or fewer schedulers, narrow the request and retry.
+Openings load progressively: a thin line across the top of the calendar shows progress, and the grid is usable as soon as the first results appear. Open times show a dashed outline, with the time first, the scheduler name, and what the opening is for (coach, resource, location). In Month view a day shows as many whole openings as fit, then **N more**; click it to open that week in place. If the calendar still asks for a shorter range or fewer schedulers, narrow the request and retry.
 
 For more on navigation and bookings, see [Use the Calendar](/scheduling/calendar-overview-and-navigation) and [How availability works](/scheduling/how-availability-works).
