@@ -7,7 +7,7 @@ keywords: ["staff", "coaches", "admin", "add coach", "invite coach", "staff role
 ---
 
 <Info>
-  **Where to find this**: **People › Staff**. Only admins see this page.
+  **Where to find this**: **People › Staff**. Only Admins can add staff. A Coach with full access can open the page to see the team, without **Add**.
 </Info>
 
 Staff are the people who run your business with you. Each one is either an **Admin** or a **Coach**:
@@ -15,7 +15,7 @@ Staff are the people who run your business with you. Each one is either an **Adm
 | Role | What they can do |
 |---|---|
 | **Admin** | Everything: every page, payments, settings, adding staff and setting staff access. Admins can't be limited. |
-| **Coach** | Run sessions, work with clients and use the pages their [staff access](/people/staff-access) allows. Coaches never see the Staff page. |
+| **Coach** | Run sessions, work with clients and use the pages their [staff access](/people/staff-access) allows. A Coach with full access can see the Staff page but can't add staff. |
 
 <Tip>
   Make someone an Admin only if you'd trust them with your payments and settings. Most assistant and part-time coaches should be Coaches.
@@ -41,10 +41,12 @@ To choose which pages and clients a coach can see, use [Staff access](/people/st
 
 <Steps>
   <Step title="Open Add staff">
-    On **People › Staff**, click **Add**.
+    On **People › Staff**, click **Add**. Only Admins see **Add**.
   </Step>
   <Step title="Enter their email addresses">
     Type each email and press Enter or a comma after it. You can add several people at once. They get access only to this business, with the permissions you give them.
+
+    If an address isn't valid, it stays in the box with "Enter a valid email address, like name@example.com." Correct it and press Enter again. Nobody is added until every address is valid.
   </Step>
   <Step title="Choose how to add them">
     - **Add & send invitation** emails each person a link to set their password and sign in.
@@ -61,7 +63,8 @@ To choose which pages and clients a coach can see, use [Staff access](/people/st
 - Everyone you add starts as a **Coach** on your **Default coach access**. Open their card to change their role or give them their own access.
 - The invitation link works once and expires after 24 hours. Sending a new one replaces the old link. Someone who already has a CoachIQ login gets a sign-in link instead, and their password isn't changed.
 - The invitation is sent even when you've paused staff emails for your business.
-- If an invitation fails to send, the person is still on your staff. Add the same email again with **Add & send invitation** to resend it; they won't be added twice.
+- The window then shows the result for each address. The heading tells you how it went: **Staff added** when everyone was added, **Some staff added** when only some were, and **No staff added** when none were. Each address that wasn't added says why.
+- If an invitation fails to send, the person is still on your staff. Add the same email again: the result says they're already on your staff, and offers to send the invitation again. They won't be added twice, and the heading then reads **Invitation sent** rather than saying staff were added.
 
 <Note>
   An existing client can't be added from **Add staff**; they show as "Not added". To make a client a coach, open their profile from **People › Clients** and change their **Role** to Coach.
@@ -105,7 +108,7 @@ Each staff member chooses their own email and push notifications. An Admin can p
     Yes. Every coach starts on **Default access**. Click **Access** on one coach's card to give them their own settings. See [Staff access](/people/staff-access).
   </Accordion>
   <Accordion title="Can coaches see the Staff page?">
-    No. Only admins see **People › Staff**.
+    A Coach with full access can open **People › Staff** to see who's on the team. They don't get **Add**, and only Admins can change a coach's access.
   </Accordion>
   <Accordion title="Does saving staff access in the mobile app work?">
     Yes. You can save Default coach access and one coach's access from the CoachIQ app as well as the web.
