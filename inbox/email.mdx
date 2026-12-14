@@ -3,7 +3,7 @@ title: "Send an email from the Inbox"
 description: "Write a formatted email to clients, tags or any address with a Blank, Branded or Spotlight design, first names, images and PDFs, and find sent emails."
 sidebarTitle: "Email"
 icon: "envelope"
-keywords: ["send email", "Inbox email", "branded email", "email composer", "Spotlight", "email design", "email logo", "client follow-up", "merge fields", "first name", "personalize", "images in email", "PDF attachment", "unsubscribe", "bounced", "can't get email", "signature"]
+keywords: ["send email", "Inbox email", "branded email", "email composer", "Spotlight", "email design", "email logo", "client follow-up", "merge fields", "first name", "personalize", "images in email", "center text", "align", "center image", "recipients", "not delivered", "email failed", "PDF attachment", "unsubscribe", "bounced", "can't get email", "signature"]
 ---
 
 <Info>
@@ -20,24 +20,36 @@ Send an email when a message needs a subject line, formatting, pictures or a doc
   </Step>
   <Step title="Choose who gets it">
     In **Add clients, tags or an email**, pick people, tags or roles, or type an email address. People without an email address show **No email address**. If an address you type belongs to someone in People, the email is linked to that person, so it shows under their name in your Inbox.
+
+    Under the field, a line shows how many addresses get it, for example **19 email addresses get this.**, and how many people are left out and why. See [Email totals](/inbox/new-message#email-totals).
   </Step>
   <Step title="Add a subject">
     Write a clear **Subject**. Recipients see it first.
   </Step>
   <Step title="Write your email">
-    Write under **Email content**. The toolbar has paragraph styles, lists, text colour, bold, italic, underline and links. Use **Insert field**, **Image** and **PDF** to personalize it and add files (see below).
+    Write under **Email content**. The toolbar has paragraph styles, lists, **Align left**, **Align center** and **Align right**, text colour, bold, italic, underline and links. Use **Insert field**, **Image** and **PDF** to personalize it and add files (see below).
   </Step>
   <Step title="Choose a design">
     Open **Design: Blank** to pick **Blank**, **Branded** or **Spotlight**. See [Choose a design](#choose-a-design).
   </Step>
   <Step title="Send">
-    Click **Send email**. If the subject, the message or a recipient is missing, a red line next to the button says what's missing, and nothing is sent or lost. For a group, check the review step, then send.
+    Click **Send email**. If the subject, the message or a recipient is missing, a red line next to the button says what's missing, for example **Add a subject to send your email.**, and nothing is sent or lost. For a group, check the review step, where you can also remove people from the list, then send. See [Review and send](/inbox/new-message#step-4-review-and-send).
   </Step>
 </Steps>
 
 <Frame caption="New email: recipients, Subject, the email content with Insert field, Image and PDF, and the Design menu.">
 
 ![New email window with the recipient field, Subject, Email content toolbar, Insert field, Image and PDF buttons and Design: Blank](/images/inbox-new-email-2026-11.png)
+
+</Frame>
+
+## Align text
+
+Click in a paragraph, then **Align left**, **Align center** or **Align right** in the toolbar. Centered text suits a heading, a date or a call to action. Each paragraph keeps its own alignment, so you can center one line and leave the rest on the left. The same buttons are in Marketing emails.
+
+<Frame caption="A centered line in a new email. The red line beside Send email says the subject is missing.">
+
+![New email with Ethan Caldwell picked, 1 email address gets this, the alignment buttons in the toolbar, a centered line of text and Add a subject to send your email beside Send email](/images/inbox-email-align-2026-12.png)
 
 </Frame>
 
@@ -49,7 +61,7 @@ If a name is missing, the email still reads naturally ("there", "your athlete").
 
 ## Add images
 
-Click **Image** to add a picture from your [Media Hub](/content/media-overview) or upload one from your device. You can add up to 10 images to an email, in any design. Each image can be full width or small, and can link to a web address. iPhone photos (HEIC) and WebP images arrive as normal pictures. What you see in the editor is what recipients see.
+Click **Image** to add a picture from your [Media Hub](/content/media-overview) or upload one from your device. You can add up to 10 images to an email, in any design. Click an image to see its options: **Full width** or **Small**, **Left** or **Center**, **Add link** and **Remove**. Centering works on small images; a full-width image already fills the email. iPhone photos (HEIC) and WebP images arrive as normal pictures. What you see in the editor is what recipients see.
 
 ## Attach PDFs
 
@@ -93,7 +105,7 @@ Each email address uses **0.1 messaging credit**, so 10 emails use 1 credit. Tha
 
 Click **Email** in the Inbox filters. Each row shows who it went to ("To Nicole Rivera", "To 3 clients"), the subject in bold, and **Sent**. An email that didn't reach everyone shows **Not delivered** or **Partly delivered**.
 
-Open a row to see the email as sent: **From**, **To** and **Sent**, with the delivery status, then the message. Archive and restore sent emails like any conversation; they never count as unread. Everyone on your staff with Inbox access can see your club's sent emails. Emails sent before September 23, 2026 aren't listed.
+Open a row to see the email as sent: **From**, **To** and **Sent**, with the delivery status, then the message. **To** lists every recipient: clients by name and typed addresses as you entered them. If an email didn't reach someone, their address is marked, so you can see who to follow up with. Some group emails sent before December 12, 2026 show only the number of recipients. Archive and restore sent emails like any conversation; they never count as unread. Everyone on your staff with Inbox access can see your club's sent emails. Emails sent before September 23, 2026 aren't listed.
 
 ## Replies to your emails
 
@@ -124,6 +136,8 @@ Designs change how an email looks. They don't create a mailbox or connect Gmail.
 - **No Appearance controls:** choose Branded or Spotlight; Blank has none.
 - **Wrong logo:** check which group you're in, then choose **App logo** or a specific image.
 - **Starter copy replaced your writing:** starter copy replaces the subject and message. Pick it first.
+- **"Email not sent." beside Send email:** the email was refused, and the line says why (for example, not enough credits). Your draft stays in the window. Fix the cause, then click **Try again**.
+- **"We couldn't confirm this email was sent. Check the conversation for it before sending again."** The connection dropped before CoachIQ heard back. Your draft stays. Look under the **Email** filter first; if it's there, it went out, so don't send it again.
 - **"Your organization doesn't have enough credits to send this email."** Your draft stays in the window. An admin can add credits on the **Credits** page (or ask CoachIQ support from **Help** if your club doesn't have it), then send again. See [Messaging credits](/inbox/sms-credits).
 - **Someone didn't get it:** open the email under the **Email** filter and check the address and its status. Check whether they're on the **Can't get email** list, and ask them to look in spam or junk.
 

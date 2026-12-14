@@ -2,7 +2,7 @@
 title: "Send a new message: people, tags, teams and roles"
 description: "Start a direct message, announcement, text or email from the Inbox, choose who gets it by name, tag, team or role, and check the list before it goes out."
 sidebarTitle: "Send a New Message"
-keywords: ["new message", "send message", "group message", "message a tag", "tags", "sub-tags", "message a team", "roles", "recipients", "send to", "Add clients or tags", "review", "See list", "not on the app yet", "text instead", "email instead", "send limit", "mass message"]
+keywords: ["new message", "send message", "group message", "message a tag", "tags", "sub-tags", "message a team", "roles", "recipients", "send to", "Add clients or tags", "review", "See list", "remove recipient", "remove from list", "Undo", "no login", "not on the app yet", "text instead", "email instead", "send limit", "mass message"]
 icon: "pen-to-square"
 ---
 
@@ -69,7 +69,7 @@ Clicking one switches your message to a text or an email with that person alread
 
 CoachIQ only sends to people who belong to your club:
 
-- Announcements and group emails go to accepted members. People whose membership is incomplete, suspended or declined are skipped.
+- Announcements and group emails go to accepted members. People whose membership is incomplete are skipped, and members who are Suspended or Declined don't receive messages.
 - Direct messages can't go to someone who isn't an active member.
 - Texts go only to people in your club, and never to someone who has turned texts off or has no mobile number.
 - Emails skip people on your [Can't get email](/inbox/email#people-who-cant-get-your-email) list.
@@ -85,7 +85,34 @@ Click **Attach** to add a form, media, a product or a scheduler. See [Message at
 
 The send button says what will happen: **Send message**, **Send text** or **Send email**.
 
-When a message goes to a group, you get a review step first: **Review message**, **Review text**, **Review email** or **Review announcement**. It shows how many clients get it, a preview, and **See list**, which names everyone it reaches. **Back to edit** returns to your message. The main button reads **Send to** and the number of clients.
+When a message goes to a group (a tag, team or role), you get a review step first: **Review message**, **Review text**, **Review email** or **Review announcement**. It shows what you picked under **Sending to** and **See list**, which names everyone it reaches. **Review announcement** also shows a preview of the post. **Back to edit** returns to your message.
+
+### Check and trim the list
+
+Click **See list** to open the full list. Each row shows the person and their role:
+
+- An athlete without their own login reads **No login · reaches** and the parent who gets the message for them.
+- A parent reads **Parent of** and their children's names. A parent with two children on the list still gets one copy.
+
+In **Review message**, **Review email** and **Review announcement**, you can leave someone out of this send: click the **×** on their row. (An announcement to **Everyone** has no ×; pick a tag or role instead if you need to trim it.) A line under the list reads **1 removed** (or however many you've taken off) with **Undo** to put them back. Removing a child also removes the parent who was only on the list for that child; a parent with another child still on the list stays.
+
+**Show more** loads the rest of a long list, and **Hide list** closes it. When you're happy with the list, click the send button. Only the people left on the list get the message.
+
+<Frame caption="See list in Review message. Lily Bennett was removed; her brother Owen still reaches their mother, so Laura Bennett stays.">
+
+![Review message with Athlete under Sending to, a list of athletes and parents each with an x, and 1 removed with Undo above Back to edit and Send message](/images/inbox-review-trim-2026-12.png)
+
+</Frame>
+
+### Email totals
+
+An email shows the real number of addresses it goes to, both in the composer under the To field and in **Review email**, for example **19 email addresses get this.** People left out are counted on their own line, for example **Left out: 14 people have no email address.** Each address is counted once, even if you also add someone by name who's already in the tag. The total changes as you add or remove recipients; for a moment it may show that it's still updating.
+
+### Announcement totals
+
+**Review announcement** shows the number of people, split into athletes, parents and staff (for example "37 people" with "Athletes 21 · Parents 12 · Staff 4"), and the button reads **Send to** and that number. When no staff are on the list, it counts clients instead, for example **Send to 10 clients**. In **See list**, staff read **Staff · app post**: they get the post in the app. A parent reads **gets one copy** however many of their children are on the list. See [Announcements](/inbox/announcements#who-gets-an-announcement).
+
+### After you send
 
 Messages to a group are sent separately: each person gets their own copy and replies come back as separate conversations. Nobody sees anyone else's reply.
 
@@ -104,7 +131,7 @@ You can also message people from a team, a client's profile or a calendar sessio
     Not in one pick. In **People**, filter for the clients you want, then add them by name, or give them a tag first.
   </Accordion>
   <Accordion title="Does a parent get messages meant for their child?">
-    Picking a team adds the athletes and their parents. Announcements also reach the joined parents of anyone you pick; see [Who gets an announcement](/inbox/announcements#who-gets-an-announcement). For direct messages, texts and emails, pick the parent too.
+    Picking a team adds the athletes and their parents. A direct message to a tag or role works like an announcement: it reaches the joined parents of the athletes it picks, once each, and an athlete without their own login gets no conversation of their own; their joined parent gets it instead. A parent who hasn't joined yet isn't included; once they join, they get the next message. See list on the review step shows exactly who gets it. Announcements also reach the joined parents of anyone you pick by name; see [Who gets an announcement](/inbox/announcements#who-gets-an-announcement). For a direct message to one person by name, a text or an email, pick the parent too.
   </Accordion>
   <Accordion title="What happens if I delete a tag?">
     The tag is removed from everyone who had it. Messages already sent to it don't change.
