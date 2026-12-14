@@ -16,7 +16,7 @@ If a Zap is misbehaving, start here. The first half is the exact error text Coac
 
 | Error message | What it means | How to fix it |
 |---|---|---|
-| `Unauthorized` | Your API Key and Group ID could not be authorised. This is the one that fails the connection itself. | Re-copy both from **Settings → Developer → API Keys**. The usual cause is pasting the **Org ID** instead of the **Group ID**. |
+| `Unauthorized` | Your API Key and Group ID could not be authorised. This is the one that fails the connection itself. | Re-copy the **Group ID** from **Settings → Developer → API Keys**, and paste the full key again (or generate a new one if you no longer have it). The usual cause is pasting the **Org ID** instead of the **Group ID**. |
 | `Unauthorized request...` | The request was not authorised. | Same as above: verify both values and reconnect the account in Zapier. |
 | `Send the group_id with your request.` | The Group ID was missing. | Reconnect your CoachIQ account in Zapier and make sure **Group ID** is filled in. |
 | `Event type not found` | A trigger tried to subscribe to an event CoachIQ does not recognise. | Remove and re-add the CoachIQ trigger. If it persists, contact support. |

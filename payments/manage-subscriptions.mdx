@@ -72,6 +72,12 @@ Two ways to cancel a subscription:
   ![Cancel membership dialog with end-of-period and immediate options](/images/release-guides-sep30/cancel-membership.png)
 </Frame>
 
+### End a membership that Stripe doesn't bill
+
+Some recurring memberships have no Stripe subscription behind them: one an automation granted (such as a \$0 membership from **Grant Product Purchase**), one redeemed with an access code or a free checkout, or one you added by hand. You can end these from the client's **Products** tab too. The cancel window offers **Immediately** and says nothing will be charged or refunded. The membership ends at once, and the row then reads **Ended** with no cancel action.
+
+A membership that Stripe bills can't be ended this way; cancel it as above so Stripe stops billing.
+
 <Note>
   If the subscription pays for more than one athlete, canceling it would affect the other memberships. Follow [Shared family memberships](/payments/shared-family-memberships#remove-one-athlete) to remove one athlete instead.
 </Note>
@@ -89,7 +95,7 @@ If a client reports charges for a membership missing from Products, check **Clie
   ![Payment Methods showing Not on a purchase and Cancel subscription](/images/release-guides-sep30/unmatched-subscription.png)
 </Frame>
 
-A membership still linked to a purchase is managed from **Products → Cancel membership**. If checkout has only just completed, the app may temporarily block cancellation while it finishes processing; follow the displayed explanation before trying again.
+A membership still linked to a purchase is managed from **Products → Cancel membership**. When Stripe cancels or ends a subscription, the purchase linked to it stops reading **Active** on the client's profile. If checkout has only just completed, the app may temporarily block cancellation while it finishes processing; follow the displayed explanation before trying again.
 
 ## Canceling versus removing a purchase
 
@@ -158,11 +164,16 @@ Check the **default** label separately from whether the new card was added. Conf
 
 Clients can also change the card on a specific membership from **Billing**, including after a missed payment or after the old card was removed. If a change can't be made, they see the reason. They can remove a saved card, even their only one, unless it's the only card paying for an active membership; then they're asked to add another card first. Removing a card moves its memberships to the default card and doesn't cancel them.
 
-If a client can't cancel a membership themselves, **Billing** tells them why: only the person who pays can cancel, or the coach has to cancel it (with a button to message you).
+If a client can't cancel a membership themselves, **Billing** tells them why: only the person who pays can cancel, or the coach has to cancel it (with a button to message you). A member whose membership is billed through Stripe but isn't linked to its subscription in CoachIQ is asked to contact you; the membership stays active until you cancel it. Free and manually added memberships that allow self-cancel still end straight away.
 
 **You check what's on file**
 
-Open the client's profile and click the **Payment Methods** tab. It lists every saved card with the default marked, and shows which card each membership will actually charge, so you can confirm a new card landed (or that an expiring one is still the default) without opening Stripe. Details: [Payment methods on file](/people/client-profiles/client-profiles-subscriptions#payment-methods-on-file).
+Open the client's profile and click the **Payment Methods** tab. It lists every saved card with the default marked, and shows which card each membership will actually charge, so you can confirm a new card landed (or that an expiring one is still the default) without opening Stripe. Each membership row also shows:
+
+- **Started** and **Next bill** dates, a trial end where there is one, and the end date of a membership set to end after a number of payments or on a date.
+- With a coupon: the price after the coupon, the coupon's name and end date, and the price before the coupon.
+
+When you schedule a cancellation at period end, or choose to keep the membership, from **Manage**, the row updates straight away. If the client's memberships can't load, the tab says **Unable to load subscriptions** with **Try again**, instead of showing an empty list. Details: [Payment methods on file](/people/client-profiles/client-profiles-subscriptions#payment-methods-on-file).
 
 ## Handling failed subscription payments
 

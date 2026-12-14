@@ -43,7 +43,7 @@ When the buyer pays the fee, Stripe's percentage applies to the whole \$104.40, 
     </Frame>
   </Step>
   <Step title="Check the preview and save">
-    The preview shows the price, the processing fee, and the total the buyer pays, and **You receive about** shows your payout. The estimate uses Stripe's standard US card rate; your actual rate can differ by country, card, and currency conversion. Save the product.
+    The preview shows the price, the processing fee, and the total the buyer pays, and **You receive about** shows your payout. If **Add processing fee** is on but both fee fields are blank or 0, checkout adds the default 2.9% fee, and the builder says so: the total includes it and the **Product Preview** reads **2.9% (default)**. At a price of \$0.50 or less, no fee is added. The estimate uses Stripe's standard US card rate; your actual rate can differ by country, card, and currency conversion. Save the product.
   </Step>
 </Steps>
 
@@ -64,6 +64,19 @@ Separate ACH fees aren't switched on for every organization yet. If the builder 
 <Tip>
   Charging card payers a fee and bank payers none encourages families to pay large camp or season registrations by bank.
 </Tip>
+
+## The CoachIQ platform fee on memberships
+
+For a membership, CoachIQ's platform fee is taken from each invoice. From the December 12, 2026 release:
+
+- **Bank (ACH) memberships** take the normal platform fee on each recurring bank payment, worked out from what the member is billed by bank (the price plus any bank fee). Before, it was worked out from the card price, so it could differ from the normal fee. This applies to new bank memberships; existing ones keep their current fee for now. The builder shows your payout per recurring bank payment as well as per card payment.
+- **Plan changes** keep the current fee until the end of the current period. From the next period, the membership carries the fee a new checkout of the new plan would get, on the same payment method (card or bank). A **Forever** coupon that stays on the membership is counted the same way checkout counts it. A bank member stays on the bank price.
+- **Forever coupons** that bring a membership's price close to \$0 no longer push the platform fee to 100% of what's left to pay.
+- **Down payments**: the first invoice's platform fee is the fee on the membership price plus the fee rule for the down payment. It's no longer the price's fee percent applied to the whole first payment, which could take far more than the normal fee when the down payment was large.
+
+For a membership with a down payment, the builder's payout preview shows your payout on the first card payment. If a later payment is below Stripe's minimum charge, the preview says so, and explains that the smaller amount carries forward.
+
+Card-paid memberships without these cases, and one-time sales, are unchanged. Past invoices aren't changed.
 
 ## Changing a product's fee
 

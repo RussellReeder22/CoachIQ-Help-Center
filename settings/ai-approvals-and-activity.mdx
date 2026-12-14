@@ -30,6 +30,9 @@ Some changes from an outside app wait for you in CoachIQ instead of running afte
 
 - Removing a program, a lesson, slides or lesson content, items or people from a program, a product from a program, media placed in a program or lesson, or a media tag.
 - Renaming, once your connected apps have renamed 10 items within 24 hours.
+- Taking a tag off several people at once, and switching a tag off.
+
+For a tag removal, the approval card names the people who would actually lose the tag and counts only them. If the app named someone outside this group, or someone your role can't see, the card says how many were left out without naming them. Nothing changes until you approve; the tag stays in place while the request waits.
 
 To approve or decline one:
 
@@ -44,6 +47,7 @@ Removals you make yourself in CoachIQ, or approve through CoachIQ's own [Assista
 The **App activity** card appears in **Settings → General → Connections** once a connected app has changed something in your account. It groups the app's work by session.
 
 - **Review** lists everything the app did in that session.
+- When a tag removal only partly worked, its entry reads **Partly made** with a count of everyone named, for example "Partly made: 2 of 4 people. The rest did not change." People who were skipped aren't named. If nobody lost the tag, no entry is shown.
 - **Undo this session** shows each step first, then takes the session's changes back. It keeps anything someone else changed since, rather than overwriting newer work. Files the app uploaded stay in your Media Hub.
 - Anything an app **removed** is kept for **30 days** and can be put back from **Review**.
 - Website section edits put the whole section back exactly as it was. Only Admins can undo website edits; Coaches can see their own app activity.
@@ -52,7 +56,7 @@ The **App activity** card appears in **Settings → General → Connections** on
 
 The **Connected apps** section in **Settings → General → Connections** lists each AI app you approved for this group, whether it's **Read only** or **Can make changes**, when you approved it and last used it, and when you'll need to approve it again.
 
-To disconnect one, choose **Disconnect** and confirm. The app loses access to the group straight away, including every chat using it. To use it again, connect from the app. Each staff member sees and disconnects only their own apps. Signing out of the app's connection or changing your CoachIQ password also ends it.
+To disconnect one, choose **Disconnect** and confirm. The app loses access to the group straight away, including every chat using it. To use it again, connect from the app. Each staff member, Coaches included, sees and disconnects only their own apps. Signing out of the app's connection or changing your CoachIQ password also ends it.
 
 You can also remove CoachIQ from the app's side: **Customize → Connectors** in Claude, or ChatGPT's app or plugin settings. Removing the connection doesn't delete chats or Project files you saved in the assistant.
 
@@ -79,7 +83,7 @@ If something keeps going wrong, ask the assistant to **report a problem** to Coa
 
 ## Logs
 
-Changes from a connected app also appear in [Settings → Data → Logs](/settings/data#changes-from-connected-ai-assistants), under the staff member who approved them, with an **Outside app** label. Requests CoachIQ refused are marked **Refused**. If the app stopped an attempt itself, for example because the approval didn't match the preview, nothing reached CoachIQ and no Logs line is written.
+Changes from a connected app also appear in [Settings → Data → Logs](/settings/data#changes-from-connected-ai-assistants), under the staff member who approved them, with an **Outside app** label. To find them, type the app's name as Logs shows it, or part of it, in the search box. Requests CoachIQ refused are marked **Refused**. If the app stopped an attempt itself, for example because the approval didn't match the preview, nothing reached CoachIQ and no Logs line is written.
 
 ## Related
 

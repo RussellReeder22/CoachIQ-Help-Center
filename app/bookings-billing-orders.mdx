@@ -58,13 +58,18 @@ You can't remove a family's card from their profile; they manage cards here.
 
 Each membership shows its status, price, the card it bills to and how it renews, with **Cancel membership**.
 
+- An active membership shows when it started and its next bill date, for example "Started Oct 01, 2026 at 9:28 AM PDT" and "Next bill Dec 01, 2026". A membership set to end after a number of payments or on a date also shows its end date.
+- A membership with a coupon shows the price the family pays now and names the coupon.
+
 - A membership bought for a child is marked **For** and the child's name, and keeps that line after it's canceled until its access ends.
 - Access end dates and the dates in the cancel window show in the family's own time zone, for example "Access until Nov 25, 2026 at 11:22 AM PST". Your admin shows the same date.
 - A membership with nothing to pay, such as a free one or one you granted, says "No payment method needed."
 - A trial shows its end date next to the price. A membership whose payments you paused in Stripe shows **Payments paused**, and when they resume if you set a date; the family keeps their access, bookings and credits meanwhile.
 - If memberships can't load, the family sees a notice with **Retry**, not an empty list. "No active memberships." only shows when there really are none.
 
-**Cancel membership** shows when access ends before the family confirms: for a trial, the trial end date and that they won't be charged; for a paid membership, the end of the current period. It only shows when the product lets members cancel. When they can't cancel, the window says why, for example only the person who pays can cancel, or you need to cancel it, with a button to message you.
+**Cancel membership** shows when access ends before the family confirms: for a trial, the trial end date and that they won't be charged; for a paid membership, the end of the current period. It only shows when the product lets members cancel. When they can't cancel, the window says why, for example only the person who pays can cancel, or you need to cancel it, with a button to message you. A membership billed through Stripe that isn't linked to its subscription in CoachIQ can't be canceled by the family: they're asked to contact you, and it stays active until you cancel it.
+
+While the cancellation goes through, the question stays readable and the button reads **Canceling...**. Then **Membership canceled**, the date access ends and **Done** appear together. The membership row shows **Canceled** straight away, with "Access until" and the date while access remains. If it fails, the window says **Cancellation failed** with **Try again** and **Keep my plan**.
 
 To change or cancel a family's membership yourself, see [Manage subscriptions](/payments/manage-subscriptions).
 
@@ -74,7 +79,8 @@ Each credit pack shows what it's for, how many credits are left, a labeled bar o
 
 - **Credit use paused** with "Contact your coach" means a membership payment failed, so its credits can't be used until it's paid. See [Failed payments](/payments/failed-payments).
 - A pack from a lapsed membership shows its status and a **Re-subscribe** button. One-time credit packs show **Active**, **Expired**, **Credits unavailable** or **No credits left** instead.
-- When a pack's credits expire on different dates, the card names the next expiry and what has already expired.
+- When a pack's credits expire on different dates, the card names the next expiry and what has already expired. In the pack's details, expirations are listed nearest date first.
+- Credits a pack is holding, for example credits outside the booking window of a pack that counts from the session date, show as **on hold**, not expired.
 - A parent sees their own packs first, then each child's packs marked **For** and the child's name.
 
 ### Archive
@@ -84,6 +90,8 @@ Each credit pack shows what it's for, how many credits are left, a labeled bar o
 ## Orders
 
 **Orders** (under **Products** in the menu, and in the account menu) lists a family's purchases, newest first, with who each one is for and the first payment, the same way as the Billing archive.
+
+Orders and Billing show each amount in the currency it was charged in, even if your club later changed currency. Currencies without cents, such as yen, show whole amounts with no ".00".
 
 - If Orders can't load, the family sees a short message with **Try again**, not "No orders found".
 - Someone who opens Orders from an old link after their sign-in expired sees "Sign in again to see your orders" with a sign-in link. Their orders show once they sign in.

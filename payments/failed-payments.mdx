@@ -191,6 +191,10 @@ One-time payments don't retry automatically. You must manually recover them.
 - No access to product/credits
 - Must attempt payment again
 
+**Payment held for checking:**
+
+Sometimes a checkout payment goes through but CoachIQ can't record the order straight away. The payment is then held while it's checked, and afterwards the order is recorded or the payment refunded. Until then, the buyer sees "Your payment is being checked. Please don't pay again while we check it." and checkout offers no new payment. This applies in your app on the web and on your website, signed in or as a guest. If a family asks whether to pay again, tell them no.
+
 <Info>
   Client experience varies based on your notification settings. Configure Stripe email notifications in Stripe Dashboard.
 </Info>

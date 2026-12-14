@@ -34,12 +34,14 @@ Each row shows:
 | **Status** | Active, Trialing, Scheduled, Past due or Canceled, with notes under it such as **Trial ends [date]**, **Ends [date]**, **Cancels [date]**, **Billing starts [date and time]** or **Payments paused** |
 | **Started** | When the membership started |
 
-On a computer every note under the status shows on its own line. On a phone the row shows the first note, and the rest are in the subscription's details.
+On a computer every note under the status shows on its own line. On a phone the client and plan names use the full width of the row, with the status and the first note underneath; the rest are in the subscription's details.
 
 At the end of each row:
 
 - The person button opens the client's profile.
-- The **⋯** menu has **View subscription**, which opens the subscription's details (status, amount, product, start date, currency), and **Open product**, which opens the product in the builder.
+- The **⋯** menu has **View subscription**, which opens the subscription's details (status, amount, product, start date, currency, next renewal), and **Open product**, which opens the product in the builder.
+
+The details never show a **Next renewal** date that has already passed. If the stored billing period has ended, the field is left blank.
 
 The list loads more rows as you scroll. A client whose account was deleted shows as **Removed client**.
 
@@ -56,7 +58,7 @@ If nothing matches, the page says "No subscriptions match these filters." with *
 
 ## Resync Stripe
 
-If a membership you expect isn't listed, select **Resync Stripe** at the top right. CoachIQ checks your Stripe account again and tells you whether the resync started, is still running, or found everything up to date. The totals stay on screen while they update. If the resync fails, select **Try again**.
+If a membership you expect isn't listed, select **Resync Stripe** at the top right. CoachIQ checks your Stripe account again and tells you whether the resync started, is still running, or found everything up to date. The totals stay on screen while they update. After a resync starts, the page says when the list and totals may still be catching up; **Refresh** reloads the list without starting another resync. If the resync fails, select **Try again**.
 
 If Stripe isn't connected, the page shows "Stripe account not connected for this organization. Reconnect to resume live sync." See [Connect Stripe](/payments/connecting-stripe).
 
@@ -78,6 +80,9 @@ If Stripe isn't connected, the page shows "Stripe account not connected for this
     <Warning>
       While a membership is past due, its credits are paused, so the athlete can't book with them until the payment goes through. Contact the client to update their card. See [Failed payments](/payments/failed-payments).
     </Warning>
+  </Tab>
+  <Tab title="Incomplete">
+    The first payment of a new membership didn't go through, for example a declined card at checkout. The row may also read **Not on a purchase**. It shows no next renewal date, because nothing is billing.
   </Tab>
   <Tab title="Canceled">
     The membership has ended. A membership set to cancel later stays Active or Trialing, with **Cancels [date]**, until its end date.
