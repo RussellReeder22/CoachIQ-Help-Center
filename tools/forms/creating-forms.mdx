@@ -3,7 +3,7 @@ title: "Build a Form"
 description: "Create a form from scratch or a template, add and edit questions, set the design and what happens after someone submits, then save."
 sidebarTitle: "Build a Form"
 icon: "hammer"
-keywords: ["create form", "build form", "form builder", "form fields", "question types", "form templates", "add question", "edit form", "saved questions", "after submit", "multiple responses", "archive form", "duplicate form", "dark form", "submit button text"]
+keywords: ["create form", "conditional questions", "show this question", "only when", "skip logic", "branching", "build form", "form builder", "form fields", "question types", "form templates", "add question", "edit form", "saved questions", "after submit", "multiple responses", "archive form", "duplicate form", "dark form", "submit button text"]
 ---
 
 This page walks through the form builder from top to bottom: the Forms list, creating a form, adding questions, the form's design and settings, and saving. Payments, bookings and who has to log in are on [Guests, payments and bookings](/tools/forms/payments-and-bookings). Sharing is on [Share a form](/tools/forms/sharing-forms).
@@ -74,9 +74,9 @@ The builder has three columns, with the form drawn in the middle at phone width,
 
 The status beside **Undo** tells you where you are: **Not saved yet** for a new form, **Unsaved changes** after an edit, and **All changes saved** once it's saved. If you try to leave with unsaved changes, the builder asks first.
 
-The outline counts questions the same way as the Forms list. Headings and text blocks are counted separately, for example **10 questions · 1 text block**.
+The outline counts questions the same way as the Forms list. Headings and text blocks are counted separately, for example **10 questions · 1 text block**. The **Connections** tab counts them the same way.
 
-When the form takes a payment or books a session, it gets a second page. The pages show as tabs above the form (**1 · Questions**, **2 · Products**) and as groups in the outline. See [Guests, payments and bookings](/tools/forms/payments-and-bookings).
+When the form takes a payment or books a session, it gets a second page. The pages show as tabs above the form, in the order visitors see them (for example **1 · Questions**, **2 · Products**, or **1 · Sessions**, **2 · Questions**), and as groups in the outline. Click a tab to work on that page. See [Guests, payments and bookings](/tools/forms/payments-and-bookings).
 
 On a tablet or phone, the outline and the panel open as sheets over the page.
 
@@ -97,6 +97,8 @@ Click **Add question** at the bottom of the outline, or the **+** between two qu
 
 **Create new** at the bottom makes your own question: give it a **Title**, pick its **Type** (for example **Short answer**, **Checkboxes** or **Single choice**) and click **Create New Field**. **Manage saved questions** is where you delete a saved question. It asks before deleting. The menu itself only adds questions.
 
+A saved question that was never given a title shows as **Untitled question** with its row number (for example **Untitled question 2**), both in the menu and in **Manage saved questions**, so you can tell them apart.
+
 A question type has the same name everywhere: in this menu, in the outline and at the top of the panel.
 
 **Heading** and **Text block** are not questions. They never appear in responses and they don't label the question below them.
@@ -115,11 +117,12 @@ Click a question in the outline or on the page. The panel shows its settings.
 | **Required** | Families must answer before they can submit. Required questions show an asterisk (\*) |
 | **Options** | For choice questions: each answer, in order. Drag to reorder, **×** to remove, **Add option** to add one |
 | **Save to profile field** | Copies the answer into a field on the client's profile. **Not saved** keeps it on the response only |
+| **Show this question** | **Always**, or **Only when...** an earlier answer matches. See [Show a question only for some answers](#show-a-question-only-for-some-answers) |
 
 The **…** menu on a question in the outline has **Duplicate**, **Move to page** and **Delete**.
 
 <Warning>
-  **Put the question in the Label.** A question without a label shows its type as a grey stand-in on the page, and when you save, the builder warns you, for example: Question 2 has no label; visitors will see "Text". Give every choice a label too, or Responses can only show it as "Option 1", "Option 2".
+  **Put the question in the Label.** A question without a label shows its type as a grey stand-in on the page, and when you save, the builder warns you, for example: Question 2 has no label; visitors will see "Text". Give every choice a label too, or Responses can only show it as "Option 1", "Option 2". **Upload file**, **Waiver** and **Yes / No** questions are the exception: without a label they already show a name that says what's asked, so the builder doesn't warn about them.
 </Warning>
 
 A few rules the builder checks for you:
@@ -128,6 +131,37 @@ A few rules the builder checks for you:
 - A **Waiver** question needs a waiver picked before the form can be saved. With more than one waiver on a required question, families must tick every one. See [Waivers](/tools/waivers/waivers#add-a-waiver-to-a-form).
 - Before you delete a question, the builder shows any automations that use it, each with a link to open and check it. If a team's registration rule uses the question, it says so. Past responses keep their answers either way.
 - If every question on a form without a payment or booking is optional, someone who submits it blank sees "Answer at least one question before submitting." The message clears as soon as they answer one.
+
+## Show a question only for some answers
+
+A question can stay hidden until an earlier answer matches. For example, ask "Which positions do you want to try out for?" only when the family picked **Softball** for **Sport**.
+
+<Steps>
+  <Step title="Add the question it depends on">
+    The earlier question must be a choice question, such as single choice, and it must sit above the one you want to hide.
+  </Step>
+  <Step title="Select the follow-up question">
+    Click the question you want to show only sometimes, in the outline or on the page.
+  </Step>
+  <Step title="Choose Only when...">
+    At the bottom of the panel, under **Show this question**, choose **Only when...** instead of **Always**.
+  </Step>
+  <Step title="Set the condition">
+    Pick the earlier question, then **is** or **is not**, then the answer. The question gets an **Only when** label in the outline.
+  </Step>
+  <Step title="Save and preview">
+    Click **Save**, then **Preview** and try both answers to check the question appears and disappears.
+  </Step>
+</Steps>
+
+<Frame>
+  ![Show this question set to Only when... Sport is Softball, on a Positions question](/images/form-show-this-question-2026-12.png)
+</Frame>
+
+- A hidden question doesn't need an answer, even if it's **Required**. If someone answers it and then changes the earlier answer so it hides again, the hidden answer isn't saved.
+- **Waiver** and **Consent** questions always show. They have no **Show this question** setting, so nobody can skip agreeing.
+- If there's no choice question above the selected one, the panel says "Add a choice question above this one to show it only for some answers."
+- This works wherever the form is shown: the link, your app, your website and an embedded form.
 
 ## Design
 
@@ -200,7 +234,7 @@ Editing questions never erases past answers. Removed questions and choices stay 
 
 ## What forms can't do yet
 
-- Show or hide questions based on an earlier answer. Use an automation's **Only if** conditions on the answers instead (see [Responses and automations](/tools/forms/responses-and-automations#automations-triggered-by-forms)).
+- Jump to a different page based on an answer. A question can be [shown only for some answers](#show-a-question-only-for-some-answers), but every visitor goes through the same pages.
 - Save a half-finished response for later.
 - Add page breaks. The only extra pages come from taking a payment or booking a session.
 

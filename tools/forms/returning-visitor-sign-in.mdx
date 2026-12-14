@@ -6,7 +6,7 @@ sidebarTitle: "Returning Visitor Sign-In"
 icon: "right-to-bracket"
 ---
 
-Every form starts by asking visitors for their details, beginning with their email (**Guest or log in** in the builder). When a form doesn't allow guests, or takes a payment, CoachIQ needs to know who is submitting it. New visitors create an account as part of the form. Returning visitors, most often parents who registered a child last season, are asked to **sign in** as soon as they enter an email that already has an account.
+Every form asks visitors for their details before your questions, beginning with their email (**Guest or log in** in the builder). When a form doesn't allow guests, or takes a payment, CoachIQ needs to know who is submitting it. New visitors create an account as part of the form. Returning visitors, most often parents who registered a child last season, are asked to **sign in** as soon as they enter an email that already has an account.
 
 This is expected behavior, not a bug. Coaches have reported it as a bug more than once, so it helps to know what the athlete or parent actually sees.
 
@@ -20,7 +20,9 @@ Someone whose email is not in your organization goes straight through:
 
 1. They enter their email and the other details you ask for, and create an account.
 2. They answer your questions.
-3. They continue to the **Products** or **Sessions** page if the form has one, then submit.
+3. They continue to the **Products** page if the form takes a payment, then submit.
+
+On a form that books a session, or one that offers several products, they pick the session time or the product first, before step 1.
 
 ## What a returning visitor sees
 
@@ -30,7 +32,7 @@ Someone whose email already has an account with you sees a sign-in prompt appear
 - A **Forgot password?** link lets them reset it without leaving the form.
 - If they close the prompt, their form answers are **kept**, and a **Member Login** option stays available so they can sign in when ready.
 
-Once signed in, they continue through the rest of the form exactly as a new visitor would.
+Once signed in, they continue through the rest of the form exactly as a new visitor would. If they signed in from a link that opens the form, the form stays open with its questions; they don't need to reload or open the link again.
 
 ## Why it works this way
 

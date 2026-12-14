@@ -17,13 +17,13 @@ CoachIQ's waiver system lets you create waivers, attach them to products and for
 Navigate to **Tools → Waivers** to see all your waivers at a glance.
 
 <Frame>
-  ![The Waivers list with the All statuses filter, the Recent sort and one waiver signed by 3 of 37](/images/waivers-list-2026-11.png)
+  ![The Waivers list with the All statuses filter, the Recent sort and one waiver accepted by 3 of 33](/images/waivers-list-2026-12.png)
 </Frame>
 
 | Column | What it shows |
 |--------|---------------|
-| **Waiver** | The waiver's name, and how many products require it |
-| **Signed** | How many clients have accepted it out of everyone it covers, for example **3 of 37**. This matches the waiver's report |
+| **Waiver** | The waiver's name, and how many products require it. The count updates as soon as you link or unlink a product |
+| **Accepted** | How many clients have accepted it out of the athletes and parents expected to sign, for example **3 of 33**. Staff (Admins and Coaches) aren't counted. This matches the waiver's report and its CSV |
 | **Created** | When the waiver was made |
 
 The report icon on a row opens its compliance report.
@@ -41,7 +41,7 @@ Use the search box to find a waiver by name, the status filter (**All statuses**
 
   <Step title="Fill in the waiver details">
     - **Label** — Give your waiver a clear name (e.g., "Liability Waiver", "Cancellation Policy")
-    - **URL** — Link to the full waiver document. This can be a page on your CoachIQ website, a Google Drive link, a PDF, or any public URL.
+    - **URL** — Link to the full waiver document. This can be a page on your CoachIQ website, a Google Drive link, a PDF, or any public URL. The URL is optional. If what you type isn't a web address, the window says "Enter a valid web address, or leave this empty." and **Create Waiver** stays off until you fix it or clear the field.
 
     <Frame>
       ![Edit Waiver window with Label, URL, Status, Linked products, Archive and Save Changes](/images/waivers-edit-2026-11.png)
@@ -124,7 +124,7 @@ You can also require waiver acceptance on any form — useful for registration f
     Click **Save** at the top right. The builder shows **All changes saved** once the form is saved.
 
     <Check>
-      **Done!** Anyone submitting this form must accept the waiver first. If the question has more than one waiver, they must tick every one, and the message under the question names the one still to accept.
+      **Done!** Anyone submitting this form must accept the waiver first. If a required question has more than one waiver, **Submit** is held until every one is ticked, and the form marks each waiver still missing. Only the waivers they tick are recorded as accepted.
     </Check>
   </Step>
 </Steps>
@@ -143,14 +143,16 @@ The compliance report shows exactly who has accepted each waiver and who hasn't 
   <Step title="Review acceptance status">
     The compliance report shows:
 
-    - **All** — Every client in your system
+    - **All** — Every athlete and parent expected to sign. Admins and Coaches aren't included
     - **Accepted** — Clients who have agreed to the waiver (with the date)
     - **Missing** — Clients who have not yet accepted
 
-    When a parent accepts a waiver while buying for their child, the child shows as signed, with the date the parent signed. The CoachIQ app's report shows the same list.
+    The total at the top (for example **3 of 33 accepted**), the count in the Waivers list and the CSV all use the same people.
+
+    When a parent accepts a waiver at checkout while buying for their child, the child counts as accepted with the date of that purchase, not the date the parent first signed. See [Covered by a parent](/people/client-profiles/client-profiles-waivers#covered-by-a-parent). The CoachIQ app's report shows the same list.
 
     <Frame>
-      ![Compliance report for Liability Waiver showing 3 of 37 accepted, All, Accepted and Missing tabs, and Export CSV](/images/waivers-compliance-report-2026-11.png)
+      ![Compliance report for Liability Waiver showing 3 of 33 accepted, All, Accepted and Missing tabs, and Export CSV](/images/waivers-compliance-report-2026-12.png)
     </Frame>
   </Step>
 
@@ -160,7 +162,7 @@ The compliance report shows exactly who has accepted each waiver and who hasn't 
 </Steps>
 
 <Tip>
-  Filter by **Missing** to quickly identify clients who still need to accept. You can then send them a message through the Inbox with a link to the product or form that includes the waiver.
+  Filter by **Missing** to quickly identify clients who still need to accept. To chase one, open the client's profile, go to **Waivers** and click **Resend waiver**; see [Waivers on a client profile](/people/client-profiles/client-profiles-waivers).
 </Tip>
 
 ---

@@ -3,7 +3,7 @@ title: "Automation Builder Reference"
 description: "The Automations list and every part of the automation builder: When, Only if, steps, Data sources, Activity, Settings, Test run, saving and turning on."
 sidebarTitle: "Builder Reference"
 icon: "wrench"
-keywords: ["automation builder", "automations list", "when", "only if", "steps", "data sources", "conditions", "and/or groups", "activity", "test run", "turn on automation", "archive automation", "restore automation", "guardians", "dynamic fields", "@ fields", "# fields", "wait"]
+keywords: ["automation builder", "automations list", "when", "only if", "steps", "data sources", "conditions", "all of", "any of", "and/or groups", "no match", "activity", "test run", "turn on automation", "archive automation", "restore automation", "guardians", "dynamic fields", "@ fields", "# fields", "wait"]
 ---
 
 <Info>
@@ -27,7 +27,9 @@ If you haven't made any automations yet, the page offers three popular templates
 
 Archive automations you're done with (last season's registration flow, a one-off campaign) so the list shows only what's in use. An archived automation stops running and keeps its settings and Activity.
 
-To get one back, open the archived automations (the **Archived** tab, or **View archived** when everything is archived), open it and restore it. It comes back **turned off**, so check it and turn it on again when you're ready.
+To get one back, open the archived automations (the **Archived** filter, or **View archived** when everything is archived), open it and restore it. It comes back **turned off**, so check it and turn it on again when you're ready.
+
+If you open a saved link to an automation that's been archived, the page says it's archived instead of "not found", with **View archived automations** (which opens the Archived filter) and **Restore**. Restore asks first, then reopens the same automation, turned off.
 
 ## The builder
 
@@ -37,13 +39,13 @@ An automation opens full screen as a column of cards: what starts it, its condit
   ![The automation builder with When, Only if and Step 1 cards, and the step's settings open on the right](/images/automation-builder-2026-11.png)
 </Frame>
 
-The top bar shows the automation's name and status (**Inactive** or **Active**), the save state (**Not saved yet**, **Unsaved changes**), the **On/Off** switch, **Test run** and **Save**. The tabs under it are **Workflow** (the cards), **Activity** and **Settings**, with **Data sources** on the right.
+The top bar shows the automation's name and status (**Inactive** or **Active**), the save state (**Not saved yet**, **Unsaved changes**), the **On/Off** switch, **Test run** and **Save**. The top bar's switch is the only one; it's how you turn the automation on or off. The tabs under it are **Workflow** (the cards), **Activity** and **Settings**, with **Data sources** on the right.
 
 Nothing is saved until you click **Save**, and the builder stays open after saving. If you close it with unsaved changes, it asks first.
 
 ### When
 
-The trigger: what starts the automation. Click the **When** card, then **Change**, to see **What starts this automation?** Search or pick from the list, grouped as **People**, **Bookings**, **Payments & forms**, **Sales pipeline** and **Timing & other tools**.
+The trigger: what starts the automation. Click the **When** card, then **Change**, to see **What starts this automation?** Search or pick from the list, grouped as **People**, **Bookings**, **Payments & forms**, **Sales pipeline** and **Timing & other tools**. To leave without changing anything, click **Cancel** at the bottom or the **X** at the top; the step list closes the same way.
 
 <Frame>
   ![The trigger list: People, Bookings and Payments & forms triggers](/images/automation-triggers-2026-11.png)
@@ -59,12 +61,12 @@ Every trigger and what it carries is listed in the [Triggers and actions referen
 
 Conditions that decide whether the automation carries on. **No conditions** means it runs every time it starts.
 
-Click the **Only if** card, then **Add Condition**. Each rule compares a field to a value, for example **Product Label · Equal To · "Summer Camp"**. Rules sit in groups:
+Click the **Only if** card to open **Conditions**. Each rule compares a field to a value, for example **Product Label · Equal To · "Summer Camp"**; **Add rule** adds another. Rules sit in groups, and each group is set to:
 
-- **And**: every rule in the group must be true
-- **Or**: any one rule is enough
+- **All of**: every rule in the group must be true
+- **Any of**: any one rule is enough
 
-Groups can sit inside groups, so you can say "(bought a membership **or** a credit pack) **and** has no future booking". A group with no rules left can't be saved; remove it or add a rule.
+**Add group** puts a group inside the current one, so you can say "(bought a membership **or** a credit pack) **and** has no future booking". Each delete button says whether it removes a rule or a whole group. A group with no rules left can't be saved; remove it or add a rule.
 
 A **Scheduled Check** needs at least one condition to decide who it runs for. See [Scheduled automations](/tools/automations/scheduled-automations).
 
@@ -77,6 +79,8 @@ What happens when the conditions pass. Click **Add a step** and search or pick f
 </Frame>
 
 The **…** menu on a step card moves, duplicates or removes it. **Remove step** is also at the bottom of the step's panel.
+
+Each step card says what it does with what you picked, such as the session a booking step uses or the stage a **Move to Pipeline Stage** step moves to, so two similar steps are easy to tell apart. Until you pick something, the card says what's still missing.
 
 Most steps start with **Target User**:
 
@@ -93,6 +97,7 @@ Rules worth knowing:
 - **Wait/Delay** pauses the automation for that person for the time you set (minutes up to weeks; waits over 25 days work) or until a date and time. If it has a "continue only if" condition, CoachIQ checks it when the wait ends. If the person no longer matches, for example a lead tag was removed because they booked, the steps after the wait don't run. If you turn the automation off while someone is waiting, their run stops there.
 - **Grant Program Access to a User** adds the person to a private program until you revoke it. It doesn't change who else can open the program. Older automations saved with an access length show a note that the length isn't applied.
 - **Block Time** closes a window on your availability. **Unblock Time** reopens a window that the same automation closed, with the same name and times; blocks made by hand or by another automation are left alone.
+- **Add Credits to a User** and **Redeem Credits from a User** set to a specific product's bank need a real product picked. An automation with one of these steps and no product can't be turned on.
 - **Add a Product Purchase to a User** is skipped, with a note in Activity, for someone whose membership is Suspended or Declined. The rest of the automation carries on.
 
 Every step and its fields are in the [Triggers and actions reference](/tools/automations/triggers-actions-reference#all-actions).
@@ -103,7 +108,7 @@ Extra records fetched before the conditions run, for when a condition or message
 
 ## Settings
 
-The **Settings** tab holds the **Automation name**, shown in the Automations list and in Activity, and the **On** switch. Use letters, numbers, spaces and ordinary punctuation; a name with emoji or symbols such as arrows can't be saved.
+The **Settings** tab holds the **Automation name**, shown in the Automations list and in Activity, and the **Status**, for example "Off. Nothing runs or sends until you turn it on." Turn it on or off with the switch in the top bar. Use letters, numbers, spaces and ordinary punctuation; a name with emoji or symbols such as arrows can't be saved.
 
 ## Turn it on
 
@@ -115,19 +120,22 @@ New automations, including ones made from templates or by Copilot, start **off**
 
 Turning it off stops automatic runs. It doesn't stop a **Test run** from doing real things.
 
+If a step still needs something before the automation can run, for example a credits step with no product picked, turning it on is refused with a message about that step's product. Pick the product, save, and turn it on again.
+
 ## Test run
 
 **Test run** is available once the automation is saved. Pick the person to run it for. The window says plainly: "The test runs each step for this person, so messages are sent and their records can change." Use a test profile with an email and phone you control.
 
 - **Wait/Delay** steps are skipped in a test and marked **Skipped** ("Wait skipped in test run"), so the steps after them run straight away. Nothing is sent again later.
 - For **Purchase Made** and similar triggers, pick someone whose latest purchase or booking matches your conditions.
+- Test run doesn't turn the automation on. An automation that's off stays off during and after the test, so only the person you picked gets the steps; a real client's booking or purchase during the test doesn't start it.
 - The window scrolls on a small screen; **Cancel** and **Run Test Now** stay at the bottom. Email steps show their message as readable text.
 
 Check the result in **Activity** and on the test profile before you turn the automation on.
 
 ## Activity
 
-**Activity** lists every run, newest first, with what started it and when. It shows once the automation is saved. Expand a run to see each step. Steps that send something say what happened:
+**Activity** (headed **Recent runs**) lists every run, newest first, with what started it and how long ago it ran. It shows once the automation is saved. Expand a run to see each step, numbered in the order it ran (each run starts at #1). The run says in plain words whether its conditions passed and why; the technical details stay behind their own control for when support asks. Steps that send something say what happened:
 
 | Result | Meaning |
 | --- | --- |
@@ -139,9 +147,12 @@ Check the result in **Activity** and on the test profile before you turn the aut
 
 Other run results:
 
+- **No match**: the automation started, but nobody matched the **Only if** conditions, so no steps ran. This is normal, not a failure. A **Scheduled Check** that finds nobody shows the same.
 - **Stopped: condition no longer met**: a Wait ended and the person no longer matched. This is normal, not a failure.
 - **Stopped: automation switched off**, under a **Wait resume** heading: the automation was turned off during a wait.
 - **Failed**: something went wrong. Expand it for the reason before running anything again, so you don't repeat a step that already worked.
+
+An **Add to Pipeline** step shows a **Result** line: a new card was added, the person already had an open card so no new one was added, or a new card was added after their earlier one was closed. Runs from before this was added have no Result line.
 
 An automation with a Wait shows the run in two parts: the steps before the wait, then the rest when it ends. Runs recorded before this update keep their older wording, such as **Success**.
 
@@ -149,10 +160,13 @@ An automation with a Wait shows the run in two parts: the steps before the wait,
 
 <AccordionGroup>
   <Accordion title="My automation ran but nobody got the message">
-    Open **Activity** and expand the run. **Suppressed** means sending was off; a failed condition means the person didn't match; **Failed** on a step gives the reason, such as no phone number for a text.
+    Open **Activity** and expand the run. **Suppressed** means sending was off; **No match** means the person didn't match the conditions; **Failed** on a step gives the reason, such as no phone number for a text.
   </Accordion>
   <Accordion title="Save shows an error">
-    The builder names the problem: a name with emoji or symbols, a **Scheduled Check** with no condition, an empty condition group, an empty email, or a step that still needs a tag, session, product or form picked. A failed save doesn't leave a copy behind. If the automation was deleted in another tab, the save says "Automation not found. Reload the page and try again." and creates nothing.
+    The builder names the problem: a name with emoji or symbols, a **Scheduled Check** with no condition, an empty condition group, an empty email, or a step that still needs a tag, session, product or form picked. A failed save doesn't leave a copy behind. If the automation was deleted in another tab, the save says "Automation not found. Reload the page and try again." and creates nothing. If a data source isn't finished, the message names it, for example **Data source 2**.
+  </Accordion>
+  <Accordion title="The Automations list or Activity won't load">
+    If the list can't be read, the page says "Automations could not be loaded." with **Try again**. It doesn't mean your automations are gone. If a long Activity log is slow, it says "This log is taking too long to load." with **Try again**.
   </Accordion>
   <Accordion title="My follow-up went out even though the person already booked">
     Put the follow-up after a **Wait/Delay** with a "continue only if" condition, such as a lead tag that another automation removes when they book. The condition is checked when the wait ends.

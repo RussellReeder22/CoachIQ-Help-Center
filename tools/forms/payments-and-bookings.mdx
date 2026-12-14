@@ -6,7 +6,7 @@ icon: "credit-card"
 keywords: ["form payment", "collect payment", "registration fee", "form booking", "book from form", "guest form", "log in to submit", "connections", "require form at checkout", "products page", "sessions page"]
 ---
 
-A form's **Connections** tab decides who fills it in and whether it takes a payment or books a session. Each choice adds a page to the form after your questions.
+A form's **Connections** tab decides who fills it in and whether it takes a payment or books a session. Each choice adds a page to the form, and the builder shows the pages as tabs in the order visitors go through them.
 
 <Info>
   **Where to find this**: open a form in **Tools → Forms**, click **Form settings** at the top of the right panel, then **Connections**
@@ -18,7 +18,7 @@ A form's **Connections** tab decides who fills it in and whether it takes a paym
 
 ## Who fills it in
 
-Every form starts with **Guest or log in**: visitors enter their details before your questions. **Email** is always asked for, because the email identifies each response. Click **Guest or log in** at the top of the outline to choose whether to also ask for **First name**, **Last name** and **Phone**, and which of them are required.
+Every form has **Guest or log in**: visitors enter their details just before your questions (after the pick on a form that starts with a session or product). **Email** is always asked for, because the email identifies each response. Click **Guest or log in** in the outline to choose whether to also ask for **First name**, **Last name** and **Phone**, and which of them are required.
 
 **Allow guests to submit without logging in** decides what happens next:
 
@@ -45,13 +45,19 @@ Use this for camp fees, registration fees and trial sessions.
   </Step>
 </Steps>
 
-On the live form, families answer your questions, pick a product, then pay. **Only show connected purchases** (on by default) means the form's Responses show only purchases made through this form.
+With one product, families answer your questions, then pay for it on the live form.
+
+**With more than one product**, the **Products** page moves first and the tabs read **1 · Products**, **2 · Questions**. The **Products page** panel on the right says: "Shown first. Families pick a product, then answer the questions and pay. A link to one product skips the pick." A direct link to one product opens the form with that product already chosen.
+
+**Only show connected purchases** (on by default) means the form's Responses show only purchases made through this form.
 
 ## Book a session
 
-Use this for evaluations, trial sessions and first lessons. Switch on **Book a session** in **Connections**. A **Sessions** page is added after the questions, where you pick the scheduler families book from. Only schedulers you've already made in [Schedulers](/scheduling/creating-your-first-scheduler) are listed.
+Use this for evaluations, trial sessions and first lessons. Switch on **Book a session** in **Connections**. A **Sessions** page (**Pick a time**) is added before the questions, and the tabs read **1 · Sessions**, **2 · Questions**. Click **Add sessions** on that page to pick the scheduler families book from. Only schedulers you've already made in [Schedulers](/scheduling/creating-your-first-scheduler) are listed.
 
-On the live form, families answer your questions, then choose a time.
+On the live form, families choose a time first, then enter their details and answer your questions. A direct link to one session opens the form with that session already chosen.
+
+**Only show connected bookings** means the form's Responses show only bookings made with this form.
 
 <Note>
   **A form takes a payment or books a session, not both.** You can't turn both on; the builder explains why if you try. To charge for a session, set the price on the scheduler itself (see [Payment options](/scheduling/setting-up-payment-options)) and share the scheduler's link. Older forms that were connected to both still open and save; their session page is marked as not shown to visitors.
@@ -97,7 +103,7 @@ If a payment is declined, the family can fix their card and try the same checkou
     Open the form's link and go through every page, including the payment or booking, before you share it.
   </Accordion>
   <Accordion title="Keep the questions short">
-    The payment or booking page adds a step. Ask only what you need before it.
+    The payment or booking page adds a step. Ask only what you need.
   </Accordion>
 </AccordionGroup>
 

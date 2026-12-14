@@ -40,7 +40,7 @@ Forms connect to the rest of CoachIQ.
     Take a payment as part of the form, for camp fees or registration fees. Products can also require a form at checkout.
   </Card>
   <Card title="Schedulers" icon="calendar" href="/scheduling/creating-your-first-scheduler">
-    Let athletes book a session, such as an evaluation, right after your questions.
+    Let athletes book a session, such as an evaluation, as part of the form. They pick a time first, then answer your questions.
   </Card>
   <Card title="Automations" icon="bolt" href="/tools/automations/what-are-automations">
     Start an automation when a form is submitted: send a welcome message, add a tag or add credits.
@@ -48,7 +48,7 @@ Forms connect to the rest of CoachIQ.
 </CardGroup>
 
 <Note>
-  **How the pages work**: visitors enter their details, answer your questions, then go to a **Products** page if the form takes a payment or a **Sessions** page if it books a session. A form does one or the other. See [Guests, payments and bookings](/tools/forms/payments-and-bookings).
+  **How the pages work**: a form that books a session starts with a **Sessions** page, where visitors pick a time, then they enter their details and answer your questions. A form that takes a payment adds a **Products** page after the questions; with more than one product, they pick the product first. A form does one or the other. See [Guests, payments and bookings](/tools/forms/payments-and-bookings).
 </Note>
 
 ## Why use CoachIQ forms vs. external tools
@@ -92,7 +92,7 @@ Ask for a review and permission to share it on your website.
 
 ## What forms can't do
 
-- **Show or hide questions based on an answer.** Automations can act on answers instead: the **Form Submitted** trigger offers each question as an **Answer field**, so "if they picked Instagram, add the Instagram Lead tag" is built in [Automations](/tools/forms/responses-and-automations#automations-triggered-by-forms).
+- **Send people to a different page based on an answer.** You can [show a question only for some answers](/tools/forms/creating-forms#show-a-question-only-for-some-answers), but everyone goes through the same pages. To act on an answer after submitting, the **Form Submitted** trigger offers each question as an **Answer field**, so "if they picked Instagram, add the Instagram Lead tag" is built in [Automations](/tools/forms/responses-and-automations#automations-triggered-by-forms).
 - **Save a half-finished response.** Families complete the form in one go.
 - **Take a payment and book a session on the same form.** Pick one.
 - **Show drop-off.** You see responses, not how many people started and left.
@@ -101,7 +101,7 @@ Ask for a review and permission to share it on your website.
 
 | Term                    | Meaning                                                                                    |
 | ----------------------- | ------------------------------------------------------------------------------------------ |
-| **Question** | One item on your form. Headings and text blocks are on the form too but aren't questions |
+| **Question** | One item on your form. Headings and text blocks are on the form too but aren't questions. A question can be set to show only for some answers |
 | **Contact info** | Ready-made questions (names, email, phone, address) for athletes and parents |
 | **Saved questions** | Question sets you can add to any form, including your own from **Create new** |
 | **Connections** | Who fills it in, and whether it takes a payment or books a session |
