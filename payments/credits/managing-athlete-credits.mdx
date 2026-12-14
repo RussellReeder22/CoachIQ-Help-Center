@@ -199,6 +199,16 @@ Credit logs provide a complete transaction history for each athlete's credits. E
 
     **Use case**: Make-goods, promotions, compensation, trial credits
   </Tab>
+  <Tab title="Staff product grants">
+    **What you see**: the credits added (for example **+5 Credits**) with the label **Product grant** or **Initial award** and "by" the staff member's name.
+
+    **What it means**:
+
+    - **Product grant**: a staff member added a one-time product to the client from their **Products** tab, and the product's credits came with it. The row names the product and who added it.
+    - **Initial award**: a staff member added a membership with no linked Stripe subscription and chose **Award now**, so the first cycle's credits were added straight away. Later renewals still read **Renewal**, with no staff name.
+
+    Rows written before the December 12, 2026 release keep their old wording: a product grant reads **Manual**, and an Award now reads **Renewal**.
+  </Tab>
   <Tab title="Credit Expirations">
     **Log entry format:**
 
@@ -213,6 +223,10 @@ Credit logs provide a complete transaction history for each athlete's credits. E
     **Action item**: May indicate need for engagement outreach
   </Tab>
 </Tabs>
+
+### Long notes in credit activity
+
+On a computer, a note in the credit activity shows up to two lines. Hover over it, or move to it with Tab, to read the whole note. On a phone the full note wraps under the row.
 
 ---
 
@@ -252,6 +266,8 @@ Use Master Credits when you want to give credits that work for ANY scheduler.
     <Frame>
       ![Adjust balance set to 1 on a membership, with Added credits set to Keep until used](/images/client-credits-keep-until-used-2026-11.png)
     </Frame>
+
+    Credits added with **Expire with this cycle** take the same expiry date as the cycle's own credits and expire at the next renewal. If a choice can't be saved for that membership, it isn't shown.
 
     **Keep until used** isn't offered on packs, on memberships whose credits carry over, when you lower a balance, or the first time you add credits to that membership for the client. Credits can't be given their own expiry date.
 
@@ -402,6 +418,20 @@ For adding credits tied to specific products/subscriptions.
 
 Managing credits for multiple athletes at once.
 
+### Tag or remove a filtered list in People → Credits
+
+**People → Clients** has a **View** menu; choose **Credits** to list clients with their **Credit banks**. To act on a group, search or filter the list, then tick the box in the header. The bar above the list reads **All filtered clients**, names the filters in use (for example **search**), and offers **Manage tags** and **Remove from group**.
+
+<Frame>
+  ![People Clients in the Credits view with a search for Ward, both rows selected, and the bar showing All filtered clients, search, Manage tags and Remove from group](/images/people-credits-select-all-2026-12.png)
+</Frame>
+
+**Manage tags** and **Remove from group** act only on the clients the list shows: the search, the **Role** filter (including **Customers**) and **Untagged** all narrow who is changed. Untick anyone you want to leave out and check the list before you apply.
+
+<Note>
+  Before the December 12, 2026 release, Select all in this view could reach clients the list didn't show, such as every athlete when the Customers filter was on, or everyone matching the tags when a search was typed. If you used it then, check the tags and group membership of the clients you meant to leave alone. If you have a People page open from before the release, reload it first.
+</Note>
+
 ### Bulk credit grants
 
 **Scenario**: You want to give 1 free credit to all active athletes for a promotion
@@ -527,6 +557,16 @@ Common problems and solutions.
     **Solution**: Consolidate accounts or transfer credits to correct account
   </Step>
 </Steps>
+
+### Issue: A booking with credits says the client is out of credits
+
+When the membership that covers the session has no credits left this cycle, the booking stops and the message says so. It shows how many credits are left this cycle, when the membership refills if that's known, and, if the client has credits on another plan, that those credits don't cover this session. Nothing is booked.
+
+Your options: turn off **Redeem credits** and collect payment instead (record it on the client's **Products** tab), add credits with **Adjust balance**, or book after the refill. Families see the same reason, are told the session wasn't booked, and are pointed to their next steps: pay or buy credits where that screen offers it, book after the refill, or contact you.
+
+### Issue: Some credits show On hold
+
+Packs whose credits count from the session date can hold credits that fall outside their booking window. **Redeemable** leaves those held credits out, and the client sees them as **on hold** in Billing, not as expired. Checkout shows how many can be used for the date they pick.
 
 ### Using credit logs for troubleshooting
 

@@ -10,7 +10,7 @@ Open **Payments → Products**, then select **+ Create** for a new product or se
 
 The builder lists its sections on the left. The **Product Preview** on the right summarizes the product as you go, including its processing fee, frequency, down payment, when a subscription ends (for example "After 3 billing cycles" or the end date), credits, credit limits, whether a free product collects a card, **Archived** status, and confirmation page. The top bar names what you're building, for example **Create New Subscription**. Save with **Create** at the top right, or **Update** on an existing product. **Archive** sits beside it on an existing product.
 
-An existing product opens as **Edit One Time**, **Edit Subscription** or **Edit Access Code**. Each **Update** shows **Saved** and reloads the stored settings, so what you see after saving is what was saved.
+An existing product opens as **Edit One Time**, **Edit Subscription** or **Edit Access Code**. Each **Update** shows **Saved** and reloads the stored settings, so what you see after saving is what was saved. If Stripe blocks a change to a subscription product, the builder tells you so and which changes did save, and keeps your draft on screen.
 
 <Frame>
   ![Product builder for a new subscription: the section list on the left, Details and Payment in the middle, and the Product Preview on the right](/images/product-builder-2026-11.png)
@@ -50,12 +50,18 @@ Prices keep cents as typed: 0.50 saves as \$0.50. This applies to price, down pa
   <Accordion title="Add processing fee">
     Turn on **Add processing fee** to charge the buyer a fee on top of the price. Set a **Fixed Fee** and a **Percentage Fee**. The **Preview** below the fields shows the price, fee, and total. Leave it off to absorb the fees yourself.
 
+    If you leave both fee fields blank or at 0, checkout adds the default 2.9% fee. The total shows it and the **Product Preview** reads **2.9% (default)**.
+
     You can also set the **Fee Label** buyers see. Turn on **Cover my fees** to fill in the fee so you receive about your full price after card processing and any CoachIQ platform fee. You can still change the numbers. Fee amounts, the CoachIQ platform fee, and ACH fees are covered in [Processing fees](/payments/processing-fee).
   </Accordion>
   <Accordion title="Your payout (You receive about)">
     Once you enter a price, the Payment section shows what you keep from a card payment: the CoachIQ platform fee if your organization has one, **Estimated card processing**, and **You receive about**. On a subscription it's labeled **Your payout per recurring card payment**.
 
     Card processing is estimated at Stripe's standard US card rate (2.9% + 30 cents). Your actual rate can differ by country, card, and currency conversion. The estimate doesn't change what checkout charges.
+
+    On a membership with a down payment, the preview shows your payout on the first card payment, and notes when a later, smaller payment is below Stripe's minimum charge. Where your organization takes bank payments, it also shows your payout per recurring bank payment. How the CoachIQ platform fee is worked out on memberships: [Processing fees](/payments/processing-fee#the-coachiq-platform-fee-on-memberships).
+
+    Paid memberships can't be sold in JPY. If your organization's currency is JPY, the builder warns you and won't create a membership with a recurring price or a down payment. Free memberships still save.
   </Accordion>
   <Accordion title="Enable access codes">
     Turn on **Enable access codes** to let families redeem a code instead of paying. Add each code and how many times it can be used, or turn on **Unlimited use**. Remove a code to stop new redemptions; purchases already made with it are unaffected. An older product may list the same code twice from an earlier save; remove the extra one.
@@ -67,7 +73,7 @@ Prices keep cents as typed: 0.50 saves as \$0.50. This applies to price, down pa
     A subscription that only access codes can unlock stays a subscription when you save it, and keeps its billing cycles and end date.
   </Accordion>
   <Accordion title="Payment methods at checkout">
-    Products don't choose their own payment methods. Buyers see the methods that are active for your organization: cards, plus Apple Pay and Google Pay, US bank account (ACH), and buy-now-pay-later options such as Afterpay where enabled. ACH works on one-time products and recurring memberships. See [Payment methods at checkout](/payments/getting-started#payment-methods-at-checkout).
+    Products don't choose their own payment methods. Buyers see the methods that are active for your organization: cards, plus Apple Pay and Google Pay, US bank account (ACH), and buy-now-pay-later options such as Afterpay and Klarna where enabled. ACH works on one-time products and recurring memberships. Afterpay and Klarna are offered on one-time products only, when they're on in **Settings → Payment methods**, active in Stripe, and the price is in the method's range (Afterpay takes \$1 to \$4,000). They now show on a one-time checkout that also offers bank payment. See [Payment methods at checkout](/payments/getting-started#payment-methods-at-checkout).
   </Accordion>
   <Accordion title="Show payment methods (collect a card without charging)">
     **\$0.00 products only.** Turn on **Show payment methods** to have the buyer enter a card at checkout without being charged. The card is saved to their profile. Use it to get cards on file before a season starts. At checkout the button reads **Save payment method** and there's no coupon box.
@@ -83,7 +89,7 @@ Prices keep cents as typed: 0.50 saves as \$0.50. This applies to price, down pa
   </Accordion>
   <Accordion title="Subscription length (subscriptions)">
     - **Ongoing** (default): bills until the family or you cancel.
-    - **End after a number of payments**: for example, 4 payments for a season billed monthly. The count starts at the first charge, so a membership with a free trial or a later start still collects that many full payments. This applies to memberships bought on or after October 19, 2026; existing subscriptions are unchanged.
+    - **End after a number of payments**: for example, 4 payments for a season billed monthly. **Number of billing cycles** must be at least 1; 0 or a blank field shows a message under the field and the product isn't saved. The count starts at the first charge, so a membership with a free trial or a later start still collects that many full payments. This applies to memberships bought on or after October 19, 2026; existing subscriptions are unchanged.
     - **End on a date**: for example, the last day of the season.
   </Accordion>
   <Accordion title="Schedule charges for later (subscriptions)">

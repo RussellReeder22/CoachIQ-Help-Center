@@ -1,9 +1,9 @@
 ---
 title: "Choose Who Pays Processing Fees"
-description: "Absorb payment processing fees yourself or add a fee for the buyer, product by product, including fees on bank (ACH) payments."
+description: "Absorb payment processing fees yourself or add a fee for the buyer, product by product, including fees on bank (ACH) payments, and how the CoachIQ platform fee works on memberships."
 sidebarTitle: "Processing Fees"
 icon: "percent"
-keywords: ["processing fees", "stripe fees", "transaction fees", "who pays fees", "pass fees to client", "2.9%", "platform fee", "ACH fee", "bank payment fee"]
+keywords: ["processing fees", "stripe fees", "transaction fees", "who pays fees", "pass fees to client", "2.9%", "platform fee", "ACH fee", "bank payment fee", "membership platform fee", "plan change fee", "down payment fee"]
 ---
 
 Every paid transaction has two fees:
@@ -43,7 +43,7 @@ When the buyer pays the fee, Stripe's percentage applies to the whole \$104.40, 
     </Frame>
   </Step>
   <Step title="Check the preview and save">
-    The preview shows the price, the processing fee, and the total the buyer pays, and **You receive about** shows your payout. The estimate uses Stripe's standard US card rate; your actual rate can differ by country, card, and currency conversion. Save the product.
+    The preview shows the price, the processing fee, and the total the buyer pays, and **You receive about** shows your payout. If **Add processing fee** is on but both fee fields are blank or 0, checkout adds the default 2.9% fee, and the builder says so: the total includes it and the **Product Preview** reads **2.9% (default)**. At a price of \$0.50 or less, no fee is added. The estimate uses Stripe's standard US card rate; your actual rate can differ by country, card, and currency conversion. Save the product.
   </Step>
 </Steps>
 
@@ -64,6 +64,17 @@ Separate ACH fees aren't switched on for every organization yet. If the builder 
 <Tip>
   Charging card payers a fee and bank payers none encourages families to pay large camp or season registrations by bank.
 </Tip>
+
+## The CoachIQ platform fee on memberships
+
+On a membership, the CoachIQ platform fee comes out of each invoice Stripe bills. The December 12, 2026 release changed how it's worked out in the cases below, so the fee on a membership matches what a new checkout of that plan takes. The changes apply to memberships bought from that date and to plan changes made from that date. Existing memberships keep the fee they already have, and past invoices aren't changed. Card-paid memberships outside these cases, and one-time sales, work as before.
+
+- **Paid by bank (ACH):** the fee is worked out from what the member is billed by bank (the price plus any bank fee), so each recurring bank payment carries the normal platform fee. Before, it was worked out from the card price, so it could differ from the normal fee.
+- **Plan changes:** the current fee stays until the end of the current billing period. From the next period, the membership carries the fee a new checkout of the new plan would get on the same payment method, card or bank, counting a **Forever** coupon that stays on the membership the way checkout does. A member who pays by bank moves to the new plan's bank price, not its card price.
+- **Forever coupons that bring the price close to \$0:** the platform fee no longer rises to all of what's left to pay.
+- **Down payments:** the first payment's platform fee is no longer the membership price's fee percent applied to the whole first payment, which could take far more than the normal fee when the down payment was large. Renewals carry the normal fee on the membership price.
+
+The builder's payout preview follows the same rules. Where your organization takes bank payments, it shows your payout per recurring bank payment as well as per card payment. For a membership with a down payment, it shows your payout on the first card payment, and says so if a later payment is below Stripe's minimum charge and carries forward.
 
 ## Changing a product's fee
 
