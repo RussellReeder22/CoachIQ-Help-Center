@@ -83,9 +83,9 @@ You can also filter on the standard user fields (email, phone, first name, last 
 
 ### Combining Conditions
 
-Rules live inside **And**/**Or** groups. In an **And** group every rule must be true; in an **Or** group any one rule is enough. Add a group inside another group, which lets you mix the two.
+Rules live inside **All of**/**Any of** groups. In an **All of** group every rule must be true; in an **Any of** group any one rule is enough. Add a group inside another group, which lets you mix the two.
 
-**Example**: Find members who are at risk of churning (one **And** group)
+**Example**: Find members who are at risk of churning (one **All of** group)
 
 - Has active subscription = Yes
 - Days since last booking \> 14
@@ -93,9 +93,9 @@ Rules live inside **And**/**Or** groups. In an **And** group every rule must be 
 
 **Example**: Nudge anyone on a paid plan who has gone quiet (nested groups)
 
-- **And**
+- **All of**
   - Days since last booking \> 14
-  - **Or**
+  - **Any of**
     - Has active subscription = Yes
     - Has available credits = Yes
 

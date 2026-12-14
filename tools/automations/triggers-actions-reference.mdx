@@ -22,14 +22,14 @@ An automation has up to four parts. The builder shows them as a column of cards 
 |------|--------------|
 | **When** (trigger) | The event (or schedule) that starts the automation. One per automation. |
 | **Data Sources** | Optional. Extra information fetched before the conditions run, such as the person's credit balance or upcoming bookings. |
-| **Only if** (conditions) | Optional filters. Each rule compares a field to a value; rules sit in **And**/**Or** groups that can be nested. |
+| **Only if** (conditions) | Optional filters. Each rule compares a field to a value; rules sit in **All of**/**Any of** groups that can be nested. |
 | **Steps** (actions) | What happens, in order, when the conditions pass. |
 
 ---
 
 ## All Triggers
 
-Triggers determine **when** your automation runs. There are 15, grouped in the builder as **People**, **Bookings**, **Payments & forms**, **Sales pipeline** and **Timing & other tools**. Each trigger has different condition fields available to filter who it applies to, and every trigger also exposes the **user fields** (ID, email, phone, first name, last name) of the person the event happened to.
+Triggers determine **when** your automation runs. They're grouped in the builder as **People**, **Bookings**, **Payments & forms**, **Sales pipeline** and **Timing & other tools**. Each trigger has different condition fields available to filter who it applies to, and every trigger also exposes the **user fields** (ID, email, phone, first name, last name) of the person the event happened to.
 
 <AccordionGroup>
 
@@ -192,6 +192,12 @@ Fires when someone cancels their [subscription](/payments/product-overview).
 
 </Accordion>
 
+<Accordion title="Cancellation Scheduled">
+
+Fires when a member schedules their [membership](/payments/product-overview) to cancel, for example at the end of the current billing period. Use it to reach out while they still have access, such as a thank-you message or an offer to stay.
+
+</Accordion>
+
 <Accordion title="Added to Pipeline">
 
 Fires when someone is added to a sales pipeline.
@@ -283,14 +289,14 @@ Conditions decide whether the automation continues for a given event. Each **rul
 
 The builder narrows the operator menu to what makes sense for the field: numbers get equality, greater/less than, and empty checks; dropdowns get equality, contains, and empty checks.
 
-### And / Or groups
+### All of / Any of groups
 
 Rules live inside groups. Each group is either:
 
-- **And** — every rule in the group must be true
-- **Or** — any one rule in the group is enough
+- **All of** — every rule in the group must be true
+- **Any of** — any one rule in the group is enough
 
-Click **Add Condition** to create the first group, **Add Rule** to add a rule to the current group, and **Add And/Or** to nest a new group inside it. Nesting lets you express things like "(bought a membership **or** a credit pack) **and** has no future booking".
+Click the **Only if** card to open **Conditions**. **Add rule** adds a rule to the current group, and **Add group** nests a new group inside it. Nesting lets you express things like "(bought a membership **or** a credit pack) **and** has no future booking".
 
 If an automation has no conditions at all, it runs for every trigger event. Scheduled Check is the exception: it requires at least one condition, and **Create** shows "A Scheduled Check needs at least one condition." until you add one.
 
@@ -514,7 +520,7 @@ Adds session credits to the user's account.
 | Product | Dropdown | Which product's bank, when Specific Product Bank is selected |
 
 <Note>
-If you select a specific product bank and the user doesn't own that product, credits are added to Master Credits instead.
+If you select a specific product bank and the user doesn't own that product, credits are added to Master Credits instead. A step set to **Specific Product Bank** must have a product picked; with none, the automation can't be turned on.
 </Note>
 
 </Accordion>
@@ -528,7 +534,7 @@ Removes session credits from the user's account.
 | Target User | Auto/Dropdown | User from trigger or select specific user |
 | Number of credits | Number | How many credits to redeem (minimum 1) |
 | Credit Bank Target | Radio | Master Credits or Specific Product Bank |
-| Product | Dropdown | Which product's bank, when Specific Product Bank is selected |
+| Product | Dropdown | Which product's bank, when Specific Product Bank is selected. Required for Specific Product Bank; the automation can't be turned on without it |
 
 </Accordion>
 

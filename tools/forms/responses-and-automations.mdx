@@ -23,7 +23,7 @@ Each row is one submission. The table starts with the **Client** and when it was
 - **Search by name or answer** finds responses by the client's name or anything they typed.
 - The date range menu (**All time**) narrows the list. The count beside it shows how many responses match.
 - The refresh button reloads the list. If an older response seems missing, choose **All time** and refresh before changing the form.
-- Choose how many rows to show per page at the bottom (**25 per page**), and use **Previous** and **Next** to move between pages.
+- Choose how many rows to show per page at the bottom (**25 per page**), and use **Previous** and **Next** to move between pages. The table scrolls inside the page, so the last row and the page controls are always within reach.
 - A long question heading keeps its column narrow; hover over it to read the whole question.
 
 Extra columns appear when they apply:
@@ -32,6 +32,9 @@ Extra columns appear when they apply:
 | --- | --- |
 | **Registered for** | A parent filled in the form for a child. Shows the child's name |
 | **Signed** | The form has a waiver. Shows the date it was signed |
+| **Bookings** | The form books a session. Shows the session that was booked |
+
+An **Upload file** answer shows as a link with the file's name (or **Uploaded file** when no name was saved). Click it to open the file in a new tab. Pictures, PDFs and common video and audio files open in the browser; other files, such as Word documents and zip files, download instead. Some older uploads download rather than open.
 
 Waiver ticks and every choice a person picked show in the table, the response and the export, and all three agree. A choice you left without a label shows as "Option 1", "Option 2" (or "Waiver 1").
 
@@ -66,7 +69,11 @@ Answers to a booking's required form are saved only when the booking completes. 
 
 ## Export responses
 
-Click **Export CSV**, then choose the responses shown (after your search and date range) or all responses. Open the file in Excel, Google Sheets or Numbers. The export includes the **Registered for** and **Signed** columns when they apply.
+Click **Export CSV**. The file holds the responses that match your search and date range, and the **Export responses** window says how many (for example "The file holds 5 responses."). Click **Download CSV** and open the file in Excel, Google Sheets or Numbers. The export includes the **Registered for** and **Signed** columns when they apply.
+
+On a form that books a session, four columns come after the answers: **Bookings**, **Booking date**, **Booking time** and **Booking ID**, so you can match each response to the session on your calendar. A response with no booking leaves them blank.
+
+If the responses can't be read while exporting, the window says nothing was saved and offers no file. Try again in a moment rather than using an empty file.
 
 An answer that starts with `=`, `+`, `-` or `@` is saved in the file as text, so it can't run as a formula when you open it.
 

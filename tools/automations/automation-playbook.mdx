@@ -72,7 +72,7 @@ Turn website visitors into trial bookers, and trial bookers into paying members.
     **Setup**:
 
     1. **Trigger**: Booking Created
-    2. **Conditions** (one **And** group):
+    2. **Conditions** (one **All of** group):
        - User's first booking ever → Yes
        - Is for a specific session → Select your trial session
     3. **Action**: Send an In-App Message
@@ -102,7 +102,7 @@ Turn website visitors into trial bookers, and trial bookers into paying members.
 
     1. **Trigger**: Scheduled Check
        - **Schedule**: Weekly, Monday, 9:00 AM, in your timezone
-    2. **Conditions** (one **And** group):
+    2. **Conditions** (one **All of** group):
        - Has a specific tag → "Trial Attendee"
        - Days since last booking is → Greater than 7
     3. **Action**: Send an In-App Message
@@ -193,7 +193,7 @@ Catch disengaged members before they cancel and keep your credit users booking s
 
     1. **Trigger**: Scheduled Check
        - **Schedule**: Weekly, Sunday, 6:00 PM, in your timezone
-    2. **Conditions** (one **And** group):
+    2. **Conditions** (one **All of** group):
        - Days since last booking is → Greater than 14
        - Has active subscription → Yes
     3. **Action**: Send an In-App Message
@@ -258,7 +258,7 @@ Catch disengaged members before they cancel and keep your credit users booking s
 
     1. **Trigger**: Scheduled Check
        - **Schedule**: Monthly, day 1, 10:00 AM, in your timezone
-    2. **Conditions** (one **And** group):
+    2. **Conditions** (one **All of** group):
        - Has active subscription → Yes
        - Subscription active for X days → 90
        - Doesn't have a specific tag → "3-Month Celebrated"
@@ -412,7 +412,7 @@ Automate your recurring announcements and stay on top of your schedule.
 
     1. **Trigger**: Scheduled Check
        - **Schedule**: Daily, 7:00 AM, in your timezone
-    2. **Conditions** (one **And** group):
+    2. **Conditions** (one **All of** group):
        - Has upcoming booking → Has booking today
        - Has a specific tag → "Trial User"
     3. **Action**: Send an In-App Message
