@@ -52,13 +52,17 @@ Tick clients in **People → Clients** and click **Book** to open a new booking 
 
 **Age range on schedulers and products**
 
-Add an optional minimum and maximum age, and families see it as, for example, "Ages 8-12". [Create a scheduler →](/scheduling/creating-your-first-scheduler)
+Add an optional minimum and maximum age, and families see it as, for example, "Ages 8-12". It's there for information and doesn't limit who can book. [Create a scheduler →](/scheduling/creating-your-first-scheduler)
 
 **Calendar analytics you can trust**
 
 Last 7, 30 and 90 days cover exactly that many dates, cancel rate counts every booking made, the coach breakdown credits only the assigned coach, and the report and CSV follow your coach and scheduler filters. On Home, **Booked** counts bookings made, with a repeating series counted once. Some of your numbers may change as a result. [How each number is counted →](/scheduling/calendar-analytics)
 
 ### People
+
+**Parent helpers on teams**
+
+When Teams is on for your organization, a parent can help run a team and keep their family role, so they see the roster and can check athletes in and out. [Add a parent helper →](/people/teams/roster-and-staff#add-a-parent-helper)
 
 **Message selected clients**
 
@@ -135,6 +139,8 @@ Tag removals from ChatGPT or Claude wait for your approval with the real people 
 <Accordion title="Fixes: scheduling and booking">
 
 - A paid scheduler with no price can't be booked for free, and the builder says which lengths need one.
+- A booked session's after-buffer now holds its coach on your other schedulers too.
+- Suspended or Declined members don't get booking messages.
 - Busy blocks from linked groups get their own colors and name only the space in use.
 - Cancelling a whole session with credit bookings asks whether to refund the credits. Calendar and All activity show which staff member, or connected app, made a booking change.
 
@@ -155,7 +161,8 @@ Tag removals from ChatGPT or Claude wait for your approval with the real people 
 <Accordion title="Fixes: people and staff">
 
 - All activity rows get a color and icon for each kind of activity.
-- A managed athlete's Payment methods shows the paying parent's cards, with **Add card**.
+- A managed athlete's Payment methods shows the paying parent's cards, with **Add card**, and their Active subscriptions show who pays.
+- Team automations made with **Create automation** save turned off until you turn them on.
 - **Add staff** is for Admins only. It checks email addresses as you type and tells you what happened.
 - **Import people** takes Email, Phone, First Name, Last Name and Tags only.
 
