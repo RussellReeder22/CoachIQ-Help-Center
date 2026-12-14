@@ -13,7 +13,7 @@ The builder lists its sections on the left. The **Product Preview** on the right
 An existing product opens as **Edit One Time**, **Edit Subscription** or **Edit Access Code**. Each **Update** shows **Saved** and reloads the stored settings, so what you see after saving is what was saved. If Stripe blocks a change to a subscription product, the builder tells you so and which changes did save, and keeps your draft on screen.
 
 <Frame>
-  ![Product builder for a new subscription: the section list on the left, Details and Payment in the middle, and the Product Preview on the right](/images/product-builder-2026-11.png)
+  ![Product builder for a new subscription: the section list on the left, and the Details and Payment sections with Minimum age, Maximum age and Add processing fee](/images/product-builder-2026-12.png)
 </Frame>
 
 | Section | What you set | Shown for |
@@ -178,7 +178,7 @@ Credits turn a product into a package or membership that pays for sessions. The 
 </AccordionGroup>
 
 <Frame>
-  ![Credits section of a subscription with Number of Credits and the four expiry choices, including Carry over, and expire each payment's credits after a set number of days](/images/product-credits-expiry-2026-11.png)
+  ![Credits section of a subscription with Number of Credits, the four expiry choices with Carry over, and expire each payment's credits after a set number of days selected, Expire this many days after each payment, and Sessions must occur by expiration](/images/product-credits-expiry-2026-12.png)
 </Frame>
 
 State the expiration in the product description so families know before they buy. Some places regulate how soon prepaid credits can expire, so check local rules before setting a short expiration.
@@ -236,7 +236,7 @@ Every saved product has a direct checkout link. Copy it from the builder to send
 <span id="section-6-advanced-settings" />
 
 <Frame>
-  ![Advanced section with purchase limits, guest checkout, revenue sharing, Require Agreement to Terms with a selected waiver, and Allow users to cancel](/images/waivers-product-terms-2026-11.png)
+  ![Advanced section with purchase limits, New customers only, guest checkout, Sell through another organization's Stripe account, Require Agreement to Terms with a selected waiver, Add a form, and Allow users to cancel](/images/waivers-product-terms-2026-12.png)
 </Frame>
 
 <AccordionGroup>
@@ -249,7 +249,7 @@ Every saved product has a direct checkout link. Copy it from the builder to send
   <Accordion title="Allow users to checkout as guest">
     Lets someone buy without signing in first. Not available when the purchase is for a **Managed Athlete**. See [Guest checkout](/payments/guest-checkout).
   </Accordion>
-  <Accordion title="Share revenue with another Stripe Account">
+  <Accordion title="Sell through another organization's Stripe account">
     Sends the full payment for this product to another CoachIQ organization's Stripe account instead of yours. It doesn't split payments by percentage. Contact support to set it up. See [Revenue sharing](/payments/sharing-rev).
   </Accordion>
   <Accordion title="Require Agreement to Terms">
