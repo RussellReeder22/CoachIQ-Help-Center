@@ -2,7 +2,7 @@
 title: "See the client beside the conversation"
 description: "Open the Profile and Activity panel beside a conversation to see a client's sessions, credits, payments, family and waivers, and draft a reply."
 sidebarTitle: "Profile and Activity"
-keywords: ["activity panel", "profile panel", "side panel", "client context", "credits", "next session", "family", "waivers", "resend waiver", "activity", "calls", "notes", "Assistant", "draft reply", "suggested reply"]
+keywords: ["activity panel", "profile panel", "side panel", "client context", "credits", "next session", "family", "waivers", "resend waiver", "draft nudge", "ignore", "unsigned waiver", "activity", "calls", "notes", "Assistant", "draft reply", "suggested reply"]
 icon: "address-card"
 ---
 
@@ -25,7 +25,7 @@ The **Activity** button appears on conversations with one client. Staff who can'
 The panel opens on **Profile**, one scrolling page about the person:
 
 - **Top:** photo, name, role and when they joined, their tags (with **Add tag**), and three quick actions: **Book**, **Add credits** and **Note**.
-- **Anything that needs attention comes first.** For example, if a waiver isn't signed, a warning shows with a **Resend waiver** button.
+- **Anything that needs attention comes first.** For example, if a waiver isn't signed, a card shows with **Draft nudge** and **Ignore**.
 - **Sessions:** the **Next** booked session (or **None booked**) and the **Last** one.
 - **Credits and memberships:** each active credit pack with how many are left, for example "8 of 10 left", and each membership with its status.
 - **Payments:** recent payments. A balance shows only when the client has account credit or an amount due. For a child whose parent pays, it's the parent's balance.
@@ -36,11 +36,14 @@ The panel opens on **Profile**, one scrolling page about the person:
 
 **Open full profile** at the bottom goes to the person's page in People.
 
-### Resend a waiver
+### Unsigned waivers
 
-When a client hasn't signed a waiver, click **Resend waiver** on the warning. CoachIQ sends them a new request to sign by email and app notification. For an athlete whose account a parent manages, it goes to the parent who pays.
+When a client hasn't signed a waiver, a card at the top of **Profile** says how many waivers aren't signed, which ones, and when they were sent. It has two buttons:
 
-After sending, the warning shows when it was sent, and the button waits an hour before you can send it again. The warning stays until the waiver is signed. Admins, and coaches who can open **People → Clients**, can resend waivers. The same button is on each unsigned waiver in the client's profile under **Waivers**.
+- **Draft nudge** writes a reminder into the **Reply** box of the open conversation, with the waiver names and the signing link. Nothing is sent until you read it and click **Send**. The card stays until the waivers are signed.
+- **Ignore** hides the card for you on this client. It doesn't change anything for your teammates, and the waivers still show as not signed. The card comes back if a new waiver request goes out.
+
+To send a new signing request by email and app notification instead, use **Open full profile** and resend it from the client's **Waivers** in People.
 
 ## Activity
 
