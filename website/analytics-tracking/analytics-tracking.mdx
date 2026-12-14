@@ -7,7 +7,7 @@ keywords: ["website analytics", "Google Analytics", "Facebook Pixel", "Microsoft
 ---
 
 <Info>
-  **Where to find this**: **Website & App** → **Website** → **Edit website** → **Settings** → Scripts & Analytics
+  **Where to find this**: **Website & App** → **Website** → **Edit website** → **Scripts** (under **Site**)
 </Info>
 
 <Frame>
@@ -45,29 +45,25 @@ CoachIQ integrates with three powerful analytics platforms that work together to
   <Step title="Open the website builder">
     Go to **Website & App → Website** and click **Edit website**.
   </Step>
-  <Step title="Open Settings panel">
-    Click the **Settings** gear icon on the left, then **View/Edit** under **Scripts & Analytics**.
+  <Step title="Open Scripts">
+    Click **Scripts** under **Site** on the left. The panel on the right ("Tracking IDs and code that run on every page of your live site.") has:
+
+    - **Tracking IDs**: **Google Analytics ID** and **Meta Pixel ID**. CoachIQ adds their tags to every page.
+    - **Footer code**: your own JavaScript, added before the closing body tag on every page (up to about 15,000 characters).
+    - **Script URLs**: external scripts loaded on every page, up to 20.
 
     <Frame>
-      ![Navigating to Scripts and Analytics in CoachIQ Website Builder sidebar](/images/acceswebscripts.png)
+      ![The Scripts panel in the website builder with Google Analytics ID, Meta Pixel ID, Footer code and Script URLs](/images/website-scripts-2026-12.png)
     </Frame>
   </Step>
-  <Step title="View the Scripts & Analytics modal">
-    The Scripts & Analytics window will open, showing fields for:
-
-    - Google Analytics ID
-    - Facebook Analytics (Pixel) ID
-    - Custom JavaScript scripts
-
-    <Frame>
-      ![CoachIQ Scripts and Analytics modal with Google Analytics and Facebook Pixel fields](/images/scriptsscreen.png)
-    </Frame>
+  <Step title="Publish">
+    Scripts are saved with **Publish** at the top right, like every other change in the builder.
   </Step>
 </Steps>
 
 ## Custom JS
 
-Use the **Custom JS** field for tracking tools that don't have their own field, such as Google Tag Manager, Hotjar, LinkedIn Insight Tag or TikTok Pixel.
+Use the **Footer code** field for tracking tools that don't have their own field, such as Google Tag Manager, Hotjar, LinkedIn Insight Tag or TikTok Pixel.
 
 You can paste either plain JavaScript or the snippet exactly as the tool gives it to you, including the `<script>` tags and comment lines. CoachIQ saves the JavaScript inside it, and it runs on your live site. A snippet with two script blocks works too.
 
@@ -75,9 +71,9 @@ The field only accepts code your live site can run. If you paste something it ca
 
 | Pasted content | What to do instead |
 |----------------|--------------------|
-| A `<style>` block | Remove it. Custom JS takes JavaScript only |
+| A `<style>` block | Remove it. Footer code takes JavaScript only |
 | A snippet that is only a `<noscript>` block | Paste the `<script>` part of the snippet instead |
-| An external script tag, like `<script src="https://...">` | Add the address under **Scripts** with **Add Script Source** |
+| An external script tag, like `<script src="https://...">` | Add the address under **Script URLs** with **Add script URL** |
 
 <Tip>
   Many tag snippets include a `<noscript>` fallback after the script. You can paste the whole snippet: the script part is saved and runs.
@@ -171,7 +167,7 @@ The field only accepts code your live site can run. If you paste something it ca
     - **Custom scripts**: Depends on the service
   </Accordion>
   <Accordion title="Can I add other tracking tools?">
-    Yes. Use the [Custom JS](#custom-js) field, or **Add Script Source** for a script address, to add other tracking scripts like:
+    Yes. Use the [Footer code](#custom-js) field, or **Add script URL** for a script address, to add other tracking scripts like:
 
     - Google Tag Manager
     - Hotjar
@@ -194,7 +190,7 @@ The field only accepts code your live site can run. If you paste something it ca
 
 ### Quick fixes:
 
-- **Scripts not saving**: Click "Publish Scripts & Analytics" button after entering your IDs
+- **Scripts not saving**: Click **Publish** at the top right of the builder after entering your IDs
 - **Invalid tracking ID**: Double-check you're copying the entire ID including prefixes (G- for GA4)
 - **No data showing**: Clear your website cache and verify the scripts are published
 

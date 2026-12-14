@@ -7,10 +7,10 @@ keywords: ["website settings", "website design", "custom fonts", "brand colors",
 ---
 
 <Info>
-**Where to find this:** **Website & App** → **Website** → **Edit website**, then the palette icon (**Design**) or the gear icon (**Settings**) on the left. You can also click **Design** or **Domain** under **Site** on the Website page.
+**Where to find this:** **Website & App** → **Website** → **Edit website**, then **Design**, **Domain** or **Scripts** under **Site** on the left. You can also click **Domain**, **Design** or **Scripts & Analytics** under **Site** on the Website page.
 </Info>
 
-Two panels in the website builder apply to your whole site: **Design** for how it looks, and **Settings** for everything behind the scenes.
+Three items under **Site** in the website builder apply to your whole site: **Design** for how it looks, **Domain** for your addresses, redirects, sitemap and site cache, and **Scripts** for tracking codes. Changes in all three are saved with **Publish**, like the rest of the builder.
 
 ## Design
 
@@ -20,26 +20,29 @@ Two panels in the website builder apply to your whole site: **Design** for how i
 
 | Setting | What it does |
 |---|---|
-| **Theme** | Light (sun) or Dark (moon). Sets the default background and text colors for every section. |
-| **Font** | The main Google font for your site. Type the exact name from [Google Fonts](https://fonts.google.com), for example `Montserrat`. |
-| **Heading Font** / **Paragraph Font** | Optional. A different font for headings or body text. Left empty, they read **Uses default font** and use the main font. |
-| **Primary Color** | Your brand color for buttons, links, labels and highlights. |
-| **Secondary Color** | A second brand color some sections use. |
-| **Media Style** | Rounded or square corners on photos and videos. |
-| **Shadows** | A soft shadow on cards and buttons. |
+| **Theme** | **Light** or **Dark**. Sets the default background and text colors for every section. |
+| **Font** | The main font for your site, picked from a list. New sites use **Nunito Sans**. |
+| **Heading font** / **Paragraph font** | Optional. A different font for headings or body text. Left alone, they read **Uses the main font**. |
+| **Primary** | Your brand colour for buttons, links, labels and highlights. |
+| **Secondary** | A second brand colour some sections use. |
+| **Button text** | The text colour on your main buttons. |
+| **Media style** | **Rounded** or **Square** corners on photos and videos. |
+| **Shadows** | A soft shadow on cards and images (blog, gallery, sessions, testimonials). |
+| **Favicon** | Under **Browser icon**: the small icon in browser tabs and bookmarks. **Upload** or **Choose from media library**. See [Favicon & Share Images](/website/seo-marketing/favicon-share-images). |
 
 Every change switches the top button to **Publish**. Click **Publish** to put it live across your site.
 
 ### Design follows your Brand Kit
 
-These settings start from your [Brand Kit](/website/brand-kit), so your website matches your app. If you change one here, it shows **Changed for this website** and stops following the Brand Kit, so your website can look different from your app on purpose. Click **Use Brand Kit** under the setting to follow the Brand Kit again, then **Publish**.
+These settings start from your [Brand Kit](/website/brand-kit), so your website matches your app. If you change one here, including the main **Font**, it shows **Changed for this website** and stops following the Brand Kit, so your website can look different from your app on purpose. Click **Use Brand Kit** under the setting to follow the Brand Kit again, then **Publish**.
 
 Changing the Brand Kit later updates every setting that still follows it.
 
 ### Fonts
 
-- Font names can only use letters, digits, spaces and hyphens, up to 60 characters. Copy the name exactly as Google Fonts shows it.
-- If a font name isn't available, the builder preview and the live site both fall back to the same plain font, so a plain font in the preview means the name needs fixing.
+Pick **Font**, **Heading font** or **Paragraph font** from the list. Each font name is shown in its own font. The list is: Inter, Montserrat, Oswald, Poppins, Roboto, Open Sans, Lato, Raleway, Barlow, Barlow Condensed, Bebas Neue, Archivo, DM Sans, Manrope, Plus Jakarta Sans, Outfit, Source Sans 3, Work Sans, Rubik, Nunito and Nunito Sans.
+
+**Nunito Sans** is the font a new site starts with. If you tried another font and want the original look back, pick **Nunito Sans** and publish. (Nunito, just above it, is a different font.)
 
 ### How your colors stay readable
 
@@ -57,31 +60,42 @@ Your saved color doesn't change, and the builder preview shows the same colors a
 
 Every section, including custom sections, uses these settings as its defaults. A color or font set on an individual section overrides the default. If a section doesn't follow a site-wide change, check that section's own style settings. See [Backgrounds & Styling](/website/sections/backgrounds-styling).
 
-## Site settings
+## Domain
 
 <Frame>
-  ![The Settings panel in the website builder](/images/website-settings-panel-2026-11.png)
+  ![The Domain screen in the website builder with your addresses, Add a domain, and Advanced with Redirects and Sitemap](/images/website-domain-2026-12.png)
 </Frame>
 
-| Setting | What it does |
+**Domain** under **Site** opens **Domains** ("Manage the addresses connected to your website."):
+
+| Part | What it does |
 |---|---|
-| **Add Favicon** | The small icon in browser tabs and bookmarks. **Select Media** or **Upload**. See [Favicon & Share Images](/website/seo-marketing/favicon-share-images). |
-| **Blog Archive Page** | The page that lists your blog posts. Create the page first, then pick it here. See [Blog](/website/blog). |
-| **Scripts & Analytics** | **View/Edit** to add Google Analytics, Facebook Pixel or your own scripts. See [Analytics & Tracking](/website/analytics-tracking/analytics-tracking). |
-| **Active Domains** | The addresses your website answers on. Click one to open it. **Need a custom domain?** requests a domain of your own. See [Domain Setup](/website/domain-setup/domain-setup). |
-| **Sitemap Builder** | **View/Edit** to choose which pages are listed for Google and which are hidden (link only). See [Sitemap Builder](/website/seo-marketing/sitemap-builder). |
-| **URL Redirects** | **View/Edit** to send old addresses to new pages. See [URL Redirects](/website/seo-marketing/url-redirects). |
-| **Site Cache** | **Purge Cache** refreshes the copy of your site visitors are served. See [Site cache](#site-cache). |
+| **Your addresses** | Each address your website answers on, with **Live** and **Visit**. Your free CoachIQ address shows as **CoachIQ address · Default**. |
+| **Add a domain** | Type your own domain and click **Add domain**. After you add it, we send you the DNS records to copy into your domain provider (where you bought the domain). See [Domain Setup](/website/domain-setup/domain-setup). |
+| **Advanced → Redirects** | Send visitors from an old address to a new one. Redirects are saved with **Publish**. See [URL Redirects](/website/seo-marketing/url-redirects). |
+| **Advanced → Match old URLs** | Moving from another site? Paste your old page addresses and we suggest the new page for each. |
+| **Advanced → Sitemap** | "New pages are included in your sitemap by default. Hide a page to keep it out of search engines and AI tools." **View sitemap** opens the Sitemap Builder. See [Sitemap Builder](/website/seo-marketing/sitemap-builder). |
+| **Site cache** | On the right: **Purge cache**. See [Site cache](#site-cache). |
 
-### Custom domains
+## Scripts
 
-**Need a custom domain?** sends a request to our team; there's no self-serve connection yet. If the address you type isn't a valid domain, for example `abc` with no dot or one with spaces, a message explains it, such as "Enter a domain like www.example.com", and nothing is requested. **Domain Requested** only shows once the request is saved. Your app's address can't be added as a website address.
+**Scripts** under **Site** holds the tracking IDs and code that run on every page of your live site. Scripts are saved with **Publish**.
+
+- **Tracking IDs**: **Google Analytics ID** and **Meta Pixel ID**. CoachIQ adds their tags to every page.
+- **Footer code**: JavaScript added before the closing body tag on every page, up to about 15,000 characters.
+- **Script URLs**: external scripts loaded on every page, up to 20. Click **Add script URL**.
+
+See [Analytics & Tracking](/website/analytics-tracking/analytics-tracking).
+
+## Blog archive page
+
+The page that lists your blog posts is set on **Blog** in the **Pages** list: pick it under **Blog archive page**. It applies to the whole site. See [Blog](/website/blog).
 
 ### Site cache
 
-Visitors are served a saved copy of your site so pages load fast. Publishing refreshes it for you. Use **Purge Cache** only when a published change still isn't showing after a few minutes.
+Visitors are served a saved copy of your site so pages load fast. Publishing refreshes it for you. Use **Purge cache** (on the right of the **Domain** screen) only when a published change still isn't showing after a few minutes.
 
-What the message after **Purge Cache** means:
+What the message after **Purge cache** means:
 
 - **It worked:** the refresh went through. Reload your site.
 - **It was sent but not confirmed:** the refresh was sent but didn't confirm within 10 seconds. Some pages may already show the change. Wait a minute, then purge once more if needed.
@@ -124,19 +138,19 @@ After switching between Light and Dark, check every section before you publish. 
 
 <AccordionGroup>
 <Accordion title="My font isn't showing">
-- Check the name matches Google Fonts exactly, with no typos.
-- Names with apostrophes or other symbols aren't allowed.
+- Check you picked the font you meant: **Nunito** and **Nunito Sans** are different fonts.
+- Check **Heading font** and **Paragraph font** say **Uses the main font** if you want one font everywhere.
 - Publish, then reload the live site.
 </Accordion>
 
 <Accordion title="My colors aren't updating">
 - Check the setting doesn't show **Changed for this website** when you expected it to follow the Brand Kit.
 - Some sections have their own colors that override the site colors.
-- Publish, wait a minute, then use **Purge Cache** if the change still doesn't show.
+- Publish, wait a minute, then use **Purge cache** if the change still doesn't show.
 </Accordion>
 
 <Accordion title="My blog page isn't working">
-- Check you picked a page under **Blog Archive Page**.
+- Check you picked a page under **Blog archive page** (click **Blog** in the Pages list).
 - Check you have at least one published post.
 </Accordion>
 </AccordionGroup>

@@ -7,7 +7,7 @@ description: "Set up your website's header and footer links, logo, dropdown menu
 ---
 
 <Info>
-  **Where to find this**: **Website & App** → **Website** → **Header & footer**, or in the builder, **Header & Navigation** and **Footer** in the left panel
+  **Where to find this**: **Website & App** → **Website** → **Header & footer**, or in the builder, **Header** and **Footer** in the **Pages** list on the left
 </Info>
 
 ## Configuring header and footer navigation
@@ -16,7 +16,7 @@ description: "Set up your website's header and footer links, logo, dropdown menu
 
 <Steps>
   <Step title="Access header navigation settings">
-    Look for **Header & Navigation** in your Website Builder interface.
+    In the builder, click **Header** in the **Pages** list on the left (or **Header & Navigation** above a page's sections on the right).
 
     <Frame>
       ![Header Nav Ui](/images/header-nav-ui.png)
@@ -68,9 +68,30 @@ description: "Set up your website's header and footer links, logo, dropdown menu
 
 ### Your header logo
 
-Open **Header & Navigation**. Your logo comes from your [Brand Kit](/website/brand-kit) (the **Website header** row). To use a different one on this website, **Select Media** or **Upload** under **Add Logo**, or turn on **Use Text Logo** to show your business name as text. A logo set here wins on this website; to go back, choose **Use Brand Kit** on the Brand Kit page.
+Click **Header** in the builder. Under **Template fields**:
 
-If there's no logo and no text logo, the header shows a **LOGO** placeholder at the same size on every screen. On custom headers, the logo and business name show even if the Home link isn't set, and they link to your home page. Your logo keeps its own colors.
+- **Header logo**: "Leave empty to use your Brand Kit logo." Your logo comes from your [Brand Kit](/website/brand-kit) (the **Website header** row). To use a different one on this website, click **Upload** or **Choose from media library**. A logo set here wins on this website.
+- **Logo text**: "When filled in, it shows in place of the logo." Use it to show your business name as text.
+
+The header also has **Template** (changing it starts its fields fresh) and **Background**.
+
+If there's no logo at all, the header shows your site name instead. On custom headers, the logo and business name show even if the Home link isn't set, and they link to your home page. Your logo keeps its own colors.
+
+### Header links and buttons
+
+- **Links**: **Home** is always first. Click **Add link** to add a page, and add dropdown links under a parent link.
+- **Buttons**: a list of header buttons. Each has a **Label**, a **Link type** and a **Destination**. Click **Add button** for another.
+- **Member login button**: "Adds a Member login button so families can sign in to your app."
+
+### Hidden pages leave your menus
+
+When a page has **Visible on the site** turned off, it drops out of your header menu, phone menu and footer menu after you publish, including on custom headers and footers. The direct link still opens the page.
+
+- Your home page always stays in the menus.
+- Dropdown links under a hidden page move up into its place, so the visible pages under it stay reachable.
+- Menu links you entered as a web address are left as they are.
+
+See [Hide a page](/website/pages-navigation/pages-navigation#hide-a-page).
 
 ### Custom headers with dropdowns
 
@@ -100,9 +121,9 @@ The **CoachIQ Login** destination recognizes visitors who are already signed in 
 
 **Member Login** in the header, footer and phone menu always opens the member sign-in in a new tab, so your website stays open behind it. In the builder, its destination shows as **Member login (new tab)**. There's no separate new-tab switch to set.
 
-### Header buttons
+### Signing out of your website
 
-The header can show two action buttons. When a button is switched off, its switch is labeled **Primary Button** or **Secondary Button** so you can tell them apart. Turning a switch on shows that button's saved text.
+Once a visitor is signed in on your website, your site's sign-in section (the one **Member Login** or **My Account** opens) lets them sign out. After signing out, reloading the page or opening the site in another tab shows them signed out. Your website and your app keep separate sign-ins, so signing out of the website doesn't sign them out of your app, and the other way round. This matters on a shared family computer or a front-desk tablet.
 
 ### How the menu works on phones
 
@@ -114,49 +135,30 @@ On phones, the **Menu** button opens every navigation link and the header button
   ![Footer Ex](/images/footer-ex.png)
 </Frame>
 
-<Steps>
-  <Step title="Access footer settings">
-    Find the **Footer** section in your Website Builder, typically listed in the main sections or site structure.
-  </Step>
-  <Step title="Add footer navigation links">
-    In a generated Footer, use its bottom-bar link fields for legal links. The layout places social icons under the logo and description, with a divider and an All Rights Reserved line above the bottom bar. A footer link you delete stays deleted after you publish.
+Click **Footer** in the builder's **Pages** list. The Standard footer has these fields:
 
-    Include secondary navigation items in your footer:
+| Field | What it does |
+|---|---|
+| **Template** | Standard uses the fields below. A template has its own fields. |
+| **Background colour** | The footer's background. |
+| **Footer logo** | "Leave empty to use your Brand Kit logo." **Upload** or **Choose from media library**. |
+| **Description**, **Phone**, **Email**, **Address** | "Leave empty to hide it." On the live site, the address opens a map in a new tab. |
+| **Navigation heading** | Shown above your footer links. |
+| **Footer links** | Click **Add footer link**. Open a link to edit it, or use its **⋯** menu (**Duplicate**, **Remove link**). |
+| **Social links** | **Facebook**, **X**, **Instagram**, **TikTok** and **YouTube**. "A platform shows when its link is filled in." |
 
-    - Privacy Policy
-    - Terms of Service
-    - Blog or News (if applicable)
-    - Additional service pages
+### Remove or disable a footer link
 
-    <Note>
-      **Footer purpose**: Footer navigation is perfect for legal pages, secondary content, and links that support your main navigation without cluttering it.
-    </Note>
-  </Step>
-  <Step title="Include contact information">
-    Add essential contact details to your footer:
+Each footer link has two separate options:
 
-    - Phone number
-    - Email address
-    - Training location/address
-    - Business hours
+- **Remove link** (in the link's **⋯** menu) takes the link out of your footer for good once you publish.
+- **Disabled** (when you edit the link) keeps the link in the builder but hides it from the live footer, so you can turn it back on later.
 
-    On the live site, the address opens a map in a new tab. Long addresses wrap inside the Contact column.
+Each link also has **No follow**, which tells Google not to follow that link.
 
-    <Tip>
-      **Local SEO**: Including your location and contact information in the footer helps with local search rankings for coaching services.
-    </Tip>
-  </Step>
-  <Step title="Add social media links">
-    Connect your social media profiles:
-
-    - Instagram (great for training videos and athlete highlights)
-    - Facebook (community building and parent communication)
-    - YouTube (coaching tutorials and testimonials)
-    - TikTok (if relevant for your target audience)
-
-    The footer's **Social** heading only shows when you've added at least one social link. With none, the heading and its empty column are hidden.
-  </Step>
-</Steps>
+<Tip>
+  **Local SEO**: Including your location and contact information in the footer helps with local search rankings for coaching services. Footer links suit legal pages, secondary content and links that support your main navigation without cluttering it.
+</Tip>
 
 ## The Page not found screen
 
@@ -206,12 +208,12 @@ If a visitor goes to an address that doesn't exist on your site, they see **Page
 You can hide your site's header, footer, or both on any individual page — useful for focused landing pages, sales pages, or onboarding flows where you want visitors to stay on task without navigation.
 
 <Info>
-  **Where to find this**: website builder → pick the page → **⋯** next to the page name → **Page Settings**
+  **Where to find this**: website builder → pick the page in the **Pages** list → page settings on the right → **Header & footer**
 </Info>
 
-1. Open the page and click **⋯** next to its name to open **Page Settings**.
-2. Toggle on **Hide site header on this page** and/or **Hide site footer on this page**.
-3. Publish the page.
+1. Open the page and scroll the panel on the right to **Header & footer**.
+2. Turn on **Hide header on this page** and/or **Hide footer on this page**.
+3. Publish.
 
 These toggles only affect the page you set them on — the header and footer still appear on every other page.
 
@@ -219,7 +221,7 @@ These toggles only affect the page you set them on — the header and footer sti
 
 <AccordionGroup>
   <Accordion title="Can I have pages that aren't in the main navigation?">
-    Yes! You can create pages for specific purposes (like thank-you pages after form submissions, specific landing pages for marketing campaigns, or detailed service pages) that aren't included in your main navigation. These pages are still accessible via direct links but don't clutter your main menu.
+    Yes! You can create pages for specific purposes (like thank-you pages after form submissions, specific landing pages for marketing campaigns, or detailed service pages) that aren't included in your main navigation. These pages are still accessible via direct links but don't clutter your main menu. To also keep a page out of Google and your menus, turn off **Visible on the site** for it.
   </Accordion>
   <Accordion title="How do I make my navigation mobile-friendly?">
     CoachIQ websites are automatically mobile-optimized, but you should test your navigation on a phone. Keep menu items short and descriptive, use clear hierarchy with logical dropdowns, and ensure touch navigation works smoothly. The preview feature shows how your navigation appears on mobile devices.
