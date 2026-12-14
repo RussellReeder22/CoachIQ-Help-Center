@@ -93,7 +93,7 @@ Checkout is powered by Stripe, so your clients can pay with more than a card. Th
 | **Card** | Credit or debit card form | Everything: products, subscriptions, scheduler bookings, guest checkout |
 | **Apple Pay / Google Pay** | Wallet button on a supported device or browser | Same as cards, including apps on a custom domain |
 | **US Bank Account (ACH)** | "Bank" option; the client connects their bank account | One-time products and recurring memberships |
-| **Afterpay, Klarna, Cash App Pay** | Buy-now-pay-later or wallet option where Stripe offers it | One-time purchases only, where the method is enabled |
+| **Afterpay, Klarna, Cash App Pay** | Buy-now-pay-later or wallet option where Stripe offers it | One-time purchases only, where the method is enabled and the price is in the method's range (Afterpay takes \$1 to \$4,000). Afterpay and Klarna also show on one-time checkouts that offer bank payment |
 
 **Where to turn methods on and off**
 
@@ -101,7 +101,7 @@ Once Stripe is connected, your admin settings include a **Payment Methods** list
 
 **ACH in practice**
 
-- ACH is the lower-fee option for larger camp, team, and membership payments. Where separate ACH fees are switched on, you can pass on a different processing fee for ACH than for cards; see [Fees for ACH payments](/payments/processing-fee#fees-for-ach-payments).
+- ACH is the lower-fee option for larger camp, team, and membership payments. Where separate ACH fees are switched on, you can pass on a different processing fee for ACH than for cards; see [Fees for ACH payments](/payments/processing-fee#fees-for-ach-payments). On a one-time product with a separate ACH fee, checkout shows two choices: bank, and a standard choice with card plus Afterpay and Klarna where allowed. Cash App Pay isn't offered on that choice.
 - New recurring memberships offer every active method, including bank account. Memberships bought through athlete checkout between late April and early September 2026 were created card-only; see [Payment methods on recurring memberships](/payments/manage-subscriptions#payment-methods-on-recurring-memberships).
 - A client who has already paid once has their saved methods, and which one is default, listed on the **Payment Methods** tab of their [client profile](/people/client-profiles/client-profiles-subscriptions#payment-methods-on-file).
 - Bank payments take 3–5 business days to clear. Until then the payment shows as **Processing**; wait for **Succeeded** before treating it as paid. The **How to enable** help next to ACH in **Settings → Payment methods** explains this too.

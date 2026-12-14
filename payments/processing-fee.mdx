@@ -1,9 +1,9 @@
 ---
 title: "Choose Who Pays Processing Fees"
-description: "Absorb payment processing fees yourself or add a fee for the buyer, product by product, including fees on bank (ACH) payments."
+description: "Absorb payment processing fees yourself or add a fee for the buyer, product by product, including fees on bank (ACH) payments, and how the CoachIQ platform fee works on memberships."
 sidebarTitle: "Processing Fees"
 icon: "percent"
-keywords: ["processing fees", "stripe fees", "transaction fees", "who pays fees", "pass fees to client", "2.9%", "platform fee", "ACH fee", "bank payment fee"]
+keywords: ["processing fees", "stripe fees", "transaction fees", "who pays fees", "pass fees to client", "2.9%", "platform fee", "ACH fee", "bank payment fee", "membership platform fee", "plan change fee", "down payment fee"]
 ---
 
 Every paid transaction has two fees:
@@ -67,16 +67,14 @@ Separate ACH fees aren't switched on for every organization yet. If the builder 
 
 ## The CoachIQ platform fee on memberships
 
-For a membership, CoachIQ's platform fee is taken from each invoice. From the December 12, 2026 release:
+On a membership, the CoachIQ platform fee comes out of each invoice Stripe bills. The December 12, 2026 release changed how it's worked out in the cases below, so the fee on a membership matches what a new checkout of that plan takes. The changes apply to memberships bought from that date and to plan changes made from that date. Existing memberships keep the fee they already have, and past invoices aren't changed. Card-paid memberships outside these cases, and one-time sales, work as before.
 
-- **Bank (ACH) memberships** take the normal platform fee on each recurring bank payment, worked out from what the member is billed by bank (the price plus any bank fee). Before, it was worked out from the card price, so it could differ from the normal fee. This applies to new bank memberships; existing ones keep their current fee for now. The builder shows your payout per recurring bank payment as well as per card payment.
-- **Plan changes** keep the current fee until the end of the current period. From the next period, the membership carries the fee a new checkout of the new plan would get, on the same payment method (card or bank). A **Forever** coupon that stays on the membership is counted the same way checkout counts it. A bank member stays on the bank price.
-- **Forever coupons** that bring a membership's price close to \$0 no longer push the platform fee to 100% of what's left to pay.
-- **Down payments**: the first invoice's platform fee is the fee on the membership price plus the fee rule for the down payment. It's no longer the price's fee percent applied to the whole first payment, which could take far more than the normal fee when the down payment was large.
+- **Paid by bank (ACH):** the fee is worked out from what the member is billed by bank (the price plus any bank fee), so each recurring bank payment carries the normal platform fee. Before, it was worked out from the card price, so it could differ from the normal fee.
+- **Plan changes:** the current fee stays until the end of the current billing period. From the next period, the membership carries the fee a new checkout of the new plan would get on the same payment method, card or bank, counting a **Forever** coupon that stays on the membership the way checkout does. A member who pays by bank moves to the new plan's bank price, not its card price.
+- **Forever coupons that bring the price close to \$0:** the platform fee no longer rises to all of what's left to pay.
+- **Down payments:** the first payment's platform fee is no longer the membership price's fee percent applied to the whole first payment, which could take far more than the normal fee when the down payment was large. Renewals carry the normal fee on the membership price.
 
-For a membership with a down payment, the builder's payout preview shows your payout on the first card payment. If a later payment is below Stripe's minimum charge, the preview says so, and explains that the smaller amount carries forward.
-
-Card-paid memberships without these cases, and one-time sales, are unchanged. Past invoices aren't changed.
+The builder's payout preview follows the same rules. Where your organization takes bank payments, it shows your payout per recurring bank payment as well as per card payment. For a membership with a down payment, it shows your payout on the first card payment, and says so if a later payment is below Stripe's minimum charge and carries forward.
 
 ## Changing a product's fee
 

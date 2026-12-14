@@ -24,12 +24,12 @@ Use the buttons at the top right: **7 days**, **30 days**, **90 days**, or **All
 
 - **Total**: how many transactions are in the range.
 - **Revenue**: money actually collected, including one-time purchases, membership charges, and purchases you marked paid by cash, check or other. Membership rows with no charge yet add \$0. A payment linked to two purchase records is counted once.
-- **Failed**: payments that failed for good or were canceled. Declines that Stripe can still retry aren't counted here; they show under **Past due** and **Blocked**.
+- **Failed**: payments that failed or were canceled, including declined card attempts, so the count matches the declined rows in the list.
 - **Refunds**: money returned to clients.
 
 Revenue doesn't take an estimated card fee from a \$0 payment. Paid amounts use an estimate (2.9% plus 30 cents) until Stripe reports the real fee.
 
-When you filter by status, the cards are labeled **Totals: all statuses**, because they still count every status, not just the rows shown. If the totals fail to load, the page says "Totals couldn't load." with **Try again**.
+When you filter by status, the cards are labeled **Totals: all statuses**, because they still count every status, not just the rows shown. While the totals are still loading or counting, the cards say so and show a dash, not 0; a 0 means the range really has none. If the totals fail to load, the page says "Totals couldn't load." with **Try again**.
 
 If you leave the page open in another browser tab while you change a purchase elsewhere, the list and totals reload when you come back to the tab.
 
@@ -78,15 +78,11 @@ The line under the product shows the source:
 **"Admin" does not mean the admin was charged.** It means an admin created the transaction manually without a Stripe payment. This is normal for comped access, free trials granted by the coach, or manual adjustments.
 </Note>
 
-<Note>
-  **"Admin" doesn't mean the admin was charged.** It means the purchase was added by hand without a Stripe payment, for example comped access or a free trial you granted.
-</Note>
-
 <span id="missing-transactions" />
 
 ## Resync Stripe
 
-If a payment you see in Stripe isn't listed, select **Resync Stripe** at the top. CoachIQ says "Resync started. New transactions can take a few minutes to appear." or that everything is up to date. If the resync fails, select **Try again**.
+If a payment you see in Stripe isn't listed, select **Resync Stripe** at the top. CoachIQ says "Resync started. New transactions can take a few minutes to appear." or that everything is up to date. The outcome stays on the page after the message closes, including how many records were skipped, if any. If the resync fails, select **Try again**.
 
 If Stripe isn't connected, the page shows "Stripe account not connected for this organization. Reconnect to resume live sync." See [Connect Stripe](/payments/connecting-stripe).
 
