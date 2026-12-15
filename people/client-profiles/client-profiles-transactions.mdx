@@ -62,16 +62,17 @@ Filter by payment status to narrow results:
 
 Each transaction row shows:
 
-| Column      | What it shows                                    |
-| ----------- | ------------------------------------------------ |
-| **Date**    | When payment occurred                            |
-| **Amount**  | Dollar amount charged                            |
-| **Status**  | Success, Past Due, etc.                          |
-| **Product** | What they paid for                               |
-| **Source**  | How it was charged (Admin, subscription renewal) |
+| Column              | What it shows                                    |
+| ------------------- | ------------------------------------------------ |
+| **Date (PT)**       | When the payment happened                        |
+| **Status**          | Whether it went through, failed or was refunded  |
+| **Amount**          | How much was charged                             |
+| **Payer / Athlete** | Who paid, and the athlete it was for             |
+| **Product**         | What they paid for                               |
+| **Source**          | How it was charged (Admin, subscription renewal) |
 
 <Note>
-  **Empty transactions list?** This client has never made a payment. They might have free access, manually granted products, or haven't purchased yet.
+  **Empty transactions list?** The list shows the last 90 days by default. Choose **All** to see every payment. If it's still empty, this client has never made a payment. They might have free access, manually granted products, or haven't purchased yet.
 </Note>
 
 ---
