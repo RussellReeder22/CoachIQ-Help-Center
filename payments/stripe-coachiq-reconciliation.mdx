@@ -35,10 +35,10 @@ These systems sync automatically, but occasionally they can get out of alignment
   <Step title="Check their subscription status in CoachIQ">
     Click the **Subscriptions** tab on their profile.
 
-    Look for:
-    - **Active** subscriptions (green) = Should have access
-    - **Canceled** subscriptions (gray) = Should not have access
-    - **Past Due** subscriptions (yellow) = Payment failed, may have limited access
+    Each membership is a card with its status. Look for:
+    - **Active** = Should have access
+    - **Canceled** = Should not have access
+    - **Past due** = Payment failed; its credits are paused until a payment goes through
 
     <Frame>
       ![Client Subscriptions tab with the summary tiles and a Monthly Membership row marked Active with a Manage button](/images/client-subscriptions-2026-12.png)
@@ -46,9 +46,9 @@ These systems sync automatically, but occasionally they can get out of alignment
   </Step>
 
   <Step title="Open the subscription in Stripe">
-    From the client's Subscriptions tab, click **Open** under the Source column. This takes you directly to that subscription in Stripe.
+    On the client's Subscriptions tab, select **Manage** on the membership to see who pays, the card, the amount, the current period, the next payment and the latest invoice. Keep it open to compare.
 
-    Alternatively, go to [Stripe Dashboard → Customers](https://dashboard.stripe.com/customers) and search by the client's email.
+    Then go to [Stripe Dashboard → Customers](https://dashboard.stripe.com/customers), search by the client's email, and open the subscription.
 
     <Tip>
       The **Subscription ID** appears near the top of the subscription page in Stripe. It always starts with `sub_` — for example: `sub_1THsYnEaz2FLsdZq8qwVLKtt`. You'll need this ID if you're manually linking a subscription to CoachIQ.
@@ -147,7 +147,7 @@ These systems sync automatically, but occasionally they can get out of alignment
     If payment succeeded but subscription is Incomplete:
     1. In Stripe, cancel the incomplete subscription
     2. Have client purchase again through CoachIQ
-    3. Or manually add the product to their CoachIQ profile (People → Client → Products tab → Add Product)
+    3. Or manually add the product to their CoachIQ profile (**People → Clients** → the client → **Products** → **Add**)
   </Accordion>
 
   <Accordion title="Card was replaced and now subscriptions are duplicated">

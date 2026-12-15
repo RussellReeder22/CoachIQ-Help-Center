@@ -30,25 +30,26 @@ All recurring memberships for this client with real-time status:
 
 ---
 
-## Subscription entry details
+## Each subscription card
 
-Each subscription shows:
+Each subscription is a card with:
 
-| Column      | What it shows                                  |
-| ----------- | ---------------------------------------------- |
-| **Date**    | When subscription started                      |
-| **Amount**  | Recurring charge amount (e.g., "\$0.00/month") |
-| **Status**  | Current billing status                         |
-| **Product** | Membership name                                |
-| **Source**  | How they subscribed (Admin = you added it)     |
+- The plan's initials and name
+- The price and how often it bills, and when it started, for example "\$0.00 / month · started Nov 1, 2026"
+- Its status, such as **Active**
+- **Manage**
 
-<Note>
-  **Status colors matter:**
+### Manage
 
-  - **Green "Active"** = Currently active; check for a scheduled cancellation date
-  - **Yellow "Past Due"** = Payment failed, needs attention
-  - **Gray "Canceled"** = No longer subscribing
-</Note>
+**Manage** opens a panel under the card with the membership's billing details: who pays, the card it charges, the amount, the current billing period, the next payment and the latest invoice. Close it with **×**.
+
+If the purchase isn't linked to a Stripe subscription (for example a membership you added by hand or one given with an access code), the panel is marked **Unavailable** and says "This purchase has no Stripe subscription to manage." To end one of those, use **Cancel membership** on the client's **Products** tab.
+
+<Frame>
+  ![A Monthly Membership card with Manage open, marked Unavailable: This purchase has no Stripe subscription to manage](/images/client-subscriptions-manage-2026-12.png)
+</Frame>
+
+A membership that one parent pays for on behalf of two children shows the same details from the parent's page or either child's page, but doesn't offer cancel there, because a change would affect both children. See [Shared family memberships](/payments/shared-family-memberships).
 
 ---
 
@@ -60,7 +61,7 @@ Each subscription shows:
 
     **What happens**: It renews on its billing schedule unless it is set to end. Check for **Cancels [date]** before assuming another renewal is due.
   </Tab>
-  <Tab title="Past Due">
+  <Tab title="Past due">
     **Meaning**: Payment failed, subscription at risk of canceling.
 
     **What happens**: The membership's credits pause right away: the balance is kept but can't book sessions until a payment goes through. Stripe keeps retrying under your Stripe settings. See [Failed payments](/payments/failed-payments).
@@ -102,23 +103,21 @@ A scheduled cancellation stays **Active** or **Trialing** and shows **Cancels [d
 
 <AccordionGroup>
   <Accordion title="Are they still a paying member?">
-    1. Look at **Active** count in summary (top)
-    2. If **Active = 1** (or more), yes they're subscribed
-    3. If **Active = 0**, check **Canceled** tab to see when they left
-
-    **Takes 2 seconds** to verify membership status.
+    1. Look at the **Active** tile at the top.
+    2. If it's 1 or more, they have an active membership. Check the card for its status.
+    3. If it's 0, look at **Canceled** and at the cards in the list to see which membership ended.
   </Accordion>
   <Accordion title="How much recurring revenue from this client?">
-    Look at **Monthly Revenue** in the summary (top).
+    Look at **Monthly revenue** at the top.
 
     **Example**: "\$0" in the screenshot means no active subscriptions currently (or using different billing).
 
     **Use case**: If Monthly Revenue = \$125, this client contributes \$1,500/year to your recurring revenue.
   </Accordion>
   <Accordion title="Why did their subscription cancel?">
-    1. Click **Canceled** status filter
-    2. Find the subscription entry
-    3. Check the date it canceled
+    1. Find the card marked **Canceled** in the list
+    2. Select **Manage** to see its billing details
+    3. For the full history, check the client's **Transactions** and **All activity**
 
     **Common reasons** (not shown in tab, but good to know):
 
@@ -129,9 +128,9 @@ A scheduled cancellation stays **Active** or **Trialing** and shows **Cancels [d
     **Next step**: Check Messages tab to see if they communicated why, or reach out.
   </Accordion>
   <Accordion title="When does their trial end?">
-    1. Click **Trialing** status filter
-    2. Check subscription date
-    3. Look at product details to see trial length
+    1. Find the card marked **Trialing**
+    2. Select **Manage** to see the current period and next payment
+    3. Or see **Trial ends [date]** for that membership in **Payments → Subscriptions**
 
     **Pro tip**: Message them 2 days before trial ends: "Hey! Your trial ends in 2 days. You'll be charged \$125 unless you cancel. Let me know if you have questions!"
   </Accordion>
@@ -185,14 +184,14 @@ The tab reads **No payment methods on file** when no cards have been saved. If t
 
 ## What you CAN'T do here
 
-Subscriptions tab is **view-only**. To take action:
+The Subscriptions tab shows status and billing details. To change a membership:
 
 | Action Needed                 | Where to Do It                           |
 | ----------------------------- | ---------------------------------------- |
 | **Cancel membership** | Products → **Cancel membership** |
 | **Cancel an unmatched subscription** | Payment Methods → Active Subscriptions → **Cancel subscription** |
 | **Change subscription price** | Payments → Products → Edit product       |
-| **Recover a failed payment**   | Payments → Subscriptions → **Open** → send the Stripe payment link ([steps](/payments/failed-payments)) |
+| **Recover a failed payment**   | Stripe Dashboard → the client's subscription → the **Retrying** invoice → send its payment page link ([steps](/payments/failed-payments)) |
 | **Refund past charges**       | Transactions tab → **Refund payment** ([steps](/payments/issuing-refunds)) |
 | **See cards on file / default card** | Payment Methods tab              |
 
@@ -213,15 +212,13 @@ If you see no subscriptions, this client:
 
 ## Pro tips
 
-**Watch "Past Due" closely**: These are at-risk members. Reach out within 24 hours of seeing this status. Most failed payments are accidental (expired card, insufficient funds) and easily fixable.
+**Watch "Past due" closely**: These are at-risk members. Reach out within 24 hours of seeing this status. Most failed payments are accidental (expired card, insufficient funds) and easily fixable.
 
 **\$0 Monthly Revenue ≠ Not valuable**: Some clients buy large credit packs upfront instead of subscriptions. Check Transactions tab for their lifetime value.
 
 **Canceled ≠ Gone forever**: Many clients cancel, take a break, then re-subscribe. Keep them on your email list and reach out quarterly with offers.
 
 **Multiple active subscriptions?** Some clients have both a base membership AND add-on subscriptions (e.g., "Monthly Membership" + "Private Training Add-On"). Active count shows total.
-
-**Source = "Admin" means**: You manually added them to the subscription (no checkout). Common for staff, comp memberships, or special arrangements.
 
 ---
 
