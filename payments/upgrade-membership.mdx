@@ -30,11 +30,21 @@ To move a client from one membership to another, change the plan in Stripe, then
     </Frame>
   </Step>
   <Step title="Clear the ID from the old purchase">
-    In CoachIQ, open the client's profile and the **Products** tab. Edit the old membership purchase, delete its **Stripe Subscription ID**, and save.
+    In CoachIQ, open the client's profile and the **Products** tab. Expand the old membership to see its purchase, then select the pencil on the purchase (next to **Cancel membership** and the bin icon).
 
     <Frame>
-      <img src="/images/client-products-tab-2026-12.png" alt="Products tab on a client profile with a membership purchase expanded, showing its Stripe Subscription ID" />
+      <img src="/images/client-purchase-actions-2026-12.png" alt="A membership purchase on a client profile with the pencil, Cancel membership and bin icon" />
     </Frame>
+
+    Delete what's in **Stripe Subscription ID** and select **Save changes**.
+
+    <Frame>
+      <img src="/images/client-purchase-edit-stripe-id-2026-12.png" alt="A membership purchase being edited, with the Stripe Subscription ID field, Offline payment, Cancel and Save changes" />
+    </Frame>
+
+    <Warning>
+      Don't use **Cancel membership** on the old purchase while it still holds the ID. It would cancel the Stripe subscription, which now bills the new plan.
+    </Warning>
   </Step>
   <Step title="Add the new membership with the ID">
     Select **Add**, choose the new membership, and paste the subscription ID into the Stripe ID field. Confirm.
@@ -47,12 +57,14 @@ To move a client from one membership to another, change the plan in Stripe, then
       The new membership shows as active, and its next renewal adds the new plan's credits.
     </Check>
   </Step>
-  <Step title="Archive the old purchase">
-    Once the new one shows correctly, archive the old membership purchase so the client doesn't have two.
+  <Step title="End the old purchase">
+    Once the new one shows correctly, end the old purchase so the client doesn't have two. On the old purchase, select the bin icon (**End membership**). The window asks **End this membership now?** and says access ends today and unused credits from this cycle are removed. Select **Yes, end now**.
 
     <Frame>
-      <img src="/images/client-purchase-actions-2026-12.png" alt="A membership purchase on a client profile with the edit, Cancel membership and delete buttons" />
+      <img src="/images/client-purchase-end-membership-2026-12.png" alt="End this membership now? window with No and Yes, end now" />
     </Frame>
+
+    To also move the old product to **Archived** on the client's Products tab, open the **⋯** menu on its row and choose **Archive product**, then **Yes, archive**. Archiving removes the product's remaining credits and booking access and keeps the purchase history. See [Archiving a client's product](/people/client-profiles/client-profiles-products#archiving-a-clients-product).
   </Step>
 </Steps>
 
@@ -70,7 +82,7 @@ To move a client from one membership to another, change the plan in Stripe, then
     Check that the subscription ID you pasted matches the one in Stripe exactly, including the `sub_` start. If the field holds something that isn't a Stripe ID, **Confirm & Add** puts the cursor back in it with a hint, and nothing is saved.
   </Accordion>
   <Accordion title="The client has two memberships showing">
-    Archive the old purchase from the **Products** tab. A purchase that's still billing can't be removed, so clear its subscription ID first.
+    End the old purchase from the **Products** tab: the bin icon (**End membership**), then **Yes, end now**. Clear its **Stripe Subscription ID** first (pencil, then **Save changes**), so ending it can't touch the subscription that bills the new plan.
   </Accordion>
   <Accordion title="I changed the plan in Stripe but not in CoachIQ">
     Stripe keeps billing the new price, but CoachIQ still shows the old product and adds its credits. Do steps 3 to 5.

@@ -31,7 +31,7 @@ Each row shows:
 | --- | --- |
 | **Client** | The client's name, the membership product under it, and where it came from |
 | **Amount** | What it bills and how often, for example \$200.00/month |
-| **Status** | Active, Trialing, Scheduled, Past due, Incomplete or Canceled, with notes under it such as **Trial ends [date]**, **Ends [date]**, **Cancels [date]**, **Billing starts [date and time]** or **Payments paused** |
+| **Status** | **Active**, **Trialing**, **Scheduled**, **Past due**, **Incomplete** or **Canceled**, with notes under it such as **Trial ends [date]**, **Ends [date]**, **Cancels [date]**, **Billing starts [date and time]** or **Payments paused** |
 | **Started** | When the membership started |
 
 On a computer every note under the status shows on its own line. On a phone the client and plan names use the full width of the row, with the status and the first note underneath; the rest are in the subscription's details.
@@ -49,7 +49,7 @@ The list loads more rows as you scroll. A client whose account was deleted shows
 
 ## Filter the list
 
-- **Status** (**All statuses** by default): **Active**, **Canceled**, **Past due**, **Trialing or scheduled**, or **Unsynced**. **Payments paused** is added when some memberships are paused.
+- **Status** (**All statuses** by default): **Active**, **Canceled**, **Past due**, **Trialing or scheduled**, or **Unsynced**. **Payments paused** is added when some memberships are paused. Trialing and Scheduled memberships share one filter, and there's no filter for **Incomplete**: those rows show under **All statuses**.
 - **Products**: pick one or more subscription products. Each one becomes a chip; select **Apply** to filter.
 
 If nothing matches, the page says "No subscriptions match these filters." with **Clear filters**.
@@ -63,6 +63,8 @@ If a membership you expect isn't listed, select **Resync Stripe** at the top rig
 If Stripe isn't connected, the page shows "Stripe account not connected for this organization. Reconnect to resume live sync." See [Connect Stripe](/payments/connecting-stripe).
 
 ## Subscription status types
+
+These are the statuses a row can show. The status filter groups some of them (see [Filter the list](#filter-the-list)).
 
 <Tabs>
   <Tab title="Active">
@@ -82,7 +84,7 @@ If Stripe isn't connected, the page shows "Stripe account not connected for this
     </Warning>
   </Tab>
   <Tab title="Incomplete">
-    The first payment of a new membership didn't go through, for example a declined card at checkout. The row may also read **Not on a purchase**. It shows no next renewal date, because nothing is billing.
+    The first payment of a new membership didn't go through, for example a declined card at checkout. The row usually also reads **Not on a purchase**, and its details show no **Next renewal**, because nothing is billing. The status filter has no Incomplete option, so find these rows under **All statuses**.
   </Tab>
   <Tab title="Canceled">
     The membership has ended. A membership set to cancel later stays Active or Trialing, with **Cancels [date]**, until its end date.
