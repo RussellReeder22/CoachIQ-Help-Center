@@ -1,24 +1,24 @@
 ---
 title: "Home"
-description: "Home puts the Assistant in the centre of your day, with your Tasks, today's Calendar, recent Activity and your Chats beside it. It's turning on club by club."
+description: "Home shows your latest activity, with the Assistant, your Tasks, today's Calendar and your Chats beside it. It's turning on club by club."
 sidebarTitle: "Home overview"
 icon: "house"
-keywords: ["home", "co-pilot", "copilot", "assistant", "tasks", "calendar", "activity", "chats", "quick actions", "dashboard", "first screen", "turn on home"]
+keywords: ["home", "co-pilot", "copilot", "assistant", "tasks", "calendar", "activity", "chats", "quick actions", "dashboard", "first screen", "turn on home", "task board", "repeating task", "ask about this", "timeline"]
 ---
 
 <Info>
   **Home is turning on club by club.** If your club has it, **Home** is the first item in the sidebar and CoachIQ opens it when you sign in. Want it now? Ask the CoachIQ team through **Help** at the bottom of the sidebar, or reply to any CoachIQ email, and we'll switch it on for your club. The Assistant is part of Home, so it arrives with it.
 </Info>
 
-Home is where your day starts. The [Assistant](/tools/assistant/overview) sits in the centre: ask it a question about your business or tell it what to do. On the right, four tabs keep the rest of your day in view: **Tasks**, **Calendar**, **Activity** and **Chats**.
+Home is where your day starts. [Activity](#activity) in the centre shows what's been happening in your business. On the right, four tabs hold the rest: **Assistant**, **Tasks**, **Calendar** and **Chats**. **Task board** at the top opens your tasks across the whole centre.
 
-<Frame caption="Home with the Tasks tab open on the right.">
-  ![Home: the sidebar, a greeting, the message box and quick actions in the centre, with the Tasks tab on the right](/images/home-2026-12.png)
+<Frame caption="Home with Activity filtered to Forms, and the Assistant tab open on the right.">
+  ![Home: the activity timeline in the centre with View form, Message and Ask about this on one row, and the Assistant tab on the right](/images/home-2026-12-31.png)
 </Frame>
 
 ## Ask the Assistant
 
-Type in the box under the greeting, the way you'd ask a colleague: "Who's booked tomorrow?", "How much did we collect last month?", "Give Sam Lee 2 credits on her 10 Lesson Pack."
+Open the **Assistant** tab on the right. [The Assistant](/tools/assistant/overview) answers questions about your business and prepares changes for you. Type in the box under the greeting, the way you'd ask a colleague: "Who's booked tomorrow?", "How much did we collect last month?", "Give Sam Lee 2 credits on her 10 Lesson Pack."
 
 The buttons under the box are quick actions, such as **Book a session**, **Give or adjust credits** or **Add a new client**. Clicking one starts the request in the box for you to finish. It never sends anything on its own. Owners and Admins see actions for running the business; Coaches see actions for their own day.
 
@@ -39,44 +39,67 @@ To learn what to ask and how cards work, see:
   </Card>
 </CardGroup>
 
+## Activity
+
+The timeline in the centre lists new bookings, payments, form responses, program activity and new clients, newest first and grouped by day.
+
+- **7 days**, **30 days** and **All** set the period. **7 days** is today and the 6 days before it, as whole dates in your time zone; **30 days** works the same way. The three numbers and the list all use the same dates, as do the 7, 30 and 90 day totals in Payments.
+- Three numbers sit at the top. Owners and Admins see **Collected** (money collected), **Booked** and **New clients**.
+- **Booked** counts bookings made in the period, whatever date the session is on. A new repeating series counts once. That's why it can differ from [Calendar analytics](/scheduling/calendar-analytics#how-each-number-is-counted), which counts bookings by session date.
+- **All activity** opens a menu to show one kind: **Payments**, **Bookings**, **Forms**, **New clients** or **Programs**. If nothing happened in the period, **Show all time** widens the dates and keeps your choice.
+- Staff who can see payments see the amount beside each payment. A free sign-up reads **Free**.
+
+Click a row to open its details without leaving Home: the payment, the booking, the submitted answers or the client. Hover over a row for shortcuts:
+
+- **View payment**, **Open booking**, **View form** or **View client** opens the record.
+- **Message** starts a message to that client.
+- **Ask about this** puts the event in the Assistant's message box so you can ask a question about it. Nothing is sent until you send it, and you can remove the event first.
+
 ## The panels on the right
 
-The icon at the top right hides or shows the panel, and the icon at the top left hides or shows the sidebar, so you can give the chat the whole screen.
+The icon at the top right hides or shows the panel, and the icon at the top left hides or shows the sidebar, so you can give Activity or the task board more room.
 
 <span id="tasks" />
 
 ### Tasks
 
-Your to-do list. **To do** and **Done** show how many tasks are in each.
+Your to-do list. **To do** and **Done** show how many tasks are in each. Due dates include the weekday, and tasks due today or overdue are in red.
 
-- Type in **Add a task** at the bottom, optionally pick a due date with the calendar button and attach files with the paperclip, then click **Add**. The **+** button at the top does the same.
+- Type in **Add a task** at the bottom, optionally pick a due date with the calendar button and attach files with the paperclip, then click **Add**.
 - Tick a task to finish it. Finished tasks move to **Done**. The bin icon removes a task, with **Undo** for a few seconds.
+- Click a task's title to open its details: status, due date, repeat, who it's assigned to, the client it's about and its files.
 - Click the name chip on a task you made to assign it to anyone on your staff. It then shows on their list too.
 - **Filter** narrows the list by source, assignee, due date or attachments.
 - **Add follow-up task** at the top of a chat turns the latest answer into a task. You can also type "Add a task to call Sam's mom on Friday." A task for your own list is added straight away, without an approval card, and never messages anyone.
 
 Tasks marked **CoachIQ** are work the CoachIQ team is doing for you, or something we need from you. Everyone on your staff sees them, and only the CoachIQ team ticks them off.
 
+#### Task board
+
+**Task board** at the top of Home, or **Open task board** in the Tasks tab, shows every task in three columns: **Mine**, **Handed out** and **CoachIQ**. Switch between **Board** and **List**, use the same filters as the panel, or click **New task** to set the due date, assignee, client and files (up to 4 from the Media Hub) in one window. The Tasks tab is hidden while the board is open.
+
+<Frame>
+  ![Task board with the Mine, Handed out and CoachIQ columns, the Filter, Board and List controls and New task](/images/home-task-board-2026-12-31.png)
+</Frame>
+
+#### Repeat a task
+
+Open a task you made and set **Repeat** to **Every day**, **Every week** or **Every month**. When someone completes it, the next one is created. Only the person who made the task can change how it repeats.
+
+<Frame>
+  ![Task details for Run payroll with Status, Due, Repeat, Assigned to, Client and Files](/images/home-task-details-2026-12-31.png)
+</Frame>
+
+#### Link a task to a client
+
+Choose **Add a client** in **New task** or in the task's details. The task then shows under **Tasks** on that [client's profile](/people/client-profiles/client-profiles), so anyone on your staff who opens the profile knows it's in hand. Families never see tasks.
+
 ### Calendar
 
 One day of your schedule, starting today. Use the arrows to move a day at a time, and **Today** to come back. **Book session** opens the booking window, and **Open Schedule** opens the full [calendar](/scheduling/calendar-overview-and-navigation).
 
 <Frame caption="The Calendar tab on a day with nothing booked.">
-  ![Home with the Calendar tab open, showing Monday and the Book session and Open Schedule buttons](/images/home-calendar-2026-12.png)
-</Frame>
-
-### Activity
-
-What's been happening in your business: new bookings, orders, form responses, program activity and new clients, newest first.
-
-- **7 days**, **30 days** and **All** set the period. **7 days** is today and the 6 days before it, as whole dates in your time zone; **30 days** works the same way. The three numbers and the list all use the same dates, as do the 7, 30 and 90 day totals in Payments.
-- Three numbers sit at the top. Owners and Admins see **Collected** (money collected), **Booked** and **New clients**.
-- **Booked** counts bookings made in the period, whatever date the session is on. A new repeating series counts once. That's why it can differ from [Calendar analytics](/scheduling/calendar-analytics#how-each-number-is-counted), which counts bookings by session date.
-- The filters (**All**, **Forms**, **Orders**, **Programs**, **Schedulers**, **Users**) narrow the list to one kind of activity.
-- Each item links to the record, for example **View response** on a form submission.
-
-<Frame caption="The Activity tab filtered to Forms.">
-  ![Home with the Activity tab open, showing 7 days, 30 days and All, three numbers and a list of form submissions](/images/home-activity-2026-11.png)
+  ![Home with the Calendar tab open, showing Thursday and the Book session and Open Schedule buttons](/images/home-calendar-2026-12-31.png)
 </Frame>
 
 ### Chats

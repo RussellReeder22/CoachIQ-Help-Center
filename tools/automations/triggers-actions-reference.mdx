@@ -728,6 +728,12 @@ Available in **all automations**, for the person the event happened to:
 | `{{field.user.lastName}}` | User's last name | Smith |
 | `{{field.user.phone}}` | User's phone number | (555) 123-4567 |
 
+### Message Recipient
+
+**First Name**, **Last Name** and **Full Name** of the person receiving that copy of the message. Type `#` and choose **Message Recipient** in an email, text or in-app message step. It isn't offered in **Send an Announcement**.
+
+Use it when a step goes to **Trigger user and their guardians**: the parent's copy greets the parent and the athlete's copy greets the athlete. The user fields above always name the person the event happened to, so you can greet the parent and still name the athlete.
+
 ### Trigger Fields
 
 Each trigger adds the fields of the thing that happened. Insert them with `#` to see the exact list for your trigger:
@@ -735,12 +741,15 @@ Each trigger adds the fields of the thing that happened. Insert them with `#` to
 | Trigger | Fields available |
 |---------|------------------|
 | Purchase Made, Subscription Cancelled | Product (ID, label, type) and order details |
-| Booking Created | Session title, occurrence, start, end, and recurrence details |
-| Booking Started, Booking Ended | Session ID and title |
-| Booking Cancelled | The cancelled booking's details |
+| Booking Created | Session title, **Coach**, **Location**, **Booked Athlete** name, notes, occurrence, start, end, and recurrence details |
+| Booking Started | Session ID and title, **Coach**, **Location**, **Booked Athlete** name |
+| Booking Ended | Session ID and title |
+| Booking Cancelled | The cancelled booking's details, **Coach**, **Location**, **Booked Athlete** name |
 | Form Submitted | Form ID and label, plus one field per question (see [Form answers in messages](#form-answers-in-messages)) |
 | User Tag Added, User Tag Removed | Tag ID, label, parent tag, and who applied it |
 | Incoming Webhook | Any field from the payload, for example `{{payload.userId}}` |
+
+**Coach** and **Location** are the ones set for that session's date, so a date with a substitute coach or a different location shows the right one.
 
 ### Form answers in messages
 

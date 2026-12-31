@@ -1,9 +1,9 @@
 ---
 title: "Add and Edit Clients"
-description: "Add a client or a parent with their athletes, import a list, keep contact details right, add custom fields, and export your clients."
+description: "Add a client or a parent with their athletes, import a list, keep contact details right, add custom fields, invite clients to your app, and export your list."
 sidebarTitle: "Add & Edit Clients"
 icon: "user-plus"
-keywords: ["message selected clients", "book selected clients", "click to call", "click to email", "add client", "new client", "add athlete", "add parent", "import clients", "CSV import", "edit client", "custom fields", "export clients", "set password"]
+keywords: ["message selected clients", "book selected clients", "click to call", "click to email", "add client", "new client", "add athlete", "add parent", "import clients", "CSV import", "edit client", "custom fields", "export clients", "set password", "invite to app", "invite clients", "join link", "role column"]
 ---
 
 <Info>
@@ -92,10 +92,10 @@ Open the client from **People › Clients**. **Client details** sits on the righ
 
 ## Message or book several clients
 
-On **People › Clients**, tick the box next to each client you want. A bar above the list shows how many are selected, with **Message**, **Book**, **Manage tags** and **Remove from group**.
+On **People › Clients**, tick the box next to each client you want. A bar above the list shows how many are selected, with **Message**, **Book**, **Manage tags**, **Remove from group** and the [invite buttons](#invite-clients-to-your-app).
 
 <Frame>
-  ![Two clients selected, with Clear, 2 selected clients, Message, Book, Manage tags and Remove from group above the list](/images/people-clients-selected-2026-12.png)
+  ![Two clients selected, with Message, Copy join link, Invite by email, Invite by SMS, Book, Manage tags and Remove from group above the list](/images/people-clients-selected-2026-12-31.png)
 </Frame>
 
 - **Message** opens **Message clients**. Pick how to send it under **Send by** (**In-app**, **SMS** or **Email**). Under each channel it says how many of them it reaches, for example "SMS: 1 of 2 can be reached; Carter Nguyen has no mobile number on file". Check the names, then click **New message** to write it in the Inbox. Nothing is sent until you send it there. See [Inbox](/inbox/inbox-overview).
@@ -108,6 +108,38 @@ On **People › Clients**, tick the box next to each client you want. A bar abov
 **Message** and **Book** work on clients you tick one by one. If you select everyone in the view with the box in the header, they're turned off ("Select clients one by one to message them"). Use a tag in the Inbox to message a large group instead.
 
 In the Clients list, a client's email address is a link: click it to start an email to them.
+
+## Invite clients to your app
+
+See who isn't using [your app](/app/overview) yet and invite them, all at once or a few at a time. Admins and coaches with full client access can invite. A coach limited to certain clients can't.
+
+<Steps>
+  <Step title="Open Invite to app">
+    On **People › Clients**, click **Invite to app** at the top right. The window is called **Invite to the app**.
+  </Step>
+  <Step title="Choose who gets it">
+    Each group shows how many people are in it. The first two are ticked for you.
+    - **No account yet**: imported or added by you, and never signed up.
+    - **Account, no app**: they have an account but haven't used the app.
+    - **App, gone quiet**: no visit in 30 days.
+  </Step>
+  <Step title="Choose how it goes out">
+    Pick **Email**, **SMS** or both. SMS needs a texting number for your business. See [Texts](/inbox/sms-messages).
+  </Step>
+  <Step title="Send it">
+    The button shows how many people will get the invite, for example **Send to 19**. Check the number, then click it.
+  </Step>
+</Steps>
+
+<Frame>
+  ![Invite to the app window with three groups to choose from, Email and SMS, the join link and the send button](/images/people-invite-to-app-2026-12-31.png)
+</Frame>
+
+**Invite only some clients.** Tick them in the list and click **Invite by email** or **Invite by SMS** in the bar, or choose **Invite to app** from one client's **...** menu. Anyone already in the app, or already invited today, is skipped. A child without a login is reached through their parent.
+
+**Share the link yourself.** **Copy** next to **Join link** in the window, or **Copy join link** in the bar, copies a link you can put in your own message. People create an account first, then sign in to the app with the same email.
+
+To see who still needs an invite, use the [App filter](/people/tags-filters#search-filter-and-sort) above the list.
 
 <a id="adding-custom-fields"></a>
 
@@ -126,7 +158,7 @@ Custom fields hold anything else you need on a profile: emergency contact, date 
 
 ## Export your client list
 
-On **People › Clients**, click **Export**. The download is named "Clients" and includes the people your current search, role and tag filters show. Exported files hold personal details, so store them carefully.
+On **People › Clients**, click **Export**. The download is named "Clients" and includes the people your current search, role and tag filters show. The **Role** column lists every role each person has. Exported files hold personal details, so store them carefully.
 
 ## Common questions
 
@@ -141,7 +173,7 @@ On **People › Clients**, click **Export**. The download is named "Clients" and
     Add them from **People › Staff** › **Add**. An existing client can't be turned into staff from the Add window; change their **Role** to Coach on their profile instead. See [Add and manage staff](/people/managing-staff).
   </Accordion>
   <Accordion title="How do I remove a client?">
-    From the client's row menu choose **Remove client**, or open the profile and use **Block or remove**. See [Block or remove a client](/people/block-and-remove-athletes).
+    From the client's row menu choose **Remove from group**, or open the profile and use **Block or remove**. See [Block or remove a client](/people/block-and-remove-athletes).
   </Accordion>
 </AccordionGroup>
 
