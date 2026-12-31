@@ -64,23 +64,27 @@ Give a client a product they didn't buy through checkout, and record how (or whe
     Click the product you want to grant them. The **Configure Purchases** step opens.
   </Step>
   <Step title="Configure the purchase">
-    **Configure Purchases** shows the product and price, then asks:
+    Under **Add without charging**, fill in what applies:
 
-    - **Stripe Subscription ID** (optional) - for a subscription product, paste the athlete's existing Stripe subscription ID to link the purchase to real billing, so renewals and credits follow Stripe. Leave blank for a complimentary grant.
-    - **Credits** - **Award now** or **Award upon cycle renew**, for credit-bearing products. Without a Stripe Subscription ID, renewal credits can't follow a billing cycle, and the help text under the option says what will happen.
-    - **How the purchase was collected** - record offline money: **Cash**, **Check** or **Other**, and whether it is paid or still **Collection pending**. Use this when a family paid you in person or by check, so the roster and the client's entitlements match reality without the payment going through Stripe.
+    - **Collection (optional)** - for money you took outside Stripe: **Cash · Paid**, **Check · Paid**, **Other · Paid** or **Collection pending**. Leave it on **Not recorded** for a free grant.
+    - **Stripe Subscription ID (optional)** - for a membership the client already pays for in Stripe. Paste the ID, or click **Find an existing subscription** to check their Stripe billing. Renewals and credits then follow Stripe. Leave it blank for a free grant.
+    - **Stripe Charge / Payment Intent ID (optional)** - the same idea for a one-time product already paid in Stripe.
+    - **Credits** - for products that give credits. Choose **Award now**, or hold them: **Award upon cycle renew** on a membership, **Award manually later** on a one-time product. The line under each choice says when credits arrive.
+    - **Run purchase automations** - off by default. Tick it if the automations tied to this product should run.
     - **Amount** - appears when you mark the purchase paid by Cash, Check or Other. It's prefilled with the product price; change it if you collected a different amount.
 
     See [Recording cash, check and other payments](#recording-cash-check-and-other-payments) for how these show up in Transactions.
   </Step>
   <Step title="Confirm">
-    Client now has access to that product (appears in their Products tab).
+    Click **Confirm & Add**. The client now has access to that product (appears in their Products tab).
   </Step>
 </Steps>
 
 <Frame>
-  ![Configure Purchases step with the optional Stripe Subscription ID field](/images/athlete-profile-add-product-subscription-id.png)
+  ![Configure Purchases for a membership the client already has, with the notice and View this membership button, Collection, Stripe Subscription ID, Find an existing subscription, Credits and Run purchase automations](/images/client-configure-purchases-2026-12-31.png)
 </Frame>
+
+**If the client already has the membership**, a notice says "This client already has this membership." Click **View this membership** to check it before you add a second one. Opening it closes the form.
 
 <Note>
   **No card is charged** when you manually add products. CoachIQ never initiates a charge from this screen; it either links an existing Stripe subscription or records what you collected yourself. Use this for:

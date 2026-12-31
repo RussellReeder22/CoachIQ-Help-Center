@@ -382,12 +382,12 @@ For adding credits tied to specific products/subscriptions.
   <Step title="Manually add product to athlete (if needed)">
     If athlete doesn't have the product yet:
 
-    1. Open the **Products** tab and click **\+ Add Product**
+    1. Open the **Products** tab and click **\+ Add**
     2. Search for and select the product
     3. In **Configure Purchases**, fill in what applies:
        - **Stripe Subscription ID** (optional) to link a subscription product to an existing Stripe subscription so renewals drive the credits
-       - **Credits**: **Award now** or **Award upon cycle renew**
-       - How the purchase was collected, if you took payment outside CoachIQ: cash, check, or other, and whether it is paid or still being collected
+       - **Credits**: **Award now**, or hold them with **Award upon cycle renew** (memberships) or **Award manually later** (one-time products)
+       - **Collection** (optional), if you took payment outside CoachIQ: **Cash · Paid**, **Check · Paid**, **Other · Paid** or **Collection pending**
 
     <Warning>
       **Payment consideration**: Adding a product manually never charges a card. It either links an existing Stripe subscription or records a complimentary or offline (cash/check) purchase. Credits from a complimentary grant stay live until you turn them off from the product's credit tab; see [Turning off a product's credits](/people/client-profiles/client-profiles-credits#turning-off-a-products-credits).

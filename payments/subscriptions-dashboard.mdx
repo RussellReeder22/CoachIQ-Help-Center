@@ -3,7 +3,7 @@ title: "Track Memberships on the Subscriptions Page"
 description: "Read the summary cards, filter your memberships, see scheduled cancellations and paused payments, and resync Stripe."
 sidebarTitle: "Subscriptions Page"
 icon: "rotate"
-keywords: ["subscriptions dashboard", "view subscriptions", "active subscriptions", "MRR", "recurring revenue", "membership list", "payments paused", "paused subscription"]
+keywords: ["subscriptions dashboard", "view subscriptions", "active subscriptions", "MRR", "recurring revenue", "membership list", "renewals this month", "date range", "payments paused", "paused subscription"]
 ---
 
 **Payments → Subscriptions** lists every membership your clients pay for on a schedule, with its status, amount, and start date. Use it to see who's paying, who's in a trial, whose payment failed, and what you bring in each month.
@@ -51,6 +51,7 @@ The list loads more rows as you scroll. A client whose account was deleted shows
 
 - **Status** (**All statuses** by default): **Active**, **Canceled**, **Past due**, **Trialing or scheduled**, or **Unsynced**. **Payments paused** is added when some memberships are paused. Trialing and Scheduled memberships share one filter, and there's no filter for **Incomplete**: those rows show under **All statuses**.
 - **Products**: pick one or more subscription products. Each one becomes a chip; select **Apply** to filter.
+- **Dates**: show only memberships from one month or a **Custom range**. Choose **Past** for memberships that started on those dates, or **Upcoming** for memberships that renew on them. The button then shows your choice, for example "Started November 2026", with an × to clear it.
 
 If nothing matches, the page says "No subscriptions match these filters." with **Clear filters**.
 
