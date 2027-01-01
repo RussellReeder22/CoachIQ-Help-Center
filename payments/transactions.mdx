@@ -3,7 +3,7 @@ title: "Review Payments on the Transactions Page"
 description: "Pick a date range, filter every payment and refund, find bank payments still processing, see where each came from and resync Stripe."
 sidebarTitle: "Transactions Page"
 icon: "receipt"
-keywords: ["transactions", "payment history", "revenue", "view payments", "transaction list", "sales history"]
+keywords: ["transactions", "custom date range", "monthly revenue", "payment history", "revenue", "view payments", "transaction list", "sales history"]
 ---
 
 **Payments → Transactions** lists every payment your business takes: one-time purchases, membership charges, refunds, declined attempts, and payouts to your bank. Use it to check what came in, find a client's payment, and spot failed charges.
@@ -19,6 +19,12 @@ keywords: ["transactions", "payment history", "revenue", "view payments", "trans
 ## Pick a date range
 
 Use the buttons at the top right: **7 days**, **30 days**, **90 days**, or **All**. The cards and the list follow the range.
+
+For one month or your own dates, click **Dates**. Pick any of the last 12 months, or enter a start and end date under **Custom range** and click **Apply**. The button then shows what you picked, for example **November 2026**, with an × to clear it.
+
+<Frame>
+  ![Dates menu on the Transactions page with December 2026 picked from the last 12 months, a Custom range with two date boxes, and Apply](/images/transactions-dates-2026-12-31.png)
+</Frame>
 
 ## The summary cards
 
@@ -51,7 +57,7 @@ Long statuses and dates, such as "Requires payment method" or "Trial ends Nov 12
 
 ## Filter the list
 
-- **Status** (**All statuses** by default): **Processing**, **Success**, **Past due**, **Blocked**, or **Payout**.
+- **Status** (**All statuses** by default): **Processing**, **Success**, **Past due**, **Blocked**, or **Payout**. **Past due** has declines that can still be retried. **Blocked** has payments that finally failed or were canceled. A payment is never in both.
 - **Products**: pick one or more products. Each becomes a chip; select **Apply** to filter. The product filter resets when you reload the page.
 
 <span id="find-an-ach-payment-that-is-still-processing" />
