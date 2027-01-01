@@ -44,11 +44,13 @@ Removals you make yourself in CoachIQ, or approve through CoachIQ's own [Assista
 
 ## App activity and undo
 
-The **App activity** card appears in **Settings → General → Connections** once a connected app has changed something in your account. It groups the app's work by session.
+The **App activity** card in **Settings → General → Connections** groups a connected app's work by session. A session is listed when the app changed something, or when it asked to read something and CoachIQ refused.
 
-- **Review** lists everything the app did in that session.
+- **Review** lists everything the app changed in that session.
+- **Review** also lists the reads CoachIQ refused: when the app asked, what kind of item it was, which item, and the reason in plain words, for example that the item wasn't found in your organization.
+- A session where the app changed nothing but had a read refused is still listed. It's marked as having no changes, and there's nothing to undo.
 - When a tag removal only partly worked, its entry reads **Partly made** with a count of everyone named, for example "Partly made: 2 of 4 people. The rest did not change." People who were skipped aren't named. If nobody lost the tag, no entry is shown.
-- **Undo this session** shows each step first, then takes the session's changes back. It keeps anything someone else changed since, rather than overwriting newer work. Files the app uploaded stay in your Media Hub.
+- **Undo this session** shows each step first, then takes the session's changes back. Refused reads aren't part of it, because they changed nothing. It keeps anything someone else changed since, rather than overwriting newer work. Files the app uploaded stay in your Media Hub.
 - Anything an app **removed** is kept for **30 days** and can be put back from **Review**.
 - Website section edits put the whole section back exactly as it was. Only Admins can undo website edits; Coaches can see their own app activity.
 
