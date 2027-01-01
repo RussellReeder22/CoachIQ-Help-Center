@@ -1,19 +1,19 @@
 ---
 title: "Find and Organize Clients: Search, Sort and Tags"
-description: "Search and sort your Clients list, switch to the Credits view, and use tags and sub-tags to group clients, change many at once and reach them later."
+description: "Search and sort your Clients list, see who is on your app, switch to the Credits view, and use tags and sub-tags to group clients, change many at once and reach them later."
 sidebarTitle: "Find & Organize Clients"
 icon: "tags"
-keywords: ["tags", "sub-tags", "nested tags", "filter clients", "search clients", "sort clients", "bulk tag", "rename tag", "segment", "groups", "credits view", "staff access tag"]
+keywords: ["tags", "sub-tags", "nested tags", "filter clients", "search clients", "sort clients", "bulk tag", "rename tag", "segment", "groups", "credits view", "staff access tag", "app filter", "no account", "not on the app", "app activity"]
 ---
 
 <Info>
-  **Where to find this**: **People › Clients**. Your tags are in the column on the left; search, **Role**, **View** and **Sort** are above the list.
+  **Where to find this**: **People › Clients**. Your tags are in the column on the left; search, **Role**, **App**, **View** and **Sort** are above the list.
 </Info>
 
 ## Read the Clients list
 
 <Frame>
-  ![Clients list with All tags, Untagged and the tag list on the left, and the Name, Last activity, Role and Tags columns](/images/people-clients-list-2026-12.png)
+  ![Clients list filtered to the North location tag, with the tag list on the left, five app activity counts at the top, and the Name, Last activity, Role, App and Tags columns](/images/people-clients-list-2026-12-31.png)
 </Frame>
 
 Each row is one client:
@@ -23,14 +23,18 @@ Each row is one client:
 | **Name** | Photo or initials, name and email. Athletes a parent manages sit indented under the parent; a parent's chevron collapses or expands their family. **Managed · no login** marks an athlete without their own login. |
 | **Last activity** | When they were last active: "3h ago", "Yesterday", a weekday, a date such as "Oct 31" (with the year only for other years), or **Never**. Click the heading to sort by it. |
 | **Role** | **Athlete**, **Parent**, **Coach** or **Admin**. **Customer** marks someone who has bought from you, and **No password** marks someone who hasn't set one yet. |
+| **App** | Where they are with your app: **No account**, **No app** (they have an account but haven't used the app), or **Through parent** for an athlete a parent manages. It's blank for staff. |
 | **Tags** | Each tag as a chip. A client with no tags shows a dash, and **Add tag** appears when you hover over the row. Click the cell to add or remove tags. In a narrow window the cell shows a button such as "3 tags"; click it to see every tag. |
 
-The **...** menu at the end of a row has **View client**, **Waivers**, **Block client** and **Remove client**.
+The **...** menu at the end of a row has **View client**, **Waivers**, **Invite to app**, **Block client** and **Remove from group**.
+
+The boxes above the search count your clients by app activity: **Clients** (everyone), **No account yet**, **Account no app**, **App gone quiet** (no visit in 30 days) and **Active in app**, with the share of your clients.
 
 ## Search, filter and sort
 
 - **Search clients** matches first name, last name, email and phone.
 - **Role** narrows the list to one role.
+- **App** narrows the list by app activity: **No account**, **No app**, **Gone quiet**, **In app** or **Invited today**. Use it to find who to [invite to your app](/people/adding-editing-clients#invite-clients-to-your-app).
 - **Tags** on the left: click a tag to show only clients who have it, or **Untagged** to find clients you haven't organized yet. **All tags** clears it. On a phone, tags open from a **Tags** button.
 - **View**: **Default**, or **Credits** to see each client's credit balances.
 - **Sort**: **Recent** and **Oldest** order clients by last activity, with clients who have never been active last. **Name A to Z** and **Name Z to A** sort by name. **Joined, newest** is how the list opens. Sorting from a column heading updates the Sort label too.
@@ -76,10 +80,10 @@ Staff access tags can't be placed inside another tag.
 ### Tag clients
 
 - **One client**: hover over their row and click **Add tag**, or open their profile and use **Add tag** in **Client details**.
-- **Many clients**: tick the box on each row (or the box in the header to select everyone the list shows). A bar appears with the number selected, **Message**, **Book**, **Manage tags** and **Remove from group**. Choose **Manage tags** to add or remove a tag for all of them. For **Message** and **Book**, see [Message or book several clients](/people/adding-editing-clients#message-or-book-several-clients).
+- **Many clients**: tick the box on each row (or the box in the header to select everyone the list shows). A bar appears with the number selected and what you can do with them. Choose **Manage tags** to add or remove a tag for all of them. For **Message** and **Book**, see [Message or book several clients](/people/adding-editing-clients#message-or-book-several-clients). For the invite buttons, see [Invite clients to your app](/people/adding-editing-clients#invite-clients-to-your-app).
 
 <Frame>
-  ![Two clients selected, with Clear, Message, Book, Manage tags and Remove from group above the list](/images/people-clients-selected-2026-12.png)
+  ![Four clients selected, with Message, Copy join link, Invite by email, Invite by SMS, Book, Manage tags and Remove from group above the list](/images/people-clients-selected-2026-12-31.png)
 </Frame>
 
 Selecting everyone covers the whole filtered list, including clients further down that haven't loaded yet and athletes in collapsed families. Untick anyone you want to leave out, then check the count before you apply a change.

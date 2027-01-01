@@ -3,7 +3,7 @@ title: "Automation Builder Reference"
 description: "The Automations list and every part of the automation builder: When, Only if, steps, Data sources, Activity, Settings, Test run, saving and turning on."
 sidebarTitle: "Builder Reference"
 icon: "wrench"
-keywords: ["automation builder", "automations list", "when", "only if", "steps", "data sources", "conditions", "all of", "any of", "and/or groups", "no match", "activity", "test run", "turn on automation", "archive automation", "restore automation", "guardians", "dynamic fields", "@ fields", "# fields", "wait"]
+keywords: ["automation builder", "automations list", "when", "only if", "steps", "data sources", "conditions", "all of", "any of", "and/or groups", "no match", "activity", "test run", "turn on automation", "archive automation", "restore automation", "guardians", "dynamic fields", "@ fields", "# fields", "wait", "message recipient", "coach name", "location"]
 ---
 
 <Info>
@@ -90,6 +90,15 @@ Most steps start with **Target User**:
 
 In any message field, type `#` to insert a **field option** from the trigger or a data source (such as a form answer or the product bought), or `@` to insert a **CoachIQ field** such as the athlete's first name, the session title or the booking time. Fields fill in for each person when the automation runs.
 
+Two sets of `#` fields worth knowing:
+
+- **Message Recipient** (**First Name**, **Last Name**, **Full Name**) is the person receiving that copy. In an email, text or in-app message set to **Trigger user and their guardians**, it greets the parent by their own name in their copy and the athlete by theirs. To name the athlete in both copies of a booking message, add **Booked Athlete** too.
+- **Coach** and **Location**, under **Booking**, fill in the coach and location of that session's date. They're there when the automation starts with **Booking Created**, **Booking Started** or **Booking Cancelled**.
+
+<Frame>
+  ![Send an Email step on a Booking Created automation, with the # menu open in Subject and Message Recipient at the top](/images/automation-message-recipient-2026-12-31.png)
+</Frame>
+
 Rules worth knowing:
 
 - **Send an SMS Message** has a 160-character counter. Longer texts still send, as more than one segment, and each segment uses [SMS credits](/inbox/sms-credits).
@@ -175,7 +184,7 @@ An automation with a Wait shows the run in two parts: the steps before the wait,
     No. Make a second automation with the other trigger. [Templates](/tools/automations/automation-templates) make that quick.
   </Accordion>
   <Accordion title="What's the difference between # and @ fields?">
-    `#` fields come from the event or a data source (the product bought, the form answers). `@` fields are standard CoachIQ fields about the person and your business (first name, session title, your group name).
+    `#` fields come from the event or a data source (the product bought, the form answers, the session's coach), or name the person receiving the message. `@` fields are standard CoachIQ fields about the person and your business (first name, session title, your group name).
   </Accordion>
 </AccordionGroup>
 
