@@ -4,6 +4,159 @@ description: "New updates and improvements"
 icon: "clock-rotate-left"
 ---
 
+<Update label="December 31, 2026">
+
+## Features & improvements
+
+### Scheduling
+
+**See every space at once in Resource view**
+
+Click **Resource view** on the calendar for one day with a row per cage, court, field or room. Find open time and book it, choose which hours and spaces show, and save your own views. Use **⋯** on a row to block time on that space. It replaces the Resources columns in Day view. [Resource view →](/scheduling/calendar-overview-and-navigation#resource-view)
+
+**Closures cover schedulers you add later**
+
+A block for **All availability** now also closes schedulers you set up afterwards. A block **By location** closes new ones only at those locations. To add this to an older block, open it and save it again. [Block time →](/scheduling/block-time#schedulers-you-add-later)
+
+### Payments
+
+**Pick a month or your own dates**
+
+**Dates** on Transactions and Subscriptions shows one month or a custom range. On Subscriptions, choose **Past** for memberships that started then, or **Upcoming** for ones that renew then. [Transactions →](/payments/transactions#pick-a-date-range) · [Subscriptions →](/payments/subscriptions-dashboard#filter-the-list)
+
+**Check before you add a membership twice**
+
+When you add a product to a client who already has that membership, a notice links you to it. **Find an existing subscription** checks their Stripe billing, so you can link what they already pay for. [Add a product to a client →](/people/client-profiles/client-profiles-products#manually-adding-products)
+
+### Inbox
+
+**Filter conversations by tag**
+
+Click **Tags** under the Inbox filters and pick a tag to see only those clients' conversations, such as one team or location. **Clear** brings everyone back. Texts are hidden while you filter by tag. [Inbox overview →](/inbox/inbox-overview#unread-and-tags)
+
+### People
+
+**See who isn't on your app, and invite them**
+
+The Clients list now shows who has no account, who has an account but not the app, and who has gone quiet. Click **Invite to app** to invite them by email or text, or copy a join link to share yourself. Anyone already in the app or invited today is skipped. [Invite clients to your app →](/people/adding-editing-clients#invite-clients-to-your-app)
+
+**Roles in your client export**
+
+The Clients export has a **Role** column showing every role each person has. [Export your client list →](/people/adding-editing-clients#export-your-client-list)
+
+### Automations
+
+**Greet each person by their own name**
+
+Type `#` in an automated email, text or in-app message and choose **Message Recipient**. When a message goes to an athlete and their parent, each copy greets the person reading it. [Builder reference →](/tools/automations/builder-reference#steps)
+
+**Add the coach and location to booking messages**
+
+Type `#` in a booking automation and choose **Coach** or **Location** under **Booking**. Each message shows the coach and location for that session's date. [Dynamic fields →](/tools/automations/triggers-actions-reference#dynamic-fields)
+
+### Home (where Home is on)
+
+**Your activity, front and centre**
+
+Home opens on a timeline of bookings, payments, forms and new clients. Click a row for its details, or **Ask about this** to ask the Assistant about it. [Home →](/home/overview#activity)
+
+**A task board, repeating tasks and tasks about a client**
+
+Open **Task board** to see tasks as a board or a list. Set a task to repeat every day, week or month, and link it to a client so it shows on their profile. Families never see tasks. [Tasks →](/home/overview#tasks)
+
+<Accordion title="Fixes in this release">
+
+**Payments**
+
+- A checkout closed while the payment is processing no longer leaves a charge without an order.
+- When a product is limited to one per person, a second checkout at the same time stops before the card is charged.
+- Membership credits wait for the renewal payment before they're added.
+- A checkout that fails before payment no longer ties up a limited coupon.
+- A used-up coupon in a link no longer blocks a full-price purchase, and families can use a coupon on a down payment when the monthly price is \$0.
+- Checkout shows account credit and the amount due before a family confirms a membership.
+- If a membership price changes during checkout, families review the new price before paying.
+- Transactions lists a declined payment under **Past due** or **Blocked**, not both.
+- Payment Methods lists every active subscription, including ones with no linked purchase.
+
+**Scheduling and booking**
+
+- Scheduler cards show **Next hours**, and Preview explains why a time isn't open.
+- Archived schedulers are back on the Schedulers page, under the **Archived** status.
+- New Booking finds clients by tag and books them together.
+- One session can be canceled even when the notification options don't load.
+- **Delete series** removes the future sessions and returns refundable credits in one step.
+- Moving one date of a repeating booking no longer stalls or fails after the preview.
+- An old credit price no longer blocks sign-up for a free session.
+- Session cards and automated bookings use the credit price for the length booked.
+- Confirmation emails show the location set for that date.
+- Parents keep the chosen child and time when they come back from buying credits (web).
+- Families paying with credits are told when someone else just took the spot.
+
+**Website**
+
+- Edited pages and builder previews load again without an error.
+- The site icon's loading indicator no longer covers **Publish**.
+- Publishing from an old tab no longer overwrites newer site settings.
+- Archiving a form hides its sections on your site until you restore it.
+- Dark pricing cards and headings over photos stay readable.
+- Prices show the billing interval once.
+- Redirects ask for a full web address or a page path when you enter only a domain.
+- Parents can finish an access-code order for a child after filling in a website form.
+- Menus, forms and galleries work better with a keyboard and screen reader.
+
+**Your app**
+
+- Menu & Links refuses a path that's blank, reserved or already used.
+- Text sign-in recognizes older phone number formats and international numbers.
+- On phones, the sign-up button no longer covers the athlete names (web).
+- A temporary loading problem no longer leaves the schedule locked (web).
+- The page paywall's product picker remembers what you've already chosen.
+
+**Inbox**
+- The **Unread** filter is back, beside **Tags**, and keeps the open conversation in view while you read it.
+- Archiving an unread conversation removes it from Open right away.
+- Pages of conversations, and switching between Open and Archive, load more reliably.
+- Searching a client's name or email keeps their sent and archived emails in the results.
+- A teammate's group message no longer leaves a false unread dot.
+- Assign, Snooze and Archive on a text apply to the right conversation.
+- Scheduled announcements to tags, roles or selected people respect **Also email it** when it's off.
+- Families see staff messages and replies in your app on the web again.
+
+**People**
+- You can save several tags under the same parent tag at once.
+- Email invitations open without the security error some clients saw.
+- Older ten-digit US phone numbers show with the right country code.
+- Credit history names the product and staff member when archiving or restoring a product changes credits.
+
+**Automations and forms**
+- Cancellation messages use the cancelled session's actual start and end times, even after a move.
+- Booking messages leave out a last name the client does not have, and fill in recurring dates, notes and time zones.
+- A blank condition can no longer make every run miss its match.
+- Test run and tag conditions show the tag's name.
+- **Redeem Credits** keeps your choice of Master Credits or a specific product.
+- Form exports include working links to uploaded files.
+- A duplicated form keeps its new title after the first save.
+- Conditional questions show correctly in Preview after you add or delete questions.
+- The waiver report includes matching clients beyond the first 100, and so does the Accepted export.
+
+**Content**
+- Reloading a lesson you just saved or copied reopens it with its slides.
+- On desktop, the first lesson video starts without leaving the slide and coming back.
+- Saving a program no longer repeats earlier removals that could take away a client's access.
+- Members on an active trial can open included programs after a reload.
+- Media Hub shows file sizes, including for older uploads.
+
+**Home (where Home is on)**
+- Free sign-ups read **Free**, and refunds show as negative amounts.
+- Files added to a new task stay with the task.
+
+**Accessibility**
+- About 60 fixes to button labels, keyboard focus and text contrast across the admin, your app and websites.
+
+</Accordion>
+
+</Update>
+
 <Update label="December 12, 2026">
 
 ## Features & improvements
