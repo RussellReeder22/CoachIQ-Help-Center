@@ -61,6 +61,43 @@ If nothing matches, the page says "No subscriptions match these filters." with *
 
 <span id="missing-subscriptions" />
 
+## At risk
+
+The **At risk** tab lists live memberships that show a warning sign, so you can reach the family before the membership ends.
+
+<Frame caption="Sample data.">
+  ![The At risk tab with At stake per month, Package ending, Not coming in and Card failing at the top, and a list of memberships with Last visit, Last activity and Why](/images/subscriptions-at-risk-2026-12-31.png)
+</Frame>
+
+- **At stake per month** adds up the monthly amount of every membership in the list. It's an estimate.
+- **Package ending**, **Not coming in** and **Card failing** count the memberships in each group, with the monthly amount beside each. The menu above the list (**All**) shows one group.
+- Each row shows the client (and the parent who pays), the membership, the amount, **Last visit**, **Last activity** and **Why**.
+
+**Why** reads one of these:
+
+| Why | Meaning |
+|---|---|
+| **Card failed** | The last payment didn't go through. |
+| **Cancels** with a date | The membership is set to cancel at the end of the period. |
+| **Package ends** with a date | A fixed-length package is about to finish. |
+| **No visit in N days** | They haven't attended in that long. |
+| **No visit yet** | They've paid but never attended. |
+| **Visits down** | They come less often than they used to, for example 7 → 2. |
+
+A membership can have more than one reason. The list shows the most urgent.
+
+## Churned
+
+The **Churned** tab lists memberships that ended. **Ended** above the list sets the period, starting at **Last 30 days**.
+
+<Frame caption="Sample data.">
+  ![The Churned tab with Lost per month, Package ended with no new plan, Canceled early and Renewed after a package at the top, and a list with Ended, How it ended, Member for, Last visit and Came back](/images/subscriptions-churned-2026-12-31.png)
+</Frame>
+
+- **Lost, per month** is an estimate of the monthly amount that ended.
+- **Package ended, no new plan** counts families whose package finished and who didn't buy another. **Canceled early** counts memberships canceled before they would have ended. **Renewed after a package** is the share of finished packages that were followed by a new one.
+- Each row shows when it ended, **How it ended** (**Package ended**, **Canceled** or **Card failed**), **Member for**, **Last visit** and **Came back** (Yes with the date, or No).
+
 ## Resync Stripe
 
 If a membership you expect isn't listed, select **Resync Stripe** at the top right. CoachIQ checks your Stripe account again and tells you whether the resync started, is still running, or found everything up to date. The totals stay on screen while they update. After a resync starts, the page says when the list and totals may still be catching up; **Refresh** reloads the list without starting another resync. If the resync fails, select **Try again**.
