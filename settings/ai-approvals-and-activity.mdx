@@ -8,17 +8,17 @@ keywords: ["MCP", "ChatGPT", "Claude", "approval", "App activity", "undo", "disc
 
 This page covers ChatGPT, Claude and other outside apps connected to CoachIQ. For the Assistant built into CoachIQ, see [Assistant approvals, undo and limits](/tools/assistant/approvals). The rules both share are on [AI in CoachIQ](/ai/overview#rules-both-follow).
 
-A connected assistant never changes CoachIQ on its own. You approve each change, you can see everything it did in **Settings › General › Connections**, and you can undo a session's work or disconnect the app there.
+Every change a connected assistant makes needs your approval of that exact change. You can see what it did in Settings › General › Connections, undo the changes that can be undone, or disconnect the app there. Messages that have been delivered cannot be taken back.
 
 ## How approvals work
 
 1. You ask for a change in ChatGPT or Claude.
 2. The assistant reads the current record and shows you a preview: what will change, for whom, and anything it costs (such as messaging credits).
-3. You approve it in the assistant. CoachIQ makes exactly that change, once.
+3. You approve or decline it. In apps that support it, CoachIQ asks you directly with an approval form. In other apps, you approve in the app's own prompt. CoachIQ makes only the change that was shown, once.
 
 An approval only covers the change it showed. If the record changes between the preview and your approval, for example someone edits the same scheduler or website section in CoachIQ, the change is refused and the assistant has to read it again. Approving the same thing twice doesn't save it twice.
 
-In Claude, the approval card opens with a plain-English line saying what will change. For a set of related changes, such as a tag clean-up, ask the assistant to plan the whole set first and choose **Allow for this task** once.
+In Claude, the approval shows a plain-English line saying what will change, followed by the exact details. For a set of related changes, ask Claude to list them all first so you know what is coming. Each change is still approved on its own. One approval covers several people only when the change itself names them, such as adding one tag to a list of people.
 
 <Tip>
   If the assistant says a change is done but you don't see it in CoachIQ, it probably stopped at the approval step. Ask it to repeat the request and approve the change when it shows it.
@@ -61,6 +61,14 @@ The **Connected apps** section in **Settings → General → Connections** lists
 To disconnect one, choose **Disconnect** and confirm. The app loses access to the group straight away, including every chat using it. To use it again, connect from the app. Each staff member, Coaches included, sees and disconnects only their own apps. Signing out of the app's connection or changing your CoachIQ password also ends it.
 
 You can also remove CoachIQ from the app's side: **Customize → Connectors** in Claude, or ChatGPT's app or plugin settings. Removing the connection doesn't delete chats or Project files you saved in the assistant.
+
+### Children's records
+
+Authorized CoachIQ staff use children's athlete records from their own coaching organization to manage registrations, bookings, attendance, and other supported coaching tasks. Staff can see only the records their CoachIQ role permits within the connected group. Athletes and parents cannot connect.
+
+When you ask Claude about a record, the requested information is sent to Claude to answer you. It stays in that chat under your Claude account's settings, and anyone you share the chat with can see it. Form answers and staff notes can include health or injury details a family wrote, so ask only for what you need.
+
+Disconnecting CoachIQ stops new access. It does not delete information already in a chat.
 
 ## Limits and pauses
 
